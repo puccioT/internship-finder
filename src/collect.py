@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 from src.sources.ats import fetch_company, is_internship
 import os
 
-from src.sources.workday import set_deadline, workday_rows
+from src.sources.workday import job_key, set_deadline, workday_rows
 from src.store import connect, now_iso, save_company_offers
 
 COMPANIES_CSV = "data/companies.csv"
@@ -27,11 +27,19 @@ def load_companies():
     return rows + workday_rows()
 
 
+def known_workday_offers(company):
+    """Offres Workday déjà en base pour cette entreprise : {chemin '/job/...': job_id}."""
+    with connect() as conn:
+        rows = conn.execute("SELECT source_id, url FROM offers WHERE company = ? AND ats = 'workday'", (company,)).fetchall()
+    return {job_key(url): source_id.split(":", 2)[2] for source_id, url in rows if job_key(url)}
+
+
 def collect_one(company_row):
     """Renvoie (entreprise, offres de stage) ou (entreprise, erreur)."""
     name = company_row["company"]
     try:
-        offers = fetch_company(company_row["ats"], company_row["slug"], name)
+        known = known_workday_offers(name) if company_row["ats"] == "workday" else None
+        offers = fetch_company(company_row["ats"], company_row["slug"], name, known)
         return name, [o for o in offers if is_internship(o)], None
     except Exception as e:
         return name, [], f"{type(e).__name__}: {e}"

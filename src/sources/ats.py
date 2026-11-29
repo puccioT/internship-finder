@@ -291,12 +291,13 @@ FETCHERS = {
 }
 
 
-def fetch_company(ats, slug, company):
-    """Renvoie TOUTES les offres de l'entreprise (le filtre stage est fait par le collecteur)."""
+def fetch_company(ats, slug, company, known=None):
+    """Renvoie TOUTES les offres de l'entreprise (le filtre stage est fait par le collecteur).
+    known : offres déjà en base (utilisé par Workday pour ne pas redemander leur détail)."""
     if ats == "workday":   # import ici pour éviter une boucle d'imports (workday.py importe ats.py)
         from src.sources.workday import fetch_workday
         with httpx.Client(timeout=TIMEOUT, follow_redirects=True, headers={"Accept": "application/json"}) as client:
-            return fetch_workday(client, slug, company)
+            return fetch_workday(client, slug, company, known)
     with httpx.Client(timeout=TIMEOUT, follow_redirects=True) as client:
         return FETCHERS[ats](client, slug, company)
 

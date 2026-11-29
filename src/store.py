@@ -42,9 +42,11 @@ INSERT INTO offers (source_id, ats, company, title, location, city, contract_typ
 VALUES (:source_id, :ats, :company, :title, :location, :city, :contract_type,
         :department, :url, :description, :posted_at, :now, :now, 1)
 ON CONFLICT(source_id) DO UPDATE SET
-    title = excluded.title, location = excluded.location, city = excluded.city,
+    title = excluded.title,
+    -- COALESCE : si la collecte n'a pas redemandé le détail (offre déjà connue), on garde l'ancien
+    location = COALESCE(excluded.location, offers.location), city = COALESCE(excluded.city, offers.city),
     contract_type = excluded.contract_type, department = excluded.department,
-    url = excluded.url, description = excluded.description,
+    url = COALESCE(excluded.url, offers.url), description = COALESCE(excluded.description, offers.description),
     last_seen = excluded.last_seen, is_active = 1;
 """
 

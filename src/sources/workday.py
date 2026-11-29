@@ -128,8 +128,21 @@ def search_jobs(client, base, term):
     return jobs
 
 
-def fetch_workday(client, slug, company):
-    """slug = 'tenant|wdN|site1,site2' (format utilisé dans companies.csv)."""
+def job_key(url_or_path):
+    """'https://x.myworkdayjobs.com/Site/job/Munich/PM-Intern_JR1' -> '/job/Munich/PM-Intern_JR1'."""
+    i = (url_or_path or "").find("/job/")
+    return url_or_path[i:] if i >= 0 else None
+
+
+def fetch_workday(client, slug, company, known=None):
+    """
+    slug = 'tenant|wdN|site1,site2' (format utilisé dans companies.csv).
+    known = {chemin '/job/...': job_id} des offres déjà en base : pour elles, on ne redemande
+    PAS le détail (1 requête par offre en moins). On renvoie juste "toujours en ligne".
+    C'est ce qui permet de passer sous la limite de Workday : chaque nuit, seules les
+    nouvelles offres coûtent une requête de détail.
+    """
+    known = known or {}
     tenant, server, sites = slug.split("|")
     host = f"https://{tenant}.{server}.myworkdayjobs.com"
     offers, seen = [], set()
@@ -153,7 +166,18 @@ def fetch_workday(client, slug, company):
             if not (TARGET_LOCATION.search(where) or MULTI_LOCATION.match(where.strip())):
                 continue
 
-            # 3. Détail de l'offre : description + lieux exacts
+            # 3a. Offre déjà connue : pas de requête de détail, la base garde lieu et description
+            if path in known:
+                job_id = known[path]
+                if job_id not in seen:
+                    seen.add(job_id)
+                    offer = make_offer("workday", tenant, company, job_id, title, "", "", "", None, "")
+                    # None = "inconnu ce passage" : la base garde lieu, ville, lien et description (COALESCE)
+                    offer.update(location=None, city=None, url=None, description=None)
+                    offers.append(offer)
+                continue
+
+            # 3b. Nouvelle offre : détail (description + lieux exacts)
             r = _request(client, "GET", f"{base}{path}")
             if r.status_code == 404:
                 continue          # offre retirée entre la recherche et le détail
