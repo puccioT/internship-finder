@@ -1,13 +1,14 @@
 "use client";
 /** ÉCRAN « DÉTAIL D'UNE OFFRE » — score détaillé, compétences, écart à combler. */
 import Link from "next/link";
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 import { scoreOffer, rankOffers, verdict, missingLanguages, LANGUAGES, contractLabel } from "@/lib/matching";
 import { useProfile } from "@/lib/store";
 import { isNew } from "@/lib/data";
 import { ScoreRing, Bar } from "@/components/Gauges";
 import TrackButton from "@/components/TrackButton";
 import OutreachMessage from "@/components/OutreachMessage";
+import { track, scoreBand } from "@/lib/track";
 
 const REMOTE_LABELS = { "On-site": "On-site", Hybrid: "Hybrid", "Full remote": "Fully remote" };
 
@@ -21,6 +22,8 @@ function verdictSentence(r, offer, profile) {
 export default function OfferDetail({ offer, pool, skillImplies }) {
   const [profile] = useProfile();
   const r = useMemo(() => scoreOffer(offer, profile, skillImplies), [offer, profile, skillImplies]);
+  // Une seule fois par offre ouverte (pas à chaque changement de profil)
+  useEffect(() => { track("offer_opened", { company: offer.company, country: offer.country, family: offer.family }); }, [offer.id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Dans combien d'offres du même pays la compétence manquante n°1 est-elle demandée ?
   const mainGap = r.missing[0];
@@ -127,7 +130,8 @@ export default function OfferDetail({ offer, pool, skillImplies }) {
 
         <aside className="split-side" style={{ display: "flex", flexDirection: "column", gap: 40 }}>
           <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-            <a href={offer.url} target="_blank" rel="noopener noreferrer" className="btn btn-primary">View full posting ↗</a>
+            <a href={offer.url} target="_blank" rel="noopener noreferrer" className="btn btn-primary"
+              onClick={() => track("apply_clicked", { company: offer.company, score: scoreBand(r.score) })}>View full posting ↗</a>
             <TrackButton offerId={offer.id} offer={offer} variant="full" />
           </div>
           <OutreachMessage key={offer.id} offer={offer} profile={profile} />

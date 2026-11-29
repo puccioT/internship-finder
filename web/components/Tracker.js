@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { scoreOffer } from "@/lib/matching";
 import { useProfile, useTracker, TRACK_STATUSES } from "@/lib/store";
+import { track } from "@/lib/track";
 
 const DAY = 24 * 3600 * 1000;
 const FOLLOW_UP_DAYS = 7;   // au-delà, on suggère une relance
@@ -37,8 +38,10 @@ export default function Tracker({ offers, skillImplies }) {
     }).sort((a, b) => new Date(b.updatedAt || 0) - new Date(a.updatedAt || 0)),
   [tracker, byId, profile, skillImplies]);
 
-  const setStatus = (id, status) =>
+  const setStatus = (id, status) => {
+    track("status_changed", { status });
     setTracker((t) => ({ ...t, [id]: { ...t[id], status, updatedAt: new Date().toISOString() } }));
+  };
   const remove = (id) => setTracker((t) => { const n = { ...t }; delete n[id]; return n; });
 
   if (!loaded) return <p className="muted">Loading…</p>;

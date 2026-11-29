@@ -4,6 +4,7 @@
  * Le seul endroit de l'app qui appelle l'IA, et seulement quand on clique.
  */
 import { useState } from "react";
+import { track } from "@/lib/track";
 
 const REASONS = {
   user_limit: "You've used today's AI messages: here's a template to personalise. Come back tomorrow for an AI version.",
@@ -28,6 +29,7 @@ export default function OutreachMessage({ offer, profile }) {
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Erreur");
       setText(data.message);
+      track("linkedin_message", { source: data.source, reason: data.reason || "", regenerate: fresh });
       setState({ status: "done", source: data.source, reason: data.reason, remaining: data.remaining });
     } catch {
       setState({ status: "error" });
@@ -35,6 +37,7 @@ export default function OutreachMessage({ offer, profile }) {
   }
 
   async function copy() {
+    track("linkedin_message_copied", { source: state.source });
     try { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch {}
   }
 

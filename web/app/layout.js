@@ -1,9 +1,20 @@
 import "./globals.css";
+import Script from "next/script";
 import Nav from "@/components/Nav";
 
+const SITE_URL = "https://internship-finder-black-five.vercel.app";
+const UMAMI_ID = "19ad1b2b-1edc-4805-b349-1af6aef62410";
+
+const TITLE = "Internship Finder — your internship search copilot";
+const DESCRIPTION = "Real internship and working-student offers from European tech companies, ranked for your profile with an explainable score.";
+
 export const metadata = {
-  title: "Internship Finder — your internship search copilot",
-  description: "Real internship and working-student offers from European tech companies, ranked for your profile.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  // Aperçu quand le lien est partagé (LinkedIn, WhatsApp, Slack...) ; l'image vient de app/opengraph-image.js
+  openGraph: { title: TITLE, description: DESCRIPTION, url: SITE_URL, siteName: "Internship Finder", type: "website" },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
 export default function RootLayout({ children }) {
@@ -18,6 +29,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
+        {/* Statistiques d'usage (Umami) : seulement sur le site en ligne, pas en local */}
+        <Script src="https://cloud.umami.is/script.js" data-website-id={UMAMI_ID}
+          data-domains="internship-finder-black-five.vercel.app" strategy="afterInteractive" />
         <div className="container">
           <Nav />
           {children}

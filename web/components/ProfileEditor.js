@@ -7,6 +7,7 @@ import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { rankOffers, countriesOf, LANGUAGES, startOptions } from "@/lib/matching";
 import { useProfile } from "@/lib/store";
+import { track } from "@/lib/track";
 
 const STEPS = ["Target roles", "Your skills", "Preferences"];
 const COUNTRIES = [
@@ -76,7 +77,15 @@ export default function ProfileEditor({ offers, skillImplies, roleFamilies, skil
     if (s && !hasSkill(s)) setProfile((p) => ({ ...p, skills: [...p.skills, s] }));
     setSearch("");
   };
-  const finish = () => { setProfile((p) => ({ ...p, onboarded: true })); router.push("/"); };
+  const finish = () => {
+    track("onboarding_completed", {
+      roles: profile.roles.length, skills: profile.skills.length,
+      countries: countriesOf(profile).join(",") || "all", startSet: Boolean(profile.availableFrom),
+      firstTime: !profile.onboarded,
+    });
+    setProfile((p) => ({ ...p, onboarded: true }));
+    router.push("/");
+  };
   const canContinue = step !== 0 || profile.roles.length > 0;
 
   if (!loaded) return <p className="muted">Loading profile…</p>;

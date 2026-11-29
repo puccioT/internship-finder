@@ -1,11 +1,13 @@
 "use client";
 import { useTracker } from "@/lib/store";
+import { track } from "@/lib/track";
 
 /** Bouton signet : ajoute l'offre à "À postuler" dans le suivi, ou l'en retire. */
 export default function TrackButton({ offerId, offer, variant = "icon" }) {
   const [tracker, setTracker] = useTracker();
   const tracked = Boolean(tracker[offerId]);
-  const toggle = () =>
+  const toggle = () => {
+    track(tracked ? "offer_untracked" : "offer_tracked", offer ? { company: offer.company } : undefined);
     setTracker((t) => {
       const next = { ...t };
       if (next[offerId]) delete next[offerId];
@@ -16,6 +18,7 @@ export default function TrackButton({ offerId, offer, variant = "icon" }) {
       }
       return next;
     });
+  };
 
   if (variant === "full") {
     return (
