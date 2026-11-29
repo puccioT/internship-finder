@@ -1,13 +1,15 @@
 # MISE À JOUR AUTOMATIQUE — chaque nuit, sur les serveurs de GitHub (gratuit pour un repo public)
 #   1. collecte  2. lecture par Gemini des nouvelles offres  3. export  4. publication -> Vercel redéploie
 # La base SQLite (data/offers.db) est gardée d'une nuit à l'autre dans le cache de GitHub Actions.
-# Chaque étape a un temps maximum : si la collecte ou l'IA traîne, on publie quand même ce qui est prêt.
+#
+# Chaque étape a un temps maximum : si la collecte ou l'IA traîne, on publie quand même ce qui est
+# prêt, et le reste sera fait la nuit suivante (avant : tout s'arrêtait à 2 h sans rien publier).
 name: Daily refresh
 
 on:
   schedule:
-    - cron: "17 4 * * *"      # 4h17 UTC (GitHub peut décaler l'heure quand il est chargé)
-  workflow_dispatch:
+    - cron: "17 4 * * *"      # 4h17 UTC (GitHub peut décaler l'heure de plusieurs heures quand il est chargé)
+  workflow_dispatch:           # bouton "Run workflow"
 
 permissions:
   contents: write
@@ -40,11 +42,15 @@ jobs:
           key: offers-db-${{ github.run_id }}
           restore-keys: offers-db-
 
+      - name: Utiliser la base envoyée depuis le PC (une seule fois)
+        run: |
+          if [ -f data/seed.db ]; then cp data/seed.db data/offers.db && echo "Base de départ chargée depuis data/seed.db"; fi
+
       - name: Collecte
         timeout-minutes: 40
-        continue-on-error: true
+        continue-on-error: true      # en cas de souci, on continue avec les offres déjà en base
         env:
-          WORKDAY_BUDGET_MIN: "25"
+          WORKDAY_BUDGET_MIN: "25"   # temps max pour les grands groupes Workday
         run: python -m src.collect
 
       - name: Extraction IA (nouvelles offres seulement)
@@ -52,7 +58,7 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          EXTRACT_MAX_MIN: "40"
+          EXTRACT_MAX_MIN: "40"      # le reste sera analysé la nuit suivante
         run: python -m src.extract
 
       - name: Sauvegarder la base pour la nuit suivante
@@ -67,18 +73,21 @@ jobs:
 
       - name: Publier les nouvelles données
         run: |
+          git config user.name "internship-finder-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # La base de départ a servi : on la retire du repo (elle vit maintenant dans le cache)
+          if [ -f data/seed.db ]; then git rm -q data/seed.db; fi
+          # Garde-fou : on ne publie pas un export qui aurait perdu plus de 30 % des offres
           NEW=$(python -c "import json;print(len(json.load(open('web/public/data/offers.json'))['offers']))")
           OLD=$(git show HEAD:web/public/data/offers.json | python -c "import json,sys;print(len(json.load(sys.stdin)['offers']))")
           echo "Offres : $OLD -> $NEW"
           if [ "$NEW" -lt $(( OLD * 7 / 10 )) ]; then
-            echo "Trop d'offres perdues, publication annulée (la base continue de se remplir pour demain)."
-            exit 0
+            echo "Trop d'offres perdues : offers.json n'est pas publié."
+          else
+            git add web/public/data/offers.json
           fi
-          git config user.name "internship-finder-bot"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add web/public/data/offers.json
           if git diff --cached --quiet; then
-            echo "Aucune nouvelle donnée."
+            echo "Rien à publier."
             exit 0
           fi
           git commit -m "Daily refresh: $(date -u +%Y-%m-%d) ($NEW offres)"
