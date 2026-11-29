@@ -1,6 +1,7 @@
 import "./globals.css";
 import Script from "next/script";
 import Nav from "@/components/Nav";
+import FeedbackLink from "@/components/FeedbackLink";
 
 const SITE_URL = "https://internship-finder-black-five.vercel.app";
 const UMAMI_ID = "19ad1b2b-1edc-4805-b349-1af6aef62410";
@@ -41,6 +42,7 @@ export default function RootLayout({ children }) {
               and analysed by AI. Summaries can contain mistakes: always read the full posting and apply on the company's site.
             </p>
             <p>Built by Titouan, a business-school student looking for his own internship. Your profile stays in your browser.</p>
+            <p><FeedbackLink from="footer" className="footer-feedback">Something confusing or missing? Tell me in 1 minute →</FeedbackLink></p>
           </footer>
         </div>
       </body>
