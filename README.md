@@ -1,54 +1,61 @@
 # Internship Finder
 
-**Real internship offers from European tech companies, ranked for *your* profile, with an explanation for every score.**
+**Real internships from European tech companies, ranked for *your* profile, with an explanation for every score.**
 
-🔗 **Live app: [internship-finder-black-five.vercel.app](https://internship-finder-black-five.vercel.app)** · Built by [Titouan](https://github.com/puccioT), a business-school student (EM Lyon) looking for his own Product internship.
+![Internship Finder demo](docs/demo.gif)
 
----
+🔗 Live: [internship-finder-black-five.vercel.app](https://internship-finder-black-five.vercel.app)
 
-## The problem
+## Why I built it
 
-Finding a good internship abroad means checking dozens of career pages, reading postings in three languages,
-and guessing whether you're a fit. Generic job boards are noisy, and most "AI job matchers" give a score with no reasoning.
+I'm a business-school student (EM Lyon) looking for a Product / Strategy internship abroad, in Berlin, Amsterdam, Munich, Dublin, London or Zurich. Searching meant opening dozens of career pages, reading postings in three languages and guessing whether I was a fit. Job boards were noisy, and the "AI matchers" I tried gave a percentage with no reasoning behind it.
 
-I built this tool for my own search (Berlin, Amsterdam, Munich, Dublin, London, Zurich), then opened it to other students.
+So I built the tool I wanted: real offers, refreshed every day, ranked against what I can actually do, and honest about why.
+
+The first prototype ran on generated, fake offers. It looked great and was useless, so I rebuilt it from scratch on real data.
 
 ## What it does
 
-- **Collects real offers every day** from ~140 companies' public career pages (startups like Doctolib, Celonis, GetYourGuide, Upvest; large groups like Philips, Visa, Salesforce, Deutsche Bank).
-- **Reads each posting with AI** (role type, required skills, languages, start date, duration, remote policy, summary).
-- **Ranks offers for your profile** with a transparent score out of 100: 50 points for the role fit, 50 for the share of required skills you cover.
-- **Filters what doesn't fit**: country, contract type, start date, and offers requiring a language you don't speak (with a clear note on what was hidden, never silently).
-- **Shows the gap**: which skills you cover (and through which related skill), which ones to learn, and the skills most requested across your target roles.
-- **Drafts a LinkedIn message** to reach someone on the team, based only on skills you actually have.
-- **Tracks your applications** (to apply → applied → interview → closed), with follow-up reminders.
+- **Real offers, every day**: internships, apprenticeships and working-student roles from ~140 companies, collected nightly from their public career pages (startups like Doctolib, Celonis, GetYourGuide, Upvest, Trade Republic; large groups like Philips, Visa, ING, Airbus, Salesforce)
+- **AI reads every posting once**: role type, required skills, languages, start date, duration, remote policy and a short summary
+- **An explainable score out of 100**: 50 points for the role fit, 50 for the share of required skills you cover, with the reasoning shown on every offer
+- **Filters that respect reality**: country, contract type, *when you can start*, and offers requiring a language you don't speak, always with a note saying what was hidden, never silently
+- **Shows the gap**: skills you cover (and through which related skill), skills to learn, and the skills most requested in your target roles ("adding SQL would unlock 8 strong matches")
+- **A LinkedIn message drafted for you**, based only on skills you really have
+- **An application tracker**: to apply → applied → interview → closed, with follow-up reminders after 7 days
+- No account: a 1-minute onboarding, and your profile stays in your browser
+
+## Product decisions
+
+- **The AI explains, it doesn't decide.** The score is computed by rules anyone can check; AI is used where it's genuinely better: reading messy, multilingual postings and drafting a message.
+- **Transparency over magic.** Hidden offers are counted and can be shown; AI summaries are labelled as such and link to the original posting.
+- **Clean the AI's output in code.** LLM output is inconsistent ("G-Sheets" vs "Google Sheets", "Q1/27", "ASAP"…), so skills and start dates are normalised by deterministic, tested Python, not by a better prompt.
+- **Fix coverage with data, not guesses.** Startup-only sources missed the companies that hire the most interns, so I added a Workday connector for large groups, then made it fetch details only for new offers to stay under rate limits.
+- **Zero running cost by design.** Free tiers only, with guardrails (cache, per-user and daily limits, template fallback) so a traffic spike degrades gracefully instead of creating a bill.
+- **Measure before building more.** Usage analytics and a feedback form went in before any new feature; the next features will come from what testers actually do.
 
 ## How it works
 
 ```
-Career pages (8 platforms)  →  collect.py   →  SQLite  →  extract.py (Gemini)  →  export.py  →  offers.json  →  Next.js app
-Greenhouse, Lever, Ashby,      intern filter,   upsert,     structured fiche        skill normalisation,         scoring runs
-Workday, SmartRecruiters…      dedup            history     once per offer          start-date parsing           in the browser
+Career pages ──► collect ──► SQLite ──► extract (Gemini) ──► export ──► offers.json ──► Next.js app
+8 platforms       intern       history,    structured JSON,      skill aliases,               score computed
+(Greenhouse,      filter,      first seen,  once per offer        start-date parser,           in the browser
+Lever, Ashby,     dedup        still live?                        country filter
+Workday…)
+                         ▲ every night on GitHub Actions; Vercel redeploys when the data changes
 ```
 
-| Layer | Choice | Why |
-|---|---|---|
-| Collection | Public JSON APIs of each applicant-tracking system (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Personio, Recruitee, Workday) | Real, current offers with direct links; no scraping of HTML pages |
-| AI extraction | Gemini (structured JSON output, temperature 0), with a fallback model | Postings are unstructured and multilingual; extraction runs **once** per offer at collection time, not on every visit |
-| Data cleaning | Deterministic Python after the AI (skill aliases, start-date parser, country filter) | LLM output is messy ("G-Sheets" vs "Google Sheets"); fixing it in code is testable and free |
-| Matching | Rule-based score in JavaScript | Explainable and instant; the AI explains, it doesn't decide |
-| App | Next.js, plain CSS, profile stored in `localStorage` | No account needed, nothing personal stored on a server |
-| AI message | Server route with cache, per-user and global daily limits, template fallback | Keeps the API key private and the running cost at zero |
+## Tech
 
-## Product decisions I'd defend
+- **Data pipeline**: Python, httpx, SQLite, pandas; public JSON APIs of 8 applicant-tracking systems (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Personio, Recruitee, Workday)
+- **AI**: Gemini via `google-genai`, structured output with a Pydantic schema, temperature 0, fallback model and timeouts
+- **Web app**: Next.js (App Router), plain CSS, custom design; a server route keeps the API key private for the LinkedIn message
+- **Ops**: GitHub Actions (nightly refresh with time budgets and a publish safeguard), Vercel, Umami analytics, Tally feedback form
 
-1. **Real data over a nice demo.** The first prototype ran on generated offers. It looked good and was useless, so I rebuilt it on real postings.
-2. **Explainable score, AI where it adds value.** A black-box "87% match" doesn't help you decide. The score is computed; AI is used to read messy postings and to write a message.
-3. **Transparency over magic.** Hidden offers are always counted and can be shown; AI summaries are labelled as such.
-4. **Coverage gaps are fixed with data, not guesses.** Startups-only coverage missed the big employers of interns, so I added a Workday connector for large groups.
-5. **Zero running cost.** Free tiers only, with guardrails so a traffic spike degrades to a template instead of a bill.
+Prototyped with Gemini in Cursor, then rebuilt, debugged and shipped with Claude.
 
-## Run it locally
+<details>
+<summary><b>Run it locally</b></summary>
 
 ```bash
 # Data pipeline (Python 3.11+)
@@ -66,22 +73,22 @@ npm install
 echo GEMINI_API_KEY=your_key > .env.local        # only needed for the LinkedIn message
 npm run dev                                      # http://localhost:3000
 ```
+</details>
 
 ## Roadmap
 
-- [x] Real offers from 8 platforms, daily refresh
-- [x] AI extraction, skill normalisation, explainable matching
+- [x] Real offers from 8 platforms, refreshed every night
+- [x] AI extraction, skill and start-date normalisation, explainable matching
 - [x] Onboarding, language and start-date filters, application tracker, AI LinkedIn message
-- [x] Public launch with a nightly refresh (GitHub Actions → Vercel)
-- [ ] Analytics and user tests
+- [x] Public launch with analytics and a feedback form
+- [ ] User tests and a first round of iterations
 - [ ] Measure AI extraction quality on 50 hand-labelled offers
 - [ ] More sources (Teamtailor, Welcome to the Jungle) and a weekly email digest
 
 ## Limitations
 
-Coverage depends on the company list: some employers (Zalando, Booking.com, Klarna…) use platforms not yet supported.
-AI summaries can be wrong. Always read the original posting.
+Coverage depends on the company list: some employers (Zalando, Booking.com, Klarna…) use platforms that aren't supported yet. AI summaries can be wrong. Always read the original posting before applying.
 
----
+## Disclaimer
 
-*Offers belong to their publishers; this project only links to them.*
+A personal, non-commercial project. Job postings belong to the companies that publish them; this tool only links to their official career pages. If you represent a company and want your offers removed, please open an issue.
