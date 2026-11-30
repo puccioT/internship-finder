@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:34:19+00:00",
+ "generatedAt": "2026-11-30T15:50:32+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,192 @@
   ]
  },
  "offers": [
+  {
+   "id": "greenhouse:raisin:5054820101",
+   "company": "Raisin",
+   "title": "Intern Bank Intelligence (m/f/d)",
+   "city": "Berlin",
+   "location": "Berlin, Berlin, Germany",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Data",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Data analysis",
+    "Python",
+    "SQL",
+    "Financial analysis"
+   ],
+   "summary": "The intern will support business development and relationship management by preparing funding strategies, forecasts, and market insights for partner banks. They will also analyze customer behavior data, conduct market research, and monitor the financial situation of partner banks.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "German (optional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5054820101",
+   "firstSeen": "2026-11-30T15:24:28+00:00",
+   "postedAt": "2026-11-30T10:11:31-05:00"
+  },
+  {
+   "id": "ashby:qonto:561efbc5-8b5f-4661-afe1-19f031a5a0d6",
+   "company": "Qonto",
+   "title": "Analytics Engineer Intern",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Data",
+   "secondaryFamily": null,
+   "skills": [
+    "SQL",
+    "dbt",
+    "Data analysis",
+    "Data quality",
+    "Data governance"
+   ],
+   "summary": "The intern will build and test data models and quality tests in SQL for compliance and risk reporting. They will also monitor test health and collaborate with analytics engineering and product teams to map data ownership.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (professional)",
+    "French (optional)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.ashbyhq.com/qonto/561efbc5-8b5f-4661-afe1-19f031a5a0d6",
+   "firstSeen": "2026-11-30T15:24:28+00:00",
+   "postedAt": "2026-11-30T09:47:02.509+00:00"
+  },
+  {
+   "id": "ashby:doctolib:14331380-6a82-44cd-aae5-0dad0ce5b71e",
+   "company": "Doctolib",
+   "title": "Stage - Chargé de SEO/GEO (x/f/m) - janvier 2027",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "SEO",
+    "WordPress",
+    "Google Search Console",
+    "Ahrefs",
+    "Content writing"
+   ],
+   "summary": "The intern will identify search intents, write and optimize web content using WordPress, and analyze AI assistant responses to improve digital visibility. They will also track SEO performance using Google Search Console and Ahrefs while experimenting with AI tools for marketing efficiency.",
+   "startDate": "janvier 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/doctolib/14331380-6a82-44cd-aae5-0dad0ce5b71e",
+   "firstSeen": "2026-11-30T15:24:28+00:00",
+   "postedAt": "2026-11-30T09:42:05.466+00:00"
+  },
+  {
+   "id": "ashby:qonto:f2011db2-00e7-4907-bac4-2a1478ab5c46",
+   "company": "Qonto",
+   "title": "Financial Risk Intern/Apprentice",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Alternance",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Financial modeling",
+    "Stress testing",
+    "Risk management",
+    "Asset and liability management",
+    "Data analysis"
+   ],
+   "summary": "The intern will build internal stress tests to model how macroeconomic shocks impact Qonto's balance sheet and measure interest rate exposure. They will also explore hedging options, shape economic scenarios, and document results for financial supervision.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "French (professional)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.ashbyhq.com/qonto/f2011db2-00e7-4907-bac4-2a1478ab5c46",
+   "firstSeen": "2026-11-30T15:24:28+00:00",
+   "postedAt": "2026-11-30T09:39:28.020+00:00"
+  },
+  {
+   "id": "lever:malt:60ceb99c-8844-4ec9-8f51-bc1846eb6ee9",
+   "company": "Malt",
+   "title": "SEO & Content Optimization - Apprentice (January 2027)",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Alternance",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "SEO",
+    "Content marketing",
+    "CMS",
+    "Web management",
+    "No-code"
+   ],
+   "summary": "The intern will drive organic growth by optimizing the Resources Center's content and structure to boost SEO traffic and freelancer engagement. They will also manage website operations via CMS tools and support European content managers with publishing workflows.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [
+    "English (B2)",
+    "French (C2)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/malt/60ceb99c-8844-4ec9-8f51-bc1846eb6ee9",
+   "firstSeen": "2026-11-30T15:24:28+00:00",
+   "postedAt": "2024-10-29T10:13:55.804000+00:00"
+  },
+  {
+   "id": "lever:Pretto:e56af921-6cd9-4472-95ce-674c141b6eb3",
+   "company": "Pretto",
+   "title": "Operations & Data analyst - stage H/F",
+   "city": "Paris",
+   "location": "Paris, Île-de-France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Data",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "SQL",
+    "Python",
+    "Ruby",
+    "Data analysis",
+    "Salesforce"
+   ],
+   "summary": "The intern will monitor and analyze platform performance using data modelling, SQL, and Ruby, while structuring commercial processes and developing tools. They will also implement and track strategic projects such as scoring algorithms and data visualisation dashboards in collaboration with the tech, data, and sales teams.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [
+    "French (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/Pretto/e56af921-6cd9-4472-95ce-674c141b6eb3",
+   "firstSeen": "2026-11-30T15:24:28+00:00",
+   "postedAt": "2023-10-16T16:18:31.660000+00:00"
+  },
   {
    "id": "ashby:doctolib:4234a405-c064-4a4d-9b10-45c5fb94c023",
    "company": "Doctolib",
@@ -586,36 +772,6 @@
    "postedAt": "2026-11-26T15:27:43.459000+00:00"
   },
   {
-   "id": "greenhouse:traderepublicbank:8218005003",
-   "company": "Trade Republic",
-   "title": "Process Operations Intern (f/d/m)",
-   "city": "Headquarter",
-   "location": "Headquarter",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Product",
-   "skills": [
-    "SQL",
-    "Process optimization",
-    "Data analysis",
-    "Project management"
-   ],
-   "summary": "The intern will assist the Product Operations team in designing and implementing scalable processes to support products and drive company growth. They will also coordinate customer communication and collaborate with cross-functional teams including Product, Engineering, Operations, Legal, and Compliance.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "German (plus)"
-   ],
-   "remote": "On-site",
-   "url": "https://traderepublic.com/en-de/about?jobId=8218005003&gh_jid=8218005003",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-26T12:24:59-05:00"
-  },
-  {
    "id": "greenhouse:mirakl:6271872004",
    "company": "Mirakl",
    "title": "Procurement intern",
@@ -736,35 +892,6 @@
    "postedAt": "2026-11-25T12:26:03.014+00:00"
   },
   {
-   "id": "greenhouse:sumup:8842553002",
-   "company": "SumUp",
-   "title": "Commercial Planning Intern",
-   "city": "Berlin",
-   "location": "Berlin, Germany",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Excel",
-    "Google Sheets",
-    "SQL",
-    "Financial modeling",
-    "Forecasting",
-    "Data analysis"
-   ],
-   "summary": "The intern will update weekly and monthly performance reporting materials and maintain acquisition and revenue forecast models. Additionally, they will prepare variance analyses, contribute to deep dive studies, and support the pricing and monetisation team with business cases.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 4,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://sumup.com/careers/positions/8842553002?gh_jid=8842553002",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-24T13:01:59-05:00"
-  },
-  {
    "id": "greenhouse:isaraerospace:5043842101",
    "company": "Isar Aerospace",
    "title": "Working Student Systems Engineering, (m/f/d)",
@@ -854,34 +981,6 @@
    "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5044829101",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-24T07:24:19-05:00"
-  },
-  {
-   "id": "ashby:dust:a15d2570-2c73-450d-b7a5-123fee06bff4",
-   "company": "Dust",
-   "title": "Partnerships Operation Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "HubSpot",
-    "CRM",
-    "Data analysis",
-    "Sales operations",
-    "Crossbeam"
-   ],
-   "summary": "The intern will animate the partner community, support onboarding, and maintain partner records and trackers using CRM tools. They will also assist in managing partner deals, creating quotes, and building scalable partner infrastructure and dashboards.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/dust/a15d2570-2c73-450d-b7a5-123fee06bff4",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-23T18:15:24.765+00:00"
   },
   {
    "id": "lever:scaleway:de5e8b4c-0d13-4bea-8d51-2d3636d67ad8",
@@ -5210,36 +5309,6 @@
    "postedAt": "2026-09-25 14:57:29 UTC"
   },
   {
-   "id": "recruitee:bunq:2760260",
-   "company": "Bunq",
-   "title": "Copywriting Intern",
-   "city": "Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "country": "Netherlands",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Copywriting",
-    "Digital marketing",
-    "Social media management",
-    "Content creation",
-    "Market research"
-   ],
-   "summary": "The intern will write and test copywriting variations for ads, social media, and website content while conducting competitor and trend research. They will also manage blog content and support marketing campaigns to enhance brand awareness.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 3,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://careers.bunq.com/o/copywriting-intern-3",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-09-25 14:45:40 UTC"
-  },
-  {
    "id": "ashby:enpal:cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e",
    "company": "Enpal",
    "title": "Praktikant:in (w/m/d) - für Integration und Deutschsprachlehre",
@@ -5443,6 +5512,37 @@
    "url": "https://jobs.ashbyhq.com/proxima-fusion/4c4972b7-4e5f-424d-885e-67fdfe9622d7",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-11-20T11:49:25.481+00:00"
+  },
+  {
+   "id": "greenhouse:celonis:8046316003",
+   "company": "Celonis",
+   "title": "Strategy & Revenue Operations Working Student",
+   "city": "Munich",
+   "location": "Munich, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Finance & Legal",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Salesforce",
+    "Market analysis",
+    "Data analysis",
+    "Business planning"
+   ],
+   "summary": "The intern will support the EMEA leadership team with annual planning, go-to-market strategy execution, and sales operations. They will leverage internal and external data to deliver commercial insights, drive strategic projects, and manage regional forecasting and performance governance.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (professional)"
+   ],
+   "remote": "On-site",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003",
+   "firstSeen": "2026-11-20T19:24:04+00:00",
+   "postedAt": "2026-11-20T07:34:49-05:00"
   },
   {
    "id": "greenhouse:deliveroo:8398982",
@@ -5834,36 +5934,6 @@
    "postedAt": "2026-10-27T08:07:08-04:00"
   },
   {
-   "id": "ashby:moss:d4b23b50-7c80-46a5-a35a-d8a78bd61b3d",
-   "company": "Moss",
-   "title": "Customer Support NL - Working Student",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Customer support",
-    "Zendesk",
-    "Salesforce",
-    "CRM"
-   ],
-   "summary": "The student will respond to customer inquiries in Dutch and English across live chat, email, and phone, while troubleshooting complex account issues. Additionally, they will guide new corporate users through the application and share feedback to improve support processes.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (business-fluent)",
-    "Dutch (native or C1+)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.ashbyhq.com/moss/d4b23b50-7c80-46a5-a35a-d8a78bd61b3d",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-10-26T10:57:00.764+00:00"
-  },
-  {
    "id": "greenhouse:catawiki:8264441",
    "company": "Catawiki",
    "title": "IT Systems & Services Intern",
@@ -5923,36 +5993,6 @@
    "url": "https://traderepublic.com/en-de/about?jobId=8015727003&gh_jid=8015727003",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-10-07T10:50:24-04:00"
-  },
-  {
-   "id": "greenhouse:traderepublicbank:8014652003",
-   "company": "Trade Republic",
-   "title": "Talent Acquisition Working Student",
-   "city": "Headquarter",
-   "location": "Headquarter",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "People & HR",
-   "secondaryFamily": null,
-   "skills": [
-    "Talent acquisition",
-    "Candidate sourcing",
-    "ATS administration",
-    "Greenhouse",
-    "LinkedIn Recruiter"
-   ],
-   "summary": "The intern will support recruiters with end-to-end talent acquisition processes for product and tech roles, including candidate sourcing and interview coordination. Additionally, they will independently manage the full recruitment lifecycle for product operations positions while ensuring a high-quality candidate experience.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (proficient)"
-   ],
-   "remote": "On-site",
-   "url": "https://traderepublic.com/en-de/about?jobId=8014652003&gh_jid=8014652003",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-10-07T05:40:03-04:00"
   },
   {
    "id": "ashby:enpal:957f224f-cef5-48cd-887c-0e2d2d822435",
@@ -8648,37 +8688,6 @@
    "postedAt": "2026-09-30T08:20:16.918+00:00"
   },
   {
-   "id": "ashby:backmarket:fa86e653-4813-4021-b4a2-ee1d907087fb",
-   "company": "Back Market",
-   "title": "Trade-in Buybulk Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Data analysis",
-    "Google Sheets",
-    "SQL",
-    "Process automation",
-    "KPI tracking"
-   ],
-   "summary": "The intern will track performance KPIs, manage operational processes, and support reporting and continuous improvement for the BuyBulk trade-in service. Additionally, they will contribute to cross-functional projects focused on efficiency, automation, and operational structuring.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (professional)",
-    "French (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/backmarket/fa86e653-4813-4021-b4a2-ee1d907087fb",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-23T08:04:38.439+00:00"
-  },
-  {
    "id": "ashby:doctolib:850c7842-94d4-4033-9962-0e598f76d0b4",
    "company": "Doctolib",
    "title": "Stage - SEO : Contenu & recherche IA (x/f/m) - janvier 2027",
@@ -8773,7 +8782,7 @@
   {
    "id": "ashby:doctolib:4d728688-f3ce-446a-9164-d3d9f008abe8",
    "company": "Doctolib",
-   "title": "Stage - Social Media Manager B2C (x/f/m) - janvier 2027",
+   "title": "Stage - Social Media Manager (x/f/m) - janvier 2027",
    "city": "Paris",
    "location": "Paris",
    "country": "France",
@@ -9186,36 +9195,6 @@
    "url": "https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2025-09-19T13:40:22.375000+00:00"
-  },
-  {
-   "id": "lever:brevo:3076fadd-b167-4427-8dff-c49cf96243fd",
-   "company": "Brevo",
-   "title": "Stage - Juriste IP/IT",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Contract drafting",
-    "Legal compliance",
-    "GDPR",
-    "IP/IT law"
-   ],
-   "summary": "The intern will provide practical legal advice and support to internal clients across various legal topics including contracts and compliance. They will also draft and review commercial contracts, assist the customer support team, and conduct regulatory monitoring.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": null,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/brevo/3076fadd-b167-4427-8dff-c49cf96243fd",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2025-06-12T15:15:54.083000+00:00"
   },
   {
    "id": "greenhouse:mirakl:5490504004",
