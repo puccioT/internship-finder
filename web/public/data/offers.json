@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:50:32+00:00",
+ "generatedAt": "2026-12-01T23:02:48+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,247 @@
  },
  "offers": [
   {
+   "id": "ashby:mollie:6e7917c4-8194-48a9-8bfd-a8d5354938be",
+   "company": "Mollie",
+   "title": "Working Student - Operations Specialist (In-Person Payments)",
+   "city": "Amsterdam",
+   "location": "Amsterdam",
+   "country": "Netherlands",
+   "contract": "Working student",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Zendesk",
+    "Looker",
+    "Google Sheets",
+    "Operations management",
+    "Customer support"
+   ],
+   "summary": "The student will oversee day-to-day fulfillment operations, terminal deliveries, and returns for in-person payments. They will also handle internal and external customer escalations and track hardware issues.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "Dutch (plus)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/mollie/6e7917c4-8194-48a9-8bfd-a8d5354938be",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-12-01T15:30:58.338+00:00"
+  },
+  {
+   "id": "smartrecruiters:nexthink:744000164547754",
+   "company": "Nexthink",
+   "title": "Reception & Workplace Experience Intern (Current students or FreshGrads only)",
+   "city": "Lausanne",
+   "location": "Lausanne, CH",
+   "country": "Switzerland",
+   "contract": "Stage",
+   "family": "People & HR",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Microsoft Office",
+    "Customer service",
+    "Office administration",
+    "Event coordination"
+   ],
+   "summary": "The intern will manage reception duties, visitor access, and daily office operations while supporting employee lifecycle administration and internal events. They will also contribute to workplace projects and process improvements in collaboration with HR and IT teams.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "On-site",
+   "url": "https://jobs.smartrecruiters.com/nexthink/744000164547754",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-12-01T12:55:20.624Z"
+  },
+  {
+   "id": "recruitee:matera:2305178",
+   "company": "Matera",
+   "title": "Werkstudent*in HR | Scaling Phase",
+   "city": "Berlin",
+   "location": "Berlin, Allemagne",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "People & HR",
+   "secondaryFamily": null,
+   "skills": [
+    "HR administration",
+    "Onboarding",
+    "Office management",
+    "Payroll"
+   ],
+   "summary": "The intern will manage the onboarding journey for new employees and handle HR projects and administrative tasks such as payroll and contracts. Additionally, they will organize office life and plan team events and offsites.",
+   "startDate": "Mid-January",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [
+    "German (C2)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://matera.recruitee.com/o/werkstudentin-hr-scaling-phase",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-12-01 16:07:49 UTC"
+  },
+  {
+   "id": "recruitee:fastned:2848673",
+   "company": "Fastned",
+   "title": "Praktikant / Werkstudent Expansion Management (m/w/d) - 6 Monate",
+   "city": "Zürich",
+   "location": "Zürich, Switzerland",
+   "country": "Switzerland",
+   "contract": "Working student",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "CRM",
+    "Lead generation",
+    "Market research",
+    "Commercial negotiation"
+   ],
+   "summary": "The intern will research and identify potential sites for new charging stations, collaborate with partner companies and contact property owners to secure locations. Additionally, they will update the CRM, create customer overviews, and assist with expansion tasks such as administrative affairs and management presentations.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "German (native)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://fastned.recruitee.com/o/praktikant-werkstudent-expansion-management-mwd-6-monate",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-12-01 13:21:53 UTC"
+  },
+  {
+   "id": "greenhouse:hellofresh:8419263",
+   "company": "HelloFresh",
+   "title": "Working Student Packaging Engineering (all genders)",
+   "city": "Barleben",
+   "location": "Barleben, Saxony-Anhalt, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Logistics operations",
+    "Microsoft Office",
+    "Google Workspace",
+    "Quality control",
+    "Technical testing"
+   ],
+   "summary": "The student will conduct and organize various packaging tests such as drop and compression tests in the laboratory and distribution center. They will also support trials of new packaging materials on packaging lines and help maintain lab organization and equipment.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 12,
+   "languages": [],
+   "remote": "On-site",
+   "url": "https://careers.hellofresh.com/global/en/job/8419263?gh_jid=8419263",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-11-30T03:35:22-05:00"
+  },
+  {
+   "id": "recruitee:fastned:2844174",
+   "company": "Fastned",
+   "title": "Working Student - Marketing",
+   "city": "Amsterdam",
+   "location": "Amsterdam, Netherlands",
+   "country": "Netherlands",
+   "contract": "Working student",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Project management",
+    "Market research",
+    "Content creation",
+    "Branding",
+    "Supplier coordination"
+   ],
+   "summary": "The intern will coordinate the rollout of central toolkits and branding playbooks across different markets and lead the creation of assets for new commercial initiatives. Additionally, they will conduct market research, find suppliers and agencies, and create content for digital communications.",
+   "startDate": "Immediately",
+   "startFrom": "2026-12",
+   "startTo": "2026-12",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "Dutch (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://fastned.recruitee.com/o/working-student-marketing",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-11-30 15:59:04 UTC"
+  },
+  {
+   "id": "workday:puma:R44602",
+   "company": "Puma",
+   "title": "Internship Sales",
+   "city": "Utrecht",
+   "location": "Utrecht",
+   "country": "Netherlands",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Sales analysis",
+    "Account management",
+    "Reporting"
+   ],
+   "summary": "The intern will support the sales team in managing key customer accounts, preparing meetings, and analyzing business performance. They will also coordinate showroom setups, monitor order books, and assist with go-to-market commercial activities.",
+   "startDate": "ASAP",
+   "startFrom": "2026-12",
+   "startTo": "2026-12",
+   "durationMonths": 6,
+   "languages": [
+    "Dutch",
+    "English"
+   ],
+   "remote": "Unknown",
+   "url": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Utrecht/Internship-Sales_R44602",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-11-24"
+  },
+  {
+   "id": "lever:Pretto:f2bbff95-b4e1-4a8d-97ce-50ff79ef1b1f",
+   "company": "Pretto",
+   "title": "Stage Business Developer / Prospection Commerciale - Nantes - H/F",
+   "city": "Nantes",
+   "location": "Nantes",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [
+    "Sales prospecting",
+    "Customer qualification",
+    "CRM",
+    "Customer negotiation",
+    "Pipeline management"
+   ],
+   "summary": "The intern will generate qualified commercial opportunities by contacting and qualifying incoming leads through calls, SMS, and emails. They will work closely with mortgage experts to transform prospects into finalized financing projects.",
+   "startDate": "November",
+   "startFrom": "2027-11",
+   "startTo": "2027-11",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/Pretto/f2bbff95-b4e1-4a8d-97ce-50ff79ef1b1f",
+   "firstSeen": "2026-12-01T22:36:39+00:00",
+   "postedAt": "2026-10-23T09:03:13.993000+00:00"
+  },
+  {
    "id": "greenhouse:raisin:5054820101",
    "company": "Raisin",
    "title": "Intern Bank Intelligence (m/f/d)",
@@ -230,37 +471,6 @@
    "postedAt": "2026-11-30T10:11:31-05:00"
   },
   {
-   "id": "ashby:qonto:561efbc5-8b5f-4661-afe1-19f031a5a0d6",
-   "company": "Qonto",
-   "title": "Analytics Engineer Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": null,
-   "skills": [
-    "SQL",
-    "dbt",
-    "Data analysis",
-    "Data quality",
-    "Data governance"
-   ],
-   "summary": "The intern will build and test data models and quality tests in SQL for compliance and risk reporting. They will also monitor test health and collaborate with analytics engineering and product teams to map data ownership.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (professional)",
-    "French (optional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/qonto/561efbc5-8b5f-4661-afe1-19f031a5a0d6",
-   "firstSeen": "2026-11-30T15:24:28+00:00",
-   "postedAt": "2026-11-30T09:47:02.509+00:00"
-  },
-  {
    "id": "ashby:doctolib:14331380-6a82-44cd-aae5-0dad0ce5b71e",
    "company": "Doctolib",
    "title": "Stage - Chargé de SEO/GEO (x/f/m) - janvier 2027",
@@ -290,68 +500,6 @@
    "url": "https://jobs.ashbyhq.com/doctolib/14331380-6a82-44cd-aae5-0dad0ce5b71e",
    "firstSeen": "2026-11-30T15:24:28+00:00",
    "postedAt": "2026-11-30T09:42:05.466+00:00"
-  },
-  {
-   "id": "ashby:qonto:f2011db2-00e7-4907-bac4-2a1478ab5c46",
-   "company": "Qonto",
-   "title": "Financial Risk Intern/Apprentice",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Financial modeling",
-    "Stress testing",
-    "Risk management",
-    "Asset and liability management",
-    "Data analysis"
-   ],
-   "summary": "The intern will build internal stress tests to model how macroeconomic shocks impact Qonto's balance sheet and measure interest rate exposure. They will also explore hedging options, shape economic scenarios, and document results for financial supervision.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "French (professional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/qonto/f2011db2-00e7-4907-bac4-2a1478ab5c46",
-   "firstSeen": "2026-11-30T15:24:28+00:00",
-   "postedAt": "2026-11-30T09:39:28.020+00:00"
-  },
-  {
-   "id": "lever:malt:60ceb99c-8844-4ec9-8f51-bc1846eb6ee9",
-   "company": "Malt",
-   "title": "SEO & Content Optimization - Apprentice (January 2027)",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "SEO",
-    "Content marketing",
-    "CMS",
-    "Web management",
-    "No-code"
-   ],
-   "summary": "The intern will drive organic growth by optimizing the Resources Center's content and structure to boost SEO traffic and freelancer engagement. They will also manage website operations via CMS tools and support European content managers with publishing workflows.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": null,
-   "languages": [
-    "English (B2)",
-    "French (C2)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/malt/60ceb99c-8844-4ec9-8f51-bc1846eb6ee9",
-   "firstSeen": "2026-11-30T15:24:28+00:00",
-   "postedAt": "2024-10-29T10:13:55.804000+00:00"
   },
   {
    "id": "lever:Pretto:e56af921-6cd9-4472-95ce-674c141b6eb3",
@@ -476,7 +624,7 @@
   {
    "id": "ashby:nabla:6f2c45f3-b832-4adc-a8e2-384a9195e6d0",
    "company": "Nabla",
-   "title": "Marketing France - Internship",
+   "title": "Marketing GTM France - Internship",
    "city": "Paris office",
    "location": "Paris office",
    "country": "France",
@@ -503,67 +651,6 @@
    "url": "https://jobs.ashbyhq.com/nabla/6f2c45f3-b832-4adc-a8e2-384a9195e6d0",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-27T12:55:58.628+00:00"
-  },
-  {
-   "id": "smartrecruiters:nexthink:744000164002589",
-   "company": "Nexthink",
-   "title": "Reception & Workplace Experience Intern",
-   "city": "Lausanne",
-   "location": "Lausanne, CH",
-   "country": "Switzerland",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Microsoft Office",
-    "Visitor management",
-    "Event management",
-    "Office administration"
-   ],
-   "summary": "The intern will manage reception duties, visitor access, and daily office operations while supporting employee onboarding and workplace experience initiatives. They will also contribute to internal events, administrative workflows, and cross-functional projects with HR and IT teams.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.smartrecruiters.com/nexthink/744000164002589",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-27T10:12:42.986Z"
-  },
-  {
-   "id": "ashby:qonto:f1f33359-aaa5-4e33-a04c-115e1e2c5663",
-   "company": "Qonto",
-   "title": "Legal Intern - Corporate and M&A (6 months)",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Corporate law",
-    "M&A",
-    "Legal research",
-    "Contract drafting",
-    "Equity schemes"
-   ],
-   "summary": "The intern will support day-to-day general corporate matters, including preparing board meetings and managing employee equity schemes. They will also contribute across the full M&A lifecycle by drafting transaction documents and carrying out legal research.",
-   "startDate": "July 2027",
-   "startFrom": "2027-07",
-   "startTo": "2027-07",
-   "durationMonths": 6,
-   "languages": [
-    "French",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/qonto/f1f33359-aaa5-4e33-a04c-115e1e2c5663",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-27T09:41:18.333+00:00"
   },
   {
    "id": "greenhouse:hellofresh:8420636",
@@ -713,34 +800,6 @@
    "postedAt": "2026-11-26T17:49:19.444+00:00"
   },
   {
-   "id": "ashby:pennylane:250ffce4-8a0d-4c3c-b2d9-165397f89b31",
-   "company": "Pennylane",
-   "title": "Machine Learning & AI Internship",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Machine learning",
-    "Python",
-    "SQL",
-    "Fine-tuning",
-    "Data analysis"
-   ],
-   "summary": "The intern will build, evaluate, and deploy machine learning models and AI agents for automated accounting products, taking topics end-to-end from baseline to production. They will work with real-world data, define success metrics, and collaborate with ML, engineering, and product teams.",
-   "startDate": "March or April 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-04",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/pennylane/250ffce4-8a0d-4c3c-b2d9-165397f89b31",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-26T17:30:49.788+00:00"
-  },
-  {
    "id": "lever:scaleway:112d06fe-2f0a-4b8c-972d-c7414a0a6344",
    "company": "Scaleway",
    "title": "PMO - Internship",
@@ -770,6 +829,36 @@
    "url": "https://jobs.lever.co/scaleway/112d06fe-2f0a-4b8c-972d-c7414a0a6344",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-26T15:27:43.459000+00:00"
+  },
+  {
+   "id": "greenhouse:traderepublicbank:8218005003",
+   "company": "Trade Republic",
+   "title": "Process Operations Intern (f/d/m)",
+   "city": "London",
+   "location": "London",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Product",
+   "skills": [
+    "SQL",
+    "Process optimization",
+    "Data analysis",
+    "Project management"
+   ],
+   "summary": "The intern will assist the Product Operations team in designing and implementing scalable processes to support products and drive company growth. They will also coordinate customer communication and collaborate with cross-functional teams including Product, Engineering, Operations, Legal, and Compliance.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "German (plus)"
+   ],
+   "remote": "On-site",
+   "url": "https://traderepublic.com/en-de/about?jobId=8218005003&gh_jid=8218005003",
+   "firstSeen": "2026-11-29T17:04:51+00:00",
+   "postedAt": "2026-11-26T12:24:59-05:00"
   },
   {
    "id": "greenhouse:mirakl:6271872004",
@@ -1157,33 +1246,6 @@
    "url": "https://jobs.lever.co/heetch/5d305f27-3f42-4c70-9d1e-b6b8e733cf58",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-22T15:28:15.187000+00:00"
-  },
-  {
-   "id": "ashby:qonto:8e3f0af1-8bdd-4ee7-a55c-3e873a696ea8",
-   "company": "Qonto",
-   "title": "Product Operations Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Product",
-   "skills": [
-    "Google Sheets",
-    "Notion",
-    "Data analysis",
-    "Project management"
-   ],
-   "summary": "The intern will own end-to-end product reporting, including OKR recaps and Monthly Business Reviews for product leadership. Additionally, they will drive high-visibility projects such as competitor database cleanups, tool inventories, and supplier invoice tracking.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/qonto/8e3f0af1-8bdd-4ee7-a55c-3e873a696ea8",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-05-19T09:05:10.317+00:00"
   },
   {
    "id": "workday:ing:REQ-10124978",
@@ -1654,7 +1716,7 @@
     "Industrial Engineering",
     "Manufacturing Engineering",
     "Data analysis",
-    "Workflow automation",
+    "Workflow Automation",
     "Modelling techniques"
    ],
    "summary": "The intern will support the development of long-term capacity and capital strategies using data analysis and modeling techniques. They will also apply AI and workflow automation tools to analyze data, identify risks, and automate routine reporting and administrative workflows.",
@@ -5516,7 +5578,7 @@
   {
    "id": "greenhouse:celonis:8046316003",
    "company": "Celonis",
-   "title": "Strategy & Revenue Operations Working Student",
+   "title": "Strategy & Operations Working Student",
    "city": "Munich",
    "location": "Munich, Germany",
    "country": "Germany",
@@ -5841,37 +5903,6 @@
    "url": "https://job-boards.greenhouse.io/catawiki/jobs/8358950",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-11-10T03:55:32-05:00"
-  },
-  {
-   "id": "greenhouse:deliveroo:8359584",
-   "company": "Deliveroo",
-   "title": "Assistant·e Chef de Projet Marketing - alternance",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Project management",
-    "Marketing campaigns",
-    "Data analysis",
-    "Budget management",
-    "CRM"
-   ],
-   "summary": "The intern will support the merchant marketing team by executing 360-degree marketing campaigns and partner plans to drive restaurant acquisition and retention. They will also analyze campaign performance, manage budgets, and coordinate cross-functional projects with sales and creative teams.",
-   "startDate": "December 2026 / January 2027",
-   "startFrom": "2026-12",
-   "startTo": "2027-01",
-   "durationMonths": 12,
-   "languages": [
-    "French (fluent)",
-    "English (good level)"
-   ],
-   "remote": "Unknown",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8359584",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-09T05:21:14-05:00"
   },
   {
    "id": "smartrecruiters:deliveryhero:744000159792689",
@@ -7755,36 +7786,6 @@
    "postedAt": "2026-08-17T09:46:14-04:00"
   },
   {
-   "id": "greenhouse:celonis:7813096003",
-   "company": "Celonis",
-   "title": "Working Student Legal Operations and Technology",
-   "city": "Munich",
-   "location": "Munich, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Information security",
-    "Workflow automation",
-    "Compliance",
-    "Data visualization",
-    "Cloud platforms"
-   ],
-   "summary": "The intern will operationalize legal, regulatory, and information security requirements into daily workflows and use AI and automation to streamline legal processes. They will also build automated metrics, dashboards, and reporting to measure control effectiveness and compliance.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7813096003?gh_jid=7813096003",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-07-27T10:44:17-04:00"
-  },
-  {
    "id": "greenhouse:celonis:7767090003",
    "company": "Celonis",
    "title": "Intern AI & Management Consulting (Value Engineering)",
@@ -7843,34 +7844,6 @@
    "url": "https://jobs.ashbyhq.com/lemlist/20e017c5-d063-43f3-9495-284085e6ca06",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-11-13T07:31:42.908+00:00"
-  },
-  {
-   "id": "ashby:doctolib:98c07952-213d-46b9-b403-89f49d045341",
-   "company": "Doctolib",
-   "title": "Stage - Consultant intéropérabilité (x/f/m) - mars 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "APIs",
-    "HL7 / FHIR",
-    "AI",
-    "Git"
-   ],
-   "summary": "The intern will participate in setting up API connectors and integrating AI assistants to automate technical processes for healthcare interoperability. They will also update technical documentation and provide technical support to internal teams.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/98c07952-213d-46b9-b403-89f49d045341",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-12T13:36:52.977+00:00"
   },
   {
    "id": "ashby:doctolib:450e24c0-03c4-4ab3-b0a7-030c0ced94d4",
@@ -8811,66 +8784,6 @@
    "postedAt": "2026-09-17T11:51:39.657+00:00"
   },
   {
-   "id": "ashby:doctolib:640d50c5-09ec-44fd-9f53-e50d060e5d5e",
-   "company": "Doctolib",
-   "title": "Stage - Assistant Commercial (x/f/m) - janvier 2027",
-   "city": "Strasbourg",
-   "location": "Strasbourg",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Sales",
-    "Negotiation",
-    "CRM",
-    "Contract management"
-   ],
-   "summary": "The intern will support the regional sales team by handling contract entry, post-signature follow-up, and coordinating between sales and account management. They will also optimize internal processes and accompany sales representatives on field client appointments.",
-   "startDate": "janvier 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/640d50c5-09ec-44fd-9f53-e50d060e5d5e",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-17T11:46:51.513+00:00"
-  },
-  {
-   "id": "ashby:backmarket:8feb95fc-6c41-4b1b-adc1-4d090da2809d",
-   "company": "Back Market",
-   "title": "Operations Data & Automation Apprentice",
-   "city": "Bordeaux",
-   "location": "Bordeaux",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Data",
-   "skills": [
-    "SQL",
-    "Spreadsheets",
-    "Data analysis",
-    "Process improvement",
-    "Automation",
-    "Data visualization"
-   ],
-   "summary": "The intern will manage day-to-day trade-in operations, monitor processes, and handle incident resolution. They will also use data, automation, and workflow tools to simplify and scale operational processes.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 12,
-   "languages": [
-    "English (professional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/backmarket/8feb95fc-6c41-4b1b-adc1-4d090da2809d",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-16T13:19:29.085+00:00"
-  },
-  {
    "id": "ashby:backmarket:a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
    "company": "Back Market",
    "title": "Seller Onboarding and Support Intern",
@@ -9315,6 +9228,36 @@
    "url": "https://jobs.lever.co/malt/2ed4df4e-f6dc-469f-ba40-52dc5b5c508d",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2022-03-21T10:29:20.526000+00:00"
+  },
+  {
+   "id": "lever:malt:21ed80b0-8222-473e-b4b3-00db485df814",
+   "company": "Malt",
+   "title": "Stage - Support IT (Janvier 2027)",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "IT support",
+    "Hardware management",
+    "MDM tools",
+    "IT asset management",
+    "Technical documentation"
+   ],
+   "summary": "The intern will provide level 1 and 2 international tech support for employees and manage hardware deployment using MDM tools. Additionally, they will maintain global IT inventory and contribute to internal IT improvement projects and documentation.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/malt/21ed80b0-8222-473e-b4b3-00db485df814",
+   "firstSeen": "2026-11-15T13:14:08+00:00",
+   "postedAt": "2021-04-07T16:01:12.023000+00:00"
   }
  ]
 }
