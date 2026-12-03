@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:02:48+00:00",
+ "generatedAt": "2026-12-03T04:13:26+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,128 @@
   ]
  },
  "offers": [
+  {
+   "id": "ashby:pennylane:89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
+   "company": "Pennylane",
+   "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
+   "city": "Paris offices",
+   "location": "Paris offices",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Ruby",
+    "Rust",
+    "AI tools",
+    "CI/CD",
+    "PostgreSQL",
+    "AWS"
+   ],
+   "summary": "The intern will work on a dedicated technical topic such as optimizing CI pipelines, investigating AI security logs, building internal engineering tools, or reimplementing performance hotspots in Rust. They will own the project end-to-end, measuring problems, shipping solutions, and presenting results.",
+   "startDate": "March or April 2027",
+   "startFrom": "2027-03",
+   "startTo": "2027-04",
+   "durationMonths": 6,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
+   "firstSeen": "2026-12-03T03:47:34+00:00",
+   "postedAt": "2026-12-02T17:55:15.926+00:00"
+  },
+  {
+   "id": "ashby:alma:8c30f1ed-3c1b-4080-852e-2643441ecd55",
+   "company": "Alma",
+   "title": "Product & AI Operations Intern",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Product",
+   "skills": [
+    "AI tools",
+    "Prompt engineering",
+    "Workflow automation",
+    "Project management",
+    "Data analysis"
+   ],
+   "summary": "The intern will identify internal use cases for AI within the product organization, lead proofs of concept, and drive tool adoption through pilots, documentation, and impact tracking. They will also contribute to broader Product Operations and Strategy projects based on priorities.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.ashbyhq.com/alma/8c30f1ed-3c1b-4080-852e-2643441ecd55",
+   "firstSeen": "2026-12-03T03:47:34+00:00",
+   "postedAt": "2026-12-02T16:23:01.488+00:00"
+  },
+  {
+   "id": "lever:malt:a59030a3-22de-483e-814a-084bdb1e8496",
+   "company": "Malt",
+   "title": "Revenue Operations - Intern (January 2027)",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Data",
+   "skills": [
+    "Salesforce",
+    "Data analysis",
+    "SQL",
+    "CRM management",
+    "Data modeling"
+   ],
+   "summary": "The intern will lead a Salesforce integration project, optimize the CRM data model, and revamp sales dashboards to ensure data accuracy. They will also handle daily CRM support, investigate data inconsistencies, and empower commercial teams through documentation and workshops.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "French (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/malt/a59030a3-22de-483e-814a-084bdb1e8496",
+   "firstSeen": "2026-12-03T03:47:34+00:00",
+   "postedAt": "2026-12-02T09:23:48.090000+00:00"
+  },
+  {
+   "id": "greenhouse:traderepublicbank:8041296003",
+   "company": "Trade Republic",
+   "title": "Intern- Executive Office (Strategy & Ops) Q4/26 & Q1/27",
+   "city": "Headquarter",
+   "location": "Headquarter",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "SQL",
+    "Data analysis",
+    "Project management",
+    "Market research"
+   ],
+   "summary": "The intern will own high-impact strategic projects from hypothesis to execution, including market initiatives, process redesigns, and operational launches. They will also build data-driven analyses, conduct market research, and collaborate with cross-functional teams to support leadership decision-making.",
+   "startDate": "Q4/2026 or Q1/2027",
+   "startFrom": "2026-12",
+   "startTo": "2027-01",
+   "durationMonths": 3,
+   "languages": [
+    "German (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "On-site",
+   "url": "https://traderepublic.com/en-de/about?jobId=8041296003&gh_jid=8041296003",
+   "firstSeen": "2026-12-03T03:47:34+00:00",
+   "postedAt": "2026-10-22T08:43:51-04:00"
+  },
   {
    "id": "ashby:mollie:6e7917c4-8194-48a9-8bfd-a8d5354938be",
    "company": "Mollie",
@@ -1100,7 +1222,7 @@
   {
    "id": "ashby:proxima-fusion:d3baea8a-fcf2-4df7-8fbd-c70d293ac76c",
    "company": "Proxima Fusion",
-   "title": "Working Student / Intern - Heating System",
+   "title": "Working Student/Intern, Heating System",
    "city": "Munich",
    "location": "Munich",
    "country": "Germany",
@@ -1565,7 +1687,7 @@
     "User Stories",
     "Process modeling",
     "Data analysis",
-    "Prompt Engineering",
+    "Prompt engineering",
     "Customer Experience"
    ],
    "summary": "The trainee will analyze customer interactions and processes to identify improvements for digital solutions, and collaborate with tech and business teams to develop chatbots and conversational AI applications by writing user stories and managing features. They will also prioritize use cases, evaluate metrics and customer feedback, and participate in agile product development and governance topics.",
@@ -1716,7 +1838,7 @@
     "Industrial Engineering",
     "Manufacturing Engineering",
     "Data analysis",
-    "Workflow Automation",
+    "Workflow automation",
     "Modelling techniques"
    ],
    "summary": "The intern will support the development of long-term capacity and capital strategies using data analysis and modeling techniques. They will also apply AI and workflow automation tools to analyze data, identify risks, and automate routine reporting and administrative workflows.",
@@ -3997,7 +4119,7 @@
    "family": "Data",
    "secondaryFamily": "Strategy & Ops",
    "skills": [
-    "Prompt Engineering",
+    "Prompt engineering",
     "Data analysis",
     "Power BI",
     "Excel",
@@ -4713,36 +4835,6 @@
    "postedAt": "2026-11-20T12:40:48.962+00:00"
   },
   {
-   "id": "recruitee:fastned:2835151",
-   "company": "Fastned",
-   "title": "Working Student - Procurement",
-   "city": "Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "country": "Netherlands",
-   "contract": "Working student",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Spend analysis",
-    "Market research",
-    "Supplier management"
-   ],
-   "summary": "The intern will analyze purchasing data to identify savings opportunities, conduct market research, and map supplier landscapes. They will also prepare supplier profiles, support commercial negotiations, and help maintain procurement templates and documentation.",
-   "startDate": "Immediately",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "On-site",
-   "url": "https://fastned.recruitee.com/o/working-student-procurement",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-20 10:17:17 UTC"
-  },
-  {
    "id": "recruitee:matera:1783520",
    "company": "Matera",
    "title": "Founders Associate/M&A - Praktikant/Werkstudent (m/w/d)",
@@ -5088,7 +5180,7 @@
     "AI",
     "Prototyping",
     "Software architecture",
-    "Prompt Engineering"
+    "Prompt engineering"
    ],
    "summary": "The intern will own and develop an AI project from prototype to production use for the team or customers. They will work directly alongside product, engineering, or go-to-market teams to ship, measure, and iterate based on real feedback.",
    "startDate": "ASAP",
@@ -5338,37 +5430,6 @@
    "url": "https://jobs.ashbyhq.com/enpal/b8f180ba-4429-49e6-866d-59e4379dfda4",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-09-28T14:03:29.567+00:00"
-  },
-  {
-   "id": "recruitee:matera:2510450",
-   "company": "Matera",
-   "title": "Stage - Bras droit CEO / Chief of Staff  (Paris)",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Market research",
-    "Financial modeling",
-    "Project management",
-    "Strategic analysis",
-    "M&A"
-   ],
-   "summary": "The intern will work within the CEO Office to manage strategic projects, market research, and M&A target evaluations. They will also assist in investor relations, board meeting preparation, and internal communications.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://matera.recruitee.com/o/stage-bras-droit-ceo-chief-of-staff-paris",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-09-25 14:57:29 UTC"
   },
   {
    "id": "ashby:enpal:cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e",
@@ -5813,36 +5874,6 @@
    "postedAt": "2026-11-13T10:09:22.591Z"
   },
   {
-   "id": "smartrecruiters:deliveryhero:744000161452755",
-   "company": "Delivery Hero",
-   "title": "Intern, Data Labeler (Arabic Speaker) - (Global Discovery, Consumer)",
-   "city": "Berlin",
-   "location": "Berlin, DE",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": null,
-   "skills": [
-    "Data labeling",
-    "Data quality assurance",
-    "Machine learning",
-    "Data analysis"
-   ],
-   "summary": "The intern will label and annotate images, text, audio, and video to support search and recommendation systems. They will also maintain high data quality by following guidelines and resolving discrepancies with the team.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "Arabic (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.smartrecruiters.com/deliveryhero/744000161452755",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-13T10:05:25.373Z"
-  },
-  {
    "id": "greenhouse:hellofresh:8383114",
    "company": "HelloFresh",
    "title": "Product Monetization Operations intern (M/F/X)",
@@ -5993,37 +6024,6 @@
    "url": "https://job-boards.greenhouse.io/catawiki/jobs/8264441",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-10-08T10:38:25-04:00"
-  },
-  {
-   "id": "greenhouse:traderepublicbank:8015727003",
-   "company": "Trade Republic",
-   "title": "Payroll Intern",
-   "city": "Headquarter",
-   "location": "Headquarter",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": "Finance & Legal",
-   "skills": [
-    "Excel",
-    "Personio",
-    "Payroll coordination",
-    "Document administration",
-    "Compliance"
-   ],
-   "summary": "The intern will support the monthly payroll cycle by collecting data, managing digital documents, and ensuring compliance across multiple locations. They will also act as the first point of contact for employee payroll inquiries and assist with onboarding sessions.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (professional)",
-    "German (B1/B2)"
-   ],
-   "remote": "Unknown",
-   "url": "https://traderepublic.com/en-de/about?jobId=8015727003&gh_jid=8015727003",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-10-07T10:50:24-04:00"
   },
   {
    "id": "ashby:enpal:957f224f-cef5-48cd-887c-0e2d2d822435",
@@ -7608,37 +7608,6 @@
    "postedAt": "2026-11-03T07:53:36-05:00"
   },
   {
-   "id": "greenhouse:celonis:7925721003",
-   "company": "Celonis",
-   "title": "AI & Management Consulting Intern (Value Engineering - DACH Market)",
-   "city": "Munich",
-   "location": "Munich, Germany",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Sales & Business Dev",
-   "skills": [
-    "Data analysis",
-    "SQL",
-    "Python",
-    "Business case modeling",
-    "Process mining"
-   ],
-   "summary": "The intern will analyze customer data to identify process inefficiencies, create business cases and presentations for C-level executives, and prototype AI and machine learning solutions on the Celonis platform. They will also collaborate with the sales team to translate customer pain points into actionable use cases and value propositions.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "German (business fluent)",
-    "English (business fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7925721003?gh_jid=7925721003",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-10-21T10:25:03-04:00"
-  },
-  {
    "id": "greenhouse:mirakl:6219180004",
    "company": "Mirakl",
    "title": "Solution Consultant Intern",
@@ -8355,37 +8324,6 @@
    "url": "https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-10-20T09:12:58-04:00"
-  },
-  {
-   "id": "ashby:backmarket:3f3b8727-f313-41f8-a1ef-68666ecb0a0f",
-   "company": "Back Market",
-   "title": "Affiliation Marketing Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": "Sales & Business Dev",
-   "skills": [
-    "Affiliate marketing",
-    "Excel",
-    "Google Sheets",
-    "Digital marketing",
-    "Business development"
-   ],
-   "summary": "The intern will support the performance marketing team by managing affiliate partners, optimizing campaign performance, and collaborating on promotional materials. They will also coordinate with internal teams to ensure consistent messaging and assist with everyday tasks related to partner operations.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/backmarket/3f3b8727-f313-41f8-a1ef-68666ecb0a0f",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-19T06:54:12.460+00:00"
   },
   {
    "id": "lever:vestiairecollective:084a8219-122c-48d6-93b1-c29c16b8299d",
