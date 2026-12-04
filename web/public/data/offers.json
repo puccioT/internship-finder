@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T04:13:26+00:00",
+ "generatedAt": "2026-12-04T05:38:39+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -441,34 +441,6 @@
    "postedAt": "2026-12-01 13:21:53 UTC"
   },
   {
-   "id": "greenhouse:hellofresh:8419263",
-   "company": "HelloFresh",
-   "title": "Working Student Packaging Engineering (all genders)",
-   "city": "Barleben",
-   "location": "Barleben, Saxony-Anhalt, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Logistics operations",
-    "Microsoft Office",
-    "Google Workspace",
-    "Quality control",
-    "Technical testing"
-   ],
-   "summary": "The student will conduct and organize various packaging tests such as drop and compression tests in the laboratory and distribution center. They will also support trials of new packaging materials on packaging lines and help maintain lab organization and equipment.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 12,
-   "languages": [],
-   "remote": "On-site",
-   "url": "https://careers.hellofresh.com/global/en/job/8419263?gh_jid=8419263",
-   "firstSeen": "2026-12-01T22:36:39+00:00",
-   "postedAt": "2026-11-30T03:35:22-05:00"
-  },
-  {
    "id": "recruitee:fastned:2844174",
    "company": "Fastned",
    "title": "Working Student - Marketing",
@@ -775,6 +747,37 @@
    "postedAt": "2026-11-27T12:55:58.628+00:00"
   },
   {
+   "id": "ashby:qonto:f1f33359-aaa5-4e33-a04c-115e1e2c5663",
+   "company": "Qonto",
+   "title": "Legal Intern - Corporate and M&A (6 months)",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Corporate law",
+    "M&A",
+    "Legal research",
+    "Contract drafting",
+    "Equity schemes"
+   ],
+   "summary": "The intern will support day-to-day general corporate matters, including preparing board meetings and managing employee equity schemes. They will also contribute across the full M&A lifecycle by drafting transaction documents and carrying out legal research.",
+   "startDate": "July 2027",
+   "startFrom": "2027-07",
+   "startTo": "2027-07",
+   "durationMonths": 6,
+   "languages": [
+    "French",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/qonto/f1f33359-aaa5-4e33-a04c-115e1e2c5663",
+   "firstSeen": "2026-11-29T17:04:51+00:00",
+   "postedAt": "2026-11-27T09:41:18.333+00:00"
+  },
+  {
    "id": "greenhouse:hellofresh:8420636",
    "company": "HelloFresh",
    "title": "Culinary Intern (f/m/x)",
@@ -1012,34 +1015,6 @@
    "url": "https://job-boards.greenhouse.io/mirakl/jobs/6271872004",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-26T10:27:35-05:00"
-  },
-  {
-   "id": "ashby:doctolib:a8c6599a-7aa7-4e0c-82e1-f8c410ff36f3",
-   "company": "Doctolib",
-   "title": "Stage - Business Data Analyst (x/f/m) - janvier 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": null,
-   "skills": [
-    "SQL",
-    "Tableau",
-    "Data analysis",
-    "Metabase",
-    "Data warehousing"
-   ],
-   "summary": "The intern will collect, clean, and analyze data to extract key insights regarding public health and product impact. They will also build dashboards and reports to communicate analytical results and propose data-driven recommendations.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/a8c6599a-7aa7-4e0c-82e1-f8c410ff36f3",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-26T09:47:16.100+00:00"
   },
   {
    "id": "ashby:voodoo:4ddbc278-8946-41f3-bf4e-da7b160e40d9",
@@ -4835,6 +4810,33 @@
    "postedAt": "2026-11-20T12:40:48.962+00:00"
   },
   {
+   "id": "recruitee:matera:2184071",
+   "company": "Matera",
+   "title": "Alternance - Assistant(e) de copropriété",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Alternance",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Sales & Business Dev",
+   "skills": [
+    "Property management",
+    "Customer support",
+    "Administrative management",
+    "Vendor management"
+   ],
+   "summary": "The apprentice will assist property managers with daily administrative, technical, and operational tasks such as managing quotes, supplier invoices, and insurance claims. They will also handle customer inquiries by email or phone and assist in preparing General Assemblies.",
+   "startDate": "ASAP",
+   "startFrom": "2026-11",
+   "startTo": "2026-11",
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Unknown",
+   "url": "https://matera.recruitee.com/o/alternance-assistante-de-copropriete",
+   "firstSeen": "2026-11-20T19:41:59+00:00",
+   "postedAt": "2026-11-19 08:48:16 UTC"
+  },
+  {
    "id": "recruitee:matera:1783520",
    "company": "Matera",
    "title": "Founders Associate/M&A - Praktikant/Werkstudent (m/w/d)",
@@ -5253,65 +5255,6 @@
    "url": "https://jobs.ashbyhq.com/upvest/17a72c33-8c12-4e1f-a1b8-2385e4af43d3",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-10-28T19:25:23.942+00:00"
-  },
-  {
-   "id": "greenhouse:flix:8874507002",
-   "company": "FlixBus",
-   "title": "Werkstudent Operational Planning (m/w/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Data management",
-    "Transport planning",
-    "Operations support"
-   ],
-   "summary": "The student will support the operational planning team by creating, updating, and managing train schedules and related data. They will also handle schedule changes, interface with internal and external partners, and assist with communication regarding operational disruptions.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "German (fluent)",
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://flix.careers/job/8874507002?gh_jid=8874507002",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-10-16T06:43:35-04:00"
-  },
-  {
-   "id": "greenhouse:flix:8894028002",
-   "company": "FlixBus",
-   "title": "Werkstudent Betriebsplanung (m/w/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Data management",
-    "Schedule planning"
-   ],
-   "summary": "The working student will support the operations and timetable planning team by creating and maintaining schedule data and processing timetable changes. They will also manage data reconciliation across various interfaces and assist with customer communication regarding schedule updates.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "German (fluent)",
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://flix.careers/job/8894028002?gh_jid=8894028002",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-10-16T06:43:33-04:00"
   },
   {
    "id": "ashby:billie:02abea78-d78f-4a3f-b1d2-ce38f8714cb8",
@@ -6240,36 +6183,6 @@
    "postedAt": "2026-09-15T12:20:45-04:00"
   },
   {
-   "id": "greenhouse:isaraerospace:4976775101",
-   "company": "Isar Aerospace",
-   "title": "Working Student Software Engineer (f/m/d)",
-   "city": "Parsdorf",
-   "location": "Parsdorf, Bavaria, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Node.js",
-    "C#",
-    "Git",
-    "SQL",
-    "Web development"
-   ],
-   "summary": "The intern will implement new features and improve in-house software used to operate test rigs and launch facilities. They will also contribute to full-stack, backend, and frontend development while helping automate engineering processes.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4976775101",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-09-15T09:08:16-04:00"
-  },
-  {
    "id": "ashby:enpal:5e53a3ab-c784-41d2-92a1-a103b92147e7",
    "company": "Enpal",
    "title": "Venture Development Intern (w/m/d)",
@@ -6572,37 +6485,6 @@
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4802021101",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-03-15T19:00:00-04:00"
-  },
-  {
-   "id": "greenhouse:hellofresh:7704587",
-   "company": "HelloFresh",
-   "title": "Growth Strategy Data Analyst - Intern (M/F/N)",
-   "city": "Paris",
-   "location": "Paris, Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "SQL",
-    "Excel",
-    "Tableau",
-    "Data analysis",
-    "A/B testing"
-   ],
-   "summary": "The intern will conduct deep-dive analyses on customer acquisition, retention, and pricing strategy while building dashboards and tracking key KPIs. They will also support A/B testing and provide actionable recommendations to the growth marketing team.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://careers.hellofresh.com/global/en/job/7704587?gh_jid=7704587",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-03-11T10:07:43-04:00"
   },
   {
    "id": "greenhouse:traderepublicbank:7550818003",
@@ -7253,32 +7135,6 @@
    "url": "https://jobs.lever.co/scaleway/c35a0a61-e30d-406f-955d-3455eb203a24",
    "firstSeen": "2026-11-20T10:34:32+00:00",
    "postedAt": "2026-11-18T14:50:19.499000+00:00"
-  },
-  {
-   "id": "lever:scaleway:967e311e-28f0-474e-9493-4a1fe0e78f77",
-   "company": "Scaleway",
-   "title": "Customer Success Management Low-Touch & Startup - Apprenticeship",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Customer Success",
-    "CRM",
-    "B2B SaaS"
-   ],
-   "summary": "The intern will manage a low-touch portfolio of startup clients to drive adoption and satisfaction. They will also assist in building scalable onboarding processes and analyze customer usage data.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Unknown",
-   "url": "https://jobs.lever.co/scaleway/967e311e-28f0-474e-9493-4a1fe0e78f77",
-   "firstSeen": "2026-11-20T10:34:32+00:00",
-   "postedAt": "2026-11-17T15:26:08.206000+00:00"
   },
   {
    "id": "greenhouse:platformsh:8936004002",
@@ -8840,37 +8696,6 @@
    "postedAt": "2026-09-08T10:06:46-04:00"
   },
   {
-   "id": "greenhouse:datadog:8129799",
-   "company": "Datadog",
-   "title": "IT Support Technician Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "IT support",
-    "Hardware troubleshooting",
-    "Software troubleshooting",
-    "MDM",
-    "SaaS tools"
-   ],
-   "summary": "The intern will provide technical support and customer service to employees, handling hardware and software provisioning, troubleshooting, and device management. They will also assist with security-related tasks, documentation, and IT workflows under supervision.",
-   "startDate": "February, March, April, May, or June 2027",
-   "startFrom": "2027-02",
-   "startTo": "2027-06",
-   "durationMonths": 6,
-   "languages": [
-    "English (great skills)",
-    "French (appreciated)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://careers.datadoghq.com/detail/8129799/?gh_jid=8129799",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-08T09:55:53-04:00"
-  },
-  {
    "id": "ashby:backmarket:2551ba06-5d98-4441-8919-e20e844cc15a",
    "company": "Back Market",
    "title": "Financial Planning & Analysis Intern",
@@ -9166,36 +8991,6 @@
    "url": "https://jobs.lever.co/malt/2ed4df4e-f6dc-469f-ba40-52dc5b5c508d",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2022-03-21T10:29:20.526000+00:00"
-  },
-  {
-   "id": "lever:malt:21ed80b0-8222-473e-b4b3-00db485df814",
-   "company": "Malt",
-   "title": "Stage - Support IT (Janvier 2027)",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "IT support",
-    "Hardware management",
-    "MDM tools",
-    "IT asset management",
-    "Technical documentation"
-   ],
-   "summary": "The intern will provide level 1 and 2 international tech support for employees and manage hardware deployment using MDM tools. Additionally, they will maintain global IT inventory and contribute to internal IT improvement projects and documentation.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/malt/21ed80b0-8222-473e-b4b3-00db485df814",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2021-04-07T16:01:12.023000+00:00"
   }
  ]
 }
