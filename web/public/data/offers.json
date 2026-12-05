@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:38:39+00:00",
+ "generatedAt": "2026-12-05T13:44:51+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,246 @@
  },
  "offers": [
   {
+   "id": "ashby:pennylane:eeb6c811-c162-4986-9260-67d93cc4c64a",
+   "company": "Pennylane",
+   "title": "Stage - Chef de projet événementiel",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Event management",
+    "Project management",
+    "Budgeting",
+    "Logistics coordination",
+    "Vendor management"
+   ],
+   "summary": "The intern will participate in the design, organization, and logistical coordination of B2B events for accountants and companies, including managing schedules, budgets, and vendors. They will also prepare internal briefs, contribute to project execution like Comptatech, and handle post-event follow-ups.",
+   "startDate": "January or February 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-02",
+   "durationMonths": 6,
+   "languages": [
+    "French (professional)",
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/pennylane/eeb6c811-c162-4986-9260-67d93cc4c64a",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04T18:31:14.384+00:00"
+  },
+  {
+   "id": "ashby:voodoo:09bf5635-28f3-4644-a942-93f23e1019ab",
+   "company": "Voodoo",
+   "title": "Business Development & Strategic Partnerships Intern",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Market research",
+    "Project management",
+    "Excel",
+    "Data analysis",
+    "Negotiation"
+   ],
+   "summary": "The intern will identify promising partners through market research and competitive analysis while supporting partnership opportunities from lead stage to post-closing management. They will also coordinate cross-functional projects and deliver reporting on project progress and KPIs to senior stakeholders.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (mandatory)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.ashbyhq.com/voodoo/09bf5635-28f3-4644-a942-93f23e1019ab",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04T12:13:50.163+00:00"
+  },
+  {
+   "id": "smartrecruiters:jobteaser:744000165214785",
+   "company": "JobTeaser",
+   "title": "AI Growth Ops - Alternance - Janvier 2027 H/F/X",
+   "city": "Paris",
+   "location": "Paris, FR",
+   "country": "France",
+   "contract": "Alternance",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Marketing & Growth",
+   "skills": [
+    "CRM management",
+    "Data analysis",
+    "Excel",
+    "Google Sheets",
+    "Web scraping",
+    "AI agents"
+   ],
+   "summary": "The intern will support the Revenue Operations team by managing CRM data quality, qualifying prospects, and developing scalable AI agents for lead generation. They will also analyze prospecting performance and help sales teams prioritize target accounts.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 12,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.smartrecruiters.com/jobteaser/744000165214785",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04T11:13:11.496Z"
+  },
+  {
+   "id": "smartrecruiters:deliveryhero:744000165210494",
+   "company": "Delivery Hero",
+   "title": "Working Student, Product Operations (Vendor)",
+   "city": "Berlin",
+   "location": "Berlin, DE",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Data",
+   "skills": [
+    "SQL",
+    "Excel",
+    "Tableau",
+    "Data analysis",
+    "Project management"
+   ],
+   "summary": "The intern will support global projects to improve vendor onboarding and early performance by analyzing data to uncover insights. They will also prepare presentations, dashboards, and playbooks while coordinating with product and regional teams.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 12,
+   "languages": [
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.smartrecruiters.com/deliveryhero/744000165210494",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04T10:40:59.152Z"
+  },
+  {
+   "id": "greenhouse:traderepublicbank:8225376003",
+   "company": "Trade Republic",
+   "title": "Talent Retention Intern",
+   "city": "Headquarter",
+   "location": "Headquarter",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "People & HR",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Excel",
+    "Google Sheets",
+    "Data analysis",
+    "Process optimization",
+    "Project management"
+   ],
+   "summary": "The intern will support the employee lifecycle by managing onboarding processes and coordinating strategic people projects. Additionally, they will optimize operational processes, analyze talent data, and organize engagement events.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [],
+   "remote": "Unknown",
+   "url": "https://traderepublic.com/en-de/about?jobId=8225376003&gh_jid=8225376003",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04T09:53:05-05:00"
+  },
+  {
+   "id": "ashby:doctolib:53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
+   "company": "Doctolib",
+   "title": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Go-to-market strategy",
+    "Market analysis",
+    "Product marketing",
+    "Competitive analysis",
+    "Customer journey mapping"
+   ],
+   "summary": "The intern will support the execution of go-to-market strategies and product launches for new software features and practice management solutions. They will analyze user needs along the customer journey and conduct market and competitor research to derive strategic recommendations.",
+   "startDate": "ASAP",
+   "startFrom": "2026-12",
+   "startTo": "2026-12",
+   "durationMonths": 6,
+   "languages": [
+    "German (C1)",
+    "English (C1)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/doctolib/53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04T09:10:17.757+00:00"
+  },
+  {
+   "id": "recruitee:fastned:2856024",
+   "company": "Fastned",
+   "title": "Working Student - Strategy",
+   "city": "Amsterdam",
+   "location": "Amsterdam, Netherlands",
+   "country": "Netherlands",
+   "contract": "Working student",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "Financial modeling",
+    "Strategic analysis",
+    "Data analysis",
+    "Presentation creation"
+   ],
+   "summary": "The intern will explore new market opportunities, build business cases, and conduct financial modeling to support strategic initiatives. They will also create data-driven presentations for senior leadership and the board.",
+   "startDate": "Mid January/ Begging of February 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-02",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://fastned.recruitee.com/o/working-student-strategy",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04 10:10:09 UTC"
+  },
+  {
+   "id": "greenhouse:catawiki:7942207",
+   "company": "Catawiki",
+   "title": "Talent Management Intern",
+   "city": "Netherlands",
+   "location": "Netherlands",
+   "country": "Netherlands",
+   "contract": "Stage",
+   "family": "People & HR",
+   "secondaryFamily": null,
+   "skills": [
+    "Recruiting",
+    "Google Sheets",
+    "Data analysis",
+    "Onboarding",
+    "Event coordination"
+   ],
+   "summary": "The intern will support the Talent Management team by leading the intern recruitment process, coordinating onboarding journeys and community events. They will also assist in designing learning journeys, managing HR administration, and creating training documentation.",
+   "startDate": "February 2027",
+   "startFrom": "2027-02",
+   "startTo": "2027-02",
+   "durationMonths": 6,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://job-boards.greenhouse.io/catawiki/jobs/7942207",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-05-19T09:33:08-04:00"
+  },
+  {
    "id": "ashby:pennylane:89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
    "company": "Pennylane",
    "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
@@ -238,7 +478,7 @@
    "secondaryFamily": "Product",
    "skills": [
     "AI tools",
-    "Prompt engineering",
+    "Prompt Engineering",
     "Workflow automation",
     "Project management",
     "Data analysis"
@@ -956,36 +1196,6 @@
    "postedAt": "2026-11-26T15:27:43.459000+00:00"
   },
   {
-   "id": "greenhouse:traderepublicbank:8218005003",
-   "company": "Trade Republic",
-   "title": "Process Operations Intern (f/d/m)",
-   "city": "London",
-   "location": "London",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Product",
-   "skills": [
-    "SQL",
-    "Process optimization",
-    "Data analysis",
-    "Project management"
-   ],
-   "summary": "The intern will assist the Product Operations team in designing and implementing scalable processes to support products and drive company growth. They will also coordinate customer communication and collaborate with cross-functional teams including Product, Engineering, Operations, Legal, and Compliance.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "German (plus)"
-   ],
-   "remote": "On-site",
-   "url": "https://traderepublic.com/en-de/about?jobId=8218005003&gh_jid=8218005003",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-26T12:24:59-05:00"
-  },
-  {
    "id": "greenhouse:mirakl:6271872004",
    "company": "Mirakl",
    "title": "Procurement intern",
@@ -1662,7 +1872,7 @@
     "User Stories",
     "Process modeling",
     "Data analysis",
-    "Prompt engineering",
+    "Prompt Engineering",
     "Customer Experience"
    ],
    "summary": "The trainee will analyze customer interactions and processes to identify improvements for digital solutions, and collaborate with tech and business teams to develop chatbots and conversational AI applications by writing user stories and managing features. They will also prioritize use cases, evaluate metrics and customer feedback, and participate in agile product development and governance topics.",
@@ -2786,68 +2996,6 @@
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Portfolio-Excellence-Intern---Hair-Care--Global-Consumer-Marketing-_595303",
    "firstSeen": "2026-11-20T20:31:38+00:00",
    "postedAt": "2026-11-20"
-  },
-  {
-   "id": "workday:salesforce:JR368617",
-   "company": "Salesforce",
-   "title": "Data Strategy Analytics Intern - February 2027",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Data",
-   "skills": [
-    "SQL",
-    "Snowflake",
-    "Data analysis",
-    "CRM",
-    "Market research"
-   ],
-   "summary": "The intern will extract, clean, and process business data to build and maintain analytical assets, forecasting models, and reporting dashboards. They will also assist in coordinating strategic projects, supporting business analysis, and developing in-depth market analyses.",
-   "startDate": "February 2027",
-   "startFrom": "2027-02",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Strategy-Analytics-Intern---February-2027_JR368617",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-11-19"
-  },
-  {
-   "id": "workday:salesforce:JR368786",
-   "company": "Salesforce",
-   "title": "Data Science & Analytics Intern, Alliances & Channels - February 2027",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Data analysis",
-    "Dashboard creation",
-    "AI/ML frameworks",
-    "Process optimization",
-    "Automation"
-   ],
-   "summary": "The intern will analyse data, create dashboards, and identify process optimisation opportunities. They will also implement automation solutions using AI-driven approaches to improve systems and processes.",
-   "startDate": "01 February 2027",
-   "startFrom": "2027-02",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Science---Analytics-Intern--Alliances---Channels---February-2027_JR368786-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-11-19"
   },
   {
    "id": "workday:pernodricard:JR-055411",
@@ -4094,7 +4242,7 @@
    "family": "Data",
    "secondaryFamily": "Strategy & Ops",
    "skills": [
-    "Prompt engineering",
+    "Prompt Engineering",
     "Data analysis",
     "Power BI",
     "Excel",
@@ -5169,35 +5317,6 @@
    "postedAt": "2026-11-06T15:34:08.758+00:00"
   },
   {
-   "id": "ashby:langdock:6e9e2672-851a-40e9-9c4e-0fb6cf351474",
-   "company": "Langdock",
-   "title": "Build Your Own Internship – m/f/d (min. 6 Months)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "AI",
-    "Prototyping",
-    "Software architecture",
-    "Prompt engineering"
-   ],
-   "summary": "The intern will own and develop an AI project from prototype to production use for the team or customers. They will work directly alongside product, engineering, or go-to-market teams to ship, measure, and iterate based on real feedback.",
-   "startDate": "ASAP",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 6,
-   "languages": [
-    "English (professional)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.ashbyhq.com/langdock/6e9e2672-851a-40e9-9c4e-0fb6cf351474",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-04T10:49:43.714+00:00"
-  },
-  {
    "id": "recruitee:matera:429725",
    "company": "Matera",
    "title": "Stage - Commercial·e / Sales / Business Developer",
@@ -5255,6 +5374,37 @@
    "url": "https://jobs.ashbyhq.com/upvest/17a72c33-8c12-4e1f-a1b8-2385e4af43d3",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-10-28T19:25:23.942+00:00"
+  },
+  {
+   "id": "ashby:doctolib:fa2db303-a58f-42b6-885f-b36ba6773683",
+   "company": "Doctolib",
+   "title": "Praktikum Product Marketing (x/f/m)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Product marketing",
+    "Go-to-market strategy",
+    "Customer journey analysis",
+    "Market research",
+    "Competitive analysis"
+   ],
+   "summary": "The intern will support the launch of new practice management software and features by contributing to go-to-market strategies and analyzing user needs. They will also conduct market and competitor research and collaborate cross-functionally with product and sales teams.",
+   "startDate": "ASAP",
+   "startFrom": "2026-11",
+   "startTo": "2026-11",
+   "durationMonths": 6,
+   "languages": [
+    "German (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/doctolib/fa2db303-a58f-42b6-885f-b36ba6773683",
+   "firstSeen": "2026-11-20T19:41:59+00:00",
+   "postedAt": "2026-10-20T07:24:23.722+00:00"
   },
   {
    "id": "ashby:billie:02abea78-d78f-4a3f-b1d2-ce38f8714cb8",
@@ -5788,35 +5938,6 @@
    "postedAt": "2026-11-17T04:55:42-05:00"
   },
   {
-   "id": "smartrecruiters:deliveryhero:744000161454849",
-   "company": "Delivery Hero",
-   "title": "Intern, Data Labeler (Spanish Speaker) - (Global Discovery, Consumer)",
-   "city": "Berlin",
-   "location": "Berlin, DE",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": null,
-   "skills": [
-    "Data labeling",
-    "Data analysis",
-    "Machine learning"
-   ],
-   "summary": "The intern will accurately label and annotate images, text, audio, and video data to support search and recommendation systems. They will also maintain data quality, resolve labeling discrepancies, and provide feedback to improve guidelines.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "Spanish (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.smartrecruiters.com/deliveryhero/744000161454849",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-13T10:09:22.591Z"
-  },
-  {
    "id": "greenhouse:hellofresh:8383114",
    "company": "HelloFresh",
    "title": "Product Monetization Operations intern (M/F/X)",
@@ -5846,37 +5967,6 @@
    "url": "https://careers.hellofresh.com/global/en/job/8383114?gh_jid=8383114",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-11-12T10:33:58-05:00"
-  },
-  {
-   "id": "greenhouse:catawiki:8358950",
-   "company": "Catawiki",
-   "title": "Communications Intern",
-   "city": "Netherlands",
-   "location": "Netherlands",
-   "country": "Netherlands",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Press release writing",
-    "Media outreach",
-    "Social media management",
-    "Press monitoring",
-    "Microsoft Office",
-    "Google Workspace"
-   ],
-   "summary": "The intern will support the communications team by drafting press materials, managing media outreach, and handling daily press monitoring and newsroom updates. They will also assist with corporate social media management, PR agency coordination, and various research and logistical tasks.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/catawiki/jobs/8358950",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-10T03:55:32-05:00"
   },
   {
    "id": "smartrecruiters:deliveryhero:744000159792689",
@@ -6119,37 +6209,6 @@
    "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/4953669101",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-09-25T06:44:02-04:00"
-  },
-  {
-   "id": "greenhouse:navvis:4972247101",
-   "company": "NavVis",
-   "title": "Working Student – Legal Operations (F/M/D)",
-   "city": "Munich Hybrid (NavVis GmbH)",
-   "location": "Munich Hybrid (NavVis GmbH)",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Legal research",
-    "Intellectual property",
-    "Knowledge management",
-    "Process improvement",
-    "Microsoft Office"
-   ],
-   "summary": "The student will coordinate intellectual property matters, evaluate and rollout legal technology including AI-powered solutions, and build AI-supported workflows. They will also manage knowledge bases, create internal documentation, conduct legal research, and support corporate and privacy matters.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (strong)",
-    "German (plus)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-09-21T03:54:48-04:00"
   },
   {
    "id": "greenhouse:isaraerospace:4977045101",
@@ -7196,37 +7255,6 @@
    "postedAt": "2026-11-04T15:41:35.583+00:00"
   },
   {
-   "id": "ashby:voodoo:d284a256-2429-4c44-ab5d-a50642f4bfc6",
-   "company": "Voodoo",
-   "title": "Growth Associate - Playable Ads strategy (End-of-study internship)",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Data analysis",
-    "Adobe Photoshop",
-    "A/B testing",
-    "Market research",
-    "Visual creation software"
-   ],
-   "summary": "The intern will analyze market and creative performance to benchmark competitor ads and review past campaigns. They will also develop creative concepts, run A/B tests, and contribute to the hands-on production of playable ad variations.",
-   "startDate": "January / February 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/voodoo/d284a256-2429-4c44-ab5d-a50642f4bfc6",
-   "firstSeen": "2026-11-20T10:34:32+00:00",
-   "postedAt": "2026-11-04T15:39:58.384+00:00"
-  },
-  {
    "id": "ashby:voodoo:5dcf5743-9f79-45c8-8081-501e89489a9d",
    "company": "Voodoo",
    "title": "Legal Intern - Labor Law/Droit Social - PPI Internship - July 2027",
@@ -7552,36 +7580,6 @@
    "postedAt": "2026-08-31T18:30:38-04:00"
   },
   {
-   "id": "greenhouse:celonis:7962340003",
-   "company": "Celonis",
-   "title": "Intern Technology & Management Consulting (Value Engineering)",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "SQL",
-    "Data analysis",
-    "Financial modeling",
-    "Business analytics"
-   ],
-   "summary": "The intern will analyze customer data to identify business process inefficiencies, quantify the financial impact of solutions, and create management-ready presentations. They will also support strategic business development and pitch the company's value proposition directly to clients and C-level stakeholders.",
-   "startDate": "October onwards",
-   "startFrom": "2027-10",
-   "startTo": "2027-10",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7962340003?gh_jid=7962340003",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-08-24T10:24:38-04:00"
-  },
-  {
    "id": "greenhouse:stripe:8097801",
    "company": "Stripe",
    "title": "Software Engineer, Intern (Summer or Winter)",
@@ -7609,37 +7607,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8097801",
    "firstSeen": "2026-11-18T22:58:37+00:00",
    "postedAt": "2026-08-17T09:46:14-04:00"
-  },
-  {
-   "id": "greenhouse:celonis:7767090003",
-   "company": "Celonis",
-   "title": "Intern AI & Management Consulting (Value Engineering)",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Data analysis",
-    "SQL",
-    "Financial modeling",
-    "Consulting",
-    "Process mining"
-   ],
-   "summary": "The intern will analyze customer data to identify business process inefficiencies and translate them into actionable use cases on the Celonis platform. They will also quantify the financial impact, build business cases, and present findings and AI value propositions to C-level stakeholders.",
-   "startDate": "October 2024",
-   "startFrom": "2024-10",
-   "startTo": "2024-10",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-07-01T11:04:27-04:00"
   },
   {
    "id": "ashby:lemlist:20e017c5-d063-43f3-9495-284085e6ca06",
@@ -8364,36 +8331,6 @@
    "postedAt": "2026-10-12T08:39:10.142+00:00"
   },
   {
-   "id": "greenhouse:mirakl:6220219004",
-   "company": "Mirakl",
-   "title": "Data & People analytics Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Project management",
-    "Data analysis",
-    "Excel",
-    "PowerPoint"
-   ],
-   "summary": "The intern will coordinate learning events and track participation feedback while curating learning content and creating practical resources. They will also support AI fluency initiatives by gathering use cases and organizing assessment data.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/mirakl/jobs/6220219004",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-08T08:40:41-04:00"
-  },
-  {
    "id": "ashby:doctolib:5ea0b36c-c76b-4f82-a81f-5da685910d8e",
    "company": "Doctolib",
    "title": "Stage - Product Content Manager Junior - Nantes (x/f/m)",
@@ -8930,36 +8867,6 @@
    "url": "https://job-boards.greenhouse.io/dataiku/jobs/5339585004",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2024-09-26T05:05:25-04:00"
-  },
-  {
-   "id": "greenhouse:mirakl:4846754004",
-   "company": "Mirakl",
-   "title": "Data & People analytics Apprentice - January 2027",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "People & HR",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Project management",
-    "Data analysis",
-    "Excel",
-    "PowerPoint"
-   ],
-   "summary": "The intern will coordinate learning events, curate learning content, and support AI fluency initiatives within the People team. They will also contribute to People projects, data accuracy, reporting, and process optimization.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 12,
-   "languages": [
-    "French (C2)",
-    "English (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/mirakl/jobs/4846754004",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2023-04-13T06:20:58-04:00"
   },
   {
    "id": "lever:malt:2ed4df4e-f6dc-469f-ba40-52dc5b5c508d",
