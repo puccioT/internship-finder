@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:52:57+00:00",
+ "generatedAt": "2026-12-07T15:43:01+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,68 @@
  },
  "offers": [
   {
+   "id": "greenhouse:grover:8226728003",
+   "company": "Grover",
+   "title": "Procurement/Direct Buying Working Student (m/w/x)",
+   "city": "Berlin HQ",
+   "location": "Berlin HQ",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Procurement",
+    "Google Sheets",
+    "Excel",
+    "Order management",
+    "Supplier management"
+   ],
+   "summary": "The intern will support the direct buying team by processing purchase orders, negotiating small orders, and preparing supplier payment runs. They will also maintain clean supplier data, follow up on deliveries, and build reporting trackers in Google Sheets.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 12,
+   "languages": [
+    "English (fluent)",
+    "German (plus)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.greenhouse.io/grover/jobs/8226728003",
+   "firstSeen": "2026-12-07T15:15:57+00:00",
+   "postedAt": "2026-12-07T09:22:13-05:00"
+  },
+  {
+   "id": "greenhouse:isaraerospace:5059776101",
+   "company": "Isar Aerospace",
+   "title": "Working Student, Launch Vehicle Structures (m/f/d)",
+   "city": "Parsdorf",
+   "location": "Parsdorf, Bavaria, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Finite Element Analysis",
+    "Python",
+    "Hypermesh",
+    "Nastran",
+    "GitLab",
+    "CAD"
+   ],
+   "summary": "The student will support the structural assessment of launch vehicle components using analytical methods and finite element analysis. They will also assist in instrumentation activities, develop Python-based analysis tools, and collaborate with engineering teams.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5059776101",
+   "firstSeen": "2026-12-07T15:15:57+00:00",
+   "postedAt": "2026-12-07T04:21:17-05:00"
+  },
+  {
    "id": "ashby:pennylane:eeb6c811-c162-4986-9260-67d93cc4c64a",
    "company": "Pennylane",
    "title": "Stage - Chef de projet événementiel",
@@ -380,36 +442,6 @@
    "postedAt": "2026-12-04T09:10:17.757+00:00"
   },
   {
-   "id": "recruitee:fastned:2856024",
-   "company": "Fastned",
-   "title": "Working Student - Strategy",
-   "city": "Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "country": "Netherlands",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Financial modeling",
-    "Strategic analysis",
-    "Data analysis",
-    "Presentation creation"
-   ],
-   "summary": "The intern will explore new market opportunities, build business cases, and conduct financial modeling to support strategic initiatives. They will also create data-driven presentations for senior leadership and the board.",
-   "startDate": "Mid January/ Begging of February 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://fastned.recruitee.com/o/working-student-strategy",
-   "firstSeen": "2026-12-05T13:18:30+00:00",
-   "postedAt": "2026-12-04 10:10:09 UTC"
-  },
-  {
    "id": "greenhouse:catawiki:7942207",
    "company": "Catawiki",
    "title": "Talent Management Intern",
@@ -558,37 +590,6 @@
    "url": "https://traderepublic.com/en-de/about?jobId=8041296003&gh_jid=8041296003",
    "firstSeen": "2026-12-03T03:47:34+00:00",
    "postedAt": "2026-10-22T08:43:51-04:00"
-  },
-  {
-   "id": "ashby:mollie:6e7917c4-8194-48a9-8bfd-a8d5354938be",
-   "company": "Mollie",
-   "title": "Working Student - Operations Specialist (In-Person Payments)",
-   "city": "Amsterdam",
-   "location": "Amsterdam",
-   "country": "Netherlands",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Zendesk",
-    "Looker",
-    "Google Sheets",
-    "Operations management",
-    "Customer support"
-   ],
-   "summary": "The student will oversee day-to-day fulfillment operations, terminal deliveries, and returns for in-person payments. They will also handle internal and external customer escalations and track hardware issues.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "Dutch (plus)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/mollie/6e7917c4-8194-48a9-8bfd-a8d5354938be",
-   "firstSeen": "2026-12-01T22:36:39+00:00",
-   "postedAt": "2026-12-01T15:30:58.338+00:00"
   },
   {
    "id": "smartrecruiters:nexthink:744000164547754",
@@ -5016,36 +5017,6 @@
    "postedAt": "2026-11-18 14:58:46 UTC"
   },
   {
-   "id": "recruitee:climeworks:2831389",
-   "company": "Climeworks",
-   "title": "Human Resources Intern – Recruiting & HR Projects (80 -100%)",
-   "city": "Zurich",
-   "location": "Zurich, Switzerland",
-   "country": "Switzerland",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": null,
-   "skills": [
-    "Recruitment",
-    "HR operations",
-    "HR systems",
-    "Data management"
-   ],
-   "summary": "The intern will independently manage the full internship recruitment process from sourcing to offer coordination and support day-to-day HR operations and reference letter preparation. Additionally, they will drive HR projects, maintain employee data across systems, and coordinate interviews with hiring managers.",
-   "startDate": "February or earlier",
-   "startFrom": "2027-02",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "German (good)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://climeworks.recruitee.com/o/human-resources-intern-recruiting-hr-projects-80-100",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-18 07:11:03 UTC"
-  },
-  {
    "id": "recruitee:matera:2587067",
    "company": "Matera",
    "title": "Stage - Service client : Onboarding",
@@ -5161,6 +5132,68 @@
    "url": "https://jobs.ashbyhq.com/upvest/d93327d3-6dfe-423a-9cff-eeb487e0020c",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-11-13T14:17:26.196+00:00"
+  },
+  {
+   "id": "greenhouse:flix:8938441002",
+   "company": "FlixBus",
+   "title": "Werkstudent Serivce Excellence (m/w/d)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "Microsoft Office",
+    "Contract management",
+    "Reporting",
+    "Data analysis"
+   ],
+   "summary": "The intern will coordinate with cleaning service providers and manage administrative tasks such as orders, contracts, and invoice verification. Additionally, they will create reports, analyze quality reports, and contribute to process improvement projects.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "German (C1)",
+    "English (C1)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://flix.careers/job/8938441002?gh_jid=8938441002",
+   "firstSeen": "2026-11-20T19:41:59+00:00",
+   "postedAt": "2026-11-13T09:09:47-05:00"
+  },
+  {
+   "id": "greenhouse:flix:8941030002",
+   "company": "FlixBus",
+   "title": "Werkstudent Dienstleistungsmanagement (m/w/d)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "Microsoft Office",
+    "Data analysis",
+    "Contract management",
+    "Reporting"
+   ],
+   "summary": "The intern will coordinate with cleaning service providers, manage orders, contracts, and invoices, and track quality metrics using Excel. They will also assist with reporting and participate in smaller process improvement projects.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "German (C1)",
+    "English (C1)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://flix.careers/job/8941030002?gh_jid=8941030002",
+   "firstSeen": "2026-11-20T19:41:59+00:00",
+   "postedAt": "2026-11-13T09:09:45-05:00"
   },
   {
    "id": "ashby:enpal:fdb35915-85a7-4616-bc78-c7db06e2411f",
@@ -5999,6 +6032,35 @@
    "postedAt": "2026-11-05T07:09:50.845Z"
   },
   {
+   "id": "greenhouse:navvis:5001671101",
+   "company": "NavVis",
+   "title": "Working Student - Electrical Engineering (F/M/D)",
+   "city": "Munich Hybrid (NavVis GmbH)",
+   "location": "Munich Hybrid (NavVis GmbH)",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "PCB design",
+    "Altium",
+    "Soldering",
+    "Oscilloscopes",
+    "Python",
+    "Embedded systems"
+   ],
+   "summary": "The student will build, test, and troubleshoot custom electrical prototypes and design printed circuit boards (PCBs) for mobile mapping systems. They will also collaborate with multidisciplinary teams to integrate electrical systems, validate hardware, and support production ramp-up.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://job-boards.eu.greenhouse.io/navvis/jobs/5001671101",
+   "firstSeen": "2026-11-20T19:24:04+00:00",
+   "postedAt": "2026-11-02T09:11:53-05:00"
+  },
+  {
    "id": "greenhouse:isaraerospace:5013229101",
    "company": "Isar Aerospace",
    "title": "Intern Learning and Development (m/f/d)",
@@ -6209,6 +6271,37 @@
    "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/4953669101",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-09-25T06:44:02-04:00"
+  },
+  {
+   "id": "greenhouse:navvis:4972247101",
+   "company": "NavVis",
+   "title": "Working Student – Legal Operations (F/M/D)",
+   "city": "Munich Hybrid (NavVis GmbH)",
+   "location": "Munich Hybrid (NavVis GmbH)",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Finance & Legal",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Legal research",
+    "Intellectual property",
+    "Knowledge management",
+    "Process improvement",
+    "Microsoft Office"
+   ],
+   "summary": "The student will coordinate intellectual property matters, evaluate and rollout legal technology including AI-powered solutions, and build AI-supported workflows. They will also manage knowledge bases, create internal documentation, conduct legal research, and support corporate and privacy matters.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (strong)",
+    "German (plus)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101",
+   "firstSeen": "2026-11-20T19:24:04+00:00",
+   "postedAt": "2026-09-21T03:54:48-04:00"
   },
   {
    "id": "greenhouse:isaraerospace:4977045101",
@@ -8027,37 +8120,6 @@
    "postedAt": "2026-11-03T10:00:09.128000+00:00"
   },
   {
-   "id": "ashby:pennylane:ea292941-2af0-4b45-9c60-50c2b2797375",
-   "company": "Pennylane",
-   "title": "Stage - Social Media Manager",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Copywriting",
-    "Video editing",
-    "Social media management",
-    "Content creation",
-    "Canva"
-   ],
-   "summary": "The intern will contribute to creating, planning, and publishing social media content across platforms like LinkedIn, Instagram, and TikTok while monitoring trends and community engagement. They will also coordinate video shoots, write scripts, and collaborate with internal teams to highlight company expertise and events.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "French (fluent)",
-    "English (professional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/pennylane/ea292941-2af0-4b45-9c60-50c2b2797375",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-30T14:19:36.337+00:00"
-  },
-  {
    "id": "ashby:alan:22f1cd8e-0cff-4a31-8bf6-547c0dba45a7",
    "company": "Alan",
    "title": "Summer Intern 2027 - Alan Summer Internship Program",
@@ -8147,37 +8209,6 @@
    "url": "https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-10-20T09:12:58-04:00"
-  },
-  {
-   "id": "lever:vestiairecollective:084a8219-122c-48d6-93b1-c29c16b8299d",
-   "company": "Vestiaire Collective",
-   "title": "Marketplace Performance Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "SQL",
-    "Excel",
-    "Data analysis",
-    "Business analysis",
-    "KPI tracking"
-   ],
-   "summary": "The intern will leverage data analysis and data models to monitor business performance, track KPIs, and identify growth opportunities for buyers and sellers. They will also communicate results and strategic insights to cross-functional teams.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": null,
-   "languages": [
-    "English (professional)",
-    "French (optional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/vestiairecollective/084a8219-122c-48d6-93b1-c29c16b8299d",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-16T14:59:35.272000+00:00"
   },
   {
    "id": "ashby:doctolib:dda0530c-043e-4ee5-8e82-f1e98c944af4",
@@ -8544,35 +8575,6 @@
    "url": "https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-09-16T10:08:26.983+00:00"
-  },
-  {
-   "id": "ashby:doctolib:7bc6da35-bae8-40a2-b45e-65d43c61dd73",
-   "company": "Doctolib",
-   "title": "Stage - Salesforce Support Associate (x/f/m)",
-   "city": "Nantes",
-   "location": "Nantes",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Salesforce",
-    "CRM administration",
-    "Data analysis",
-    "Dashboards"
-   ],
-   "summary": "The intern will provide daily support for the Salesforce CRM by handling user tickets, managing data quality, and creating dashboards. They will also participate in improvement projects by gathering feedback and collaborating with internal teams.",
-   "startDate": "janvier 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/7bc6da35-bae8-40a2-b45e-65d43c61dd73",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-15T14:04:44.121+00:00"
   },
   {
    "id": "greenhouse:datadog:8181440",
