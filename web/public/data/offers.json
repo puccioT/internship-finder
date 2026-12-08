@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:43:01+00:00",
+ "generatedAt": "2026-12-08T15:56:04+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,35 +198,148 @@
  },
  "offers": [
   {
-   "id": "greenhouse:grover:8226728003",
-   "company": "Grover",
-   "title": "Procurement/Direct Buying Working Student (m/w/x)",
-   "city": "Berlin HQ",
-   "location": "Berlin HQ",
-   "country": "Germany",
-   "contract": "Working student",
+   "id": "lever:scaleway:dbbc5b7c-edd7-44e0-bf1c-0c774a6926c0",
+   "company": "Scaleway",
+   "title": "Junior Accountant Apprentice - Apprenticeship",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Alternance",
    "family": "Finance & Legal",
    "secondaryFamily": null,
    "skills": [
-    "Procurement",
-    "Google Sheets",
+    "Accounting fundamentals",
     "Excel",
-    "Order management",
-    "Supplier management"
+    "SAGE X3",
+    "Account reconciliation"
    ],
-   "summary": "The intern will support the direct buying team by processing purchase orders, negotiating small orders, and preparing supplier payment runs. They will also maintain clean supplier data, follow up on deliveries, and build reporting trackers in Google Sheets.",
+   "summary": "The apprentice will process supplier and sales invoices, manage accounting correspondence, and prepare supplier payments. They will also handle account reconciliations, DEB declarations, and contribute to internal accounting documentation.",
+   "startDate": "February 2027",
+   "startFrom": "2027-02",
+   "startTo": "2027-02",
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Unknown",
+   "url": "https://jobs.lever.co/scaleway/dbbc5b7c-edd7-44e0-bf1c-0c774a6926c0",
+   "firstSeen": "2026-12-08T15:28:51+00:00",
+   "postedAt": "2026-12-08T09:22:38.709000+00:00"
+  },
+  {
+   "id": "greenhouse:flix:8976149002",
+   "company": "FlixBus",
+   "title": "Intern Brand Management (m/w/d)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Campaign management",
+    "Excel",
+    "PowerPoint",
+    "Data analysis",
+    "Market research"
+   ],
+   "summary": "The intern will support brand and product campaigns by rolling out assets, coordinating with agencies, and managing design elements such as maps and schedules. Additionally, they will assist with campaign reporting, competitor analysis, and logistics for photo shoots.",
+   "startDate": "Mid-January or early February",
+   "startFrom": "2027-01",
+   "startTo": "2027-02",
+   "durationMonths": 6,
+   "languages": [
+    "German (fluent)",
+    "English (good)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://flix.careers/job/8976149002?gh_jid=8976149002",
+   "firstSeen": "2026-12-08T15:28:51+00:00",
+   "postedAt": "2026-12-08T08:58:52-05:00"
+  },
+  {
+   "id": "greenhouse:flix:8973960002",
+   "company": "FlixBus",
+   "title": "Praktikant Brand Management (m/w/d)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Campaign management",
+    "Data analysis"
+   ],
+   "summary": "The intern will support product campaigns by rolling out assets across channels, managing design elements like maps and schedules, and coordinating with internal teams and agencies. Additionally, they will assist with campaign reporting, competitor analysis, and logistics for photo and video shoots.",
+   "startDate": "Mid-January or early February",
+   "startFrom": "2027-01",
+   "startTo": "2027-02",
+   "durationMonths": 6,
+   "languages": [
+    "German (fluent)",
+    "English (good)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://flix.careers/job/8973960002?gh_jid=8973960002",
+   "firstSeen": "2026-12-08T15:28:51+00:00",
+   "postedAt": "2026-12-08T08:54:53-05:00"
+  },
+  {
+   "id": "workday:puma:R44753",
+   "company": "Puma",
+   "title": "Intern Lifestyle Marketing Strategic Key Accounts Europe",
+   "city": "Utrecht",
+   "location": "Utrecht - PEG -Regional Hub",
+   "country": "Netherlands",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "PowerPoint",
+    "Excel",
+    "Campaign management",
+    "Data analysis"
+   ],
+   "summary": "The intern will support the planning and execution of seasonal marketing campaigns and key partner activations across European markets. They will coordinate with external agencies and internal stakeholders, handle campaign assets, and track performance results.",
    "startDate": "Unknown",
    "startFrom": null,
    "startTo": null,
-   "durationMonths": 12,
+   "durationMonths": null,
    "languages": [
     "English (fluent)",
-    "German (plus)"
+    "Dutch (preferred)"
    ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/grover/jobs/8226728003",
-   "firstSeen": "2026-12-07T15:15:57+00:00",
-   "postedAt": "2026-12-07T09:22:13-05:00"
+   "remote": "Unknown",
+   "url": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Utrecht---PEG--Regional-Hub/Intern-Lifestyle-Marketing-Strategic-Key-Accounts-Europe_R44753",
+   "firstSeen": "2026-12-08T15:28:51+00:00",
+   "postedAt": "2026-12-08"
+  },
+  {
+   "id": "personio:personio:2919785",
+   "company": "Personio",
+   "title": "Working Student Partnerships (d/f/m)",
+   "city": "Munich",
+   "location": "Munich",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [
+    "Partnerships",
+    "Business development",
+    "CRM"
+   ],
+   "summary": "The student will support the partnerships team in managing partner relationships and coordinating joint initiatives. They will also assist in tracking partnership metrics and collaborating with internal stakeholders.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Unknown",
+   "url": "https://personio.jobs.personio.de/job/2919785",
+   "firstSeen": "2026-12-08T15:28:51+00:00",
+   "postedAt": "2026-12-03T10:50:26+00:00"
   },
   {
    "id": "greenhouse:isaraerospace:5059776101",
@@ -986,37 +1099,6 @@
    "url": "https://jobs.ashbyhq.com/nabla/6f2c45f3-b832-4adc-a8e2-384a9195e6d0",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-27T12:55:58.628+00:00"
-  },
-  {
-   "id": "ashby:qonto:f1f33359-aaa5-4e33-a04c-115e1e2c5663",
-   "company": "Qonto",
-   "title": "Legal Intern - Corporate and M&A (6 months)",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Corporate law",
-    "M&A",
-    "Legal research",
-    "Contract drafting",
-    "Equity schemes"
-   ],
-   "summary": "The intern will support day-to-day general corporate matters, including preparing board meetings and managing employee equity schemes. They will also contribute across the full M&A lifecycle by drafting transaction documents and carrying out legal research.",
-   "startDate": "July 2027",
-   "startFrom": "2027-07",
-   "startTo": "2027-07",
-   "durationMonths": 6,
-   "languages": [
-    "French",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/qonto/f1f33359-aaa5-4e33-a04c-115e1e2c5663",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-27T09:41:18.333+00:00"
   },
   {
    "id": "greenhouse:hellofresh:8420636",
@@ -5134,68 +5216,6 @@
    "postedAt": "2026-11-13T14:17:26.196+00:00"
   },
   {
-   "id": "greenhouse:flix:8938441002",
-   "company": "FlixBus",
-   "title": "Werkstudent Serivce Excellence (m/w/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Microsoft Office",
-    "Contract management",
-    "Reporting",
-    "Data analysis"
-   ],
-   "summary": "The intern will coordinate with cleaning service providers and manage administrative tasks such as orders, contracts, and invoice verification. Additionally, they will create reports, analyze quality reports, and contribute to process improvement projects.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "German (C1)",
-    "English (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://flix.careers/job/8938441002?gh_jid=8938441002",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-13T09:09:47-05:00"
-  },
-  {
-   "id": "greenhouse:flix:8941030002",
-   "company": "FlixBus",
-   "title": "Werkstudent Dienstleistungsmanagement (m/w/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Microsoft Office",
-    "Data analysis",
-    "Contract management",
-    "Reporting"
-   ],
-   "summary": "The intern will coordinate with cleaning service providers, manage orders, contracts, and invoices, and track quality metrics using Excel. They will also assist with reporting and participate in smaller process improvement projects.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "German (C1)",
-    "English (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://flix.careers/job/8941030002?gh_jid=8941030002",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-13T09:09:45-05:00"
-  },
-  {
    "id": "ashby:enpal:fdb35915-85a7-4616-bc78-c7db06e2411f",
    "company": "Enpal",
    "title": "Praktikum KI-Lösungen & Automatisierung im Energiemarkt (m/w/d)",
@@ -5440,36 +5460,6 @@
    "postedAt": "2026-10-20T07:24:23.722+00:00"
   },
   {
-   "id": "ashby:billie:02abea78-d78f-4a3f-b1d2-ce38f8714cb8",
-   "company": "Billie",
-   "title": "Working Student Sales (m/f/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Salesforce",
-    "Lead generation",
-    "Pipeline analysis",
-    "Sales outreach"
-   ],
-   "summary": "The working student will conduct prospect research and outreach to book meetings, while managing smaller deals and inbound leads end-to-end. They will also support the sales team with reporting, pipeline analysis, and Salesforce maintenance.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "German (native)",
-    "English (C1)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/billie/02abea78-d78f-4a3f-b1d2-ce38f8714cb8",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-10-13T11:40:33.936+00:00"
-  },
-  {
    "id": "ashby:enpal:ff122601-f78f-4d4f-a66e-a2a5e9b9cd91",
    "company": "Enpal",
    "title": "Werkstudent:in Booking Manager:in (w/m/d)",
@@ -5556,6 +5546,37 @@
    "url": "https://jobs.ashbyhq.com/enpal/b8f180ba-4429-49e6-866d-59e4379dfda4",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-09-28T14:03:29.567+00:00"
+  },
+  {
+   "id": "recruitee:matera:2510450",
+   "company": "Matera",
+   "title": "Stage - Chief of Staff",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Market research",
+    "Financial modeling",
+    "Project management",
+    "Strategic analysis",
+    "M&A"
+   ],
+   "summary": "The intern will work within the CEO Office to manage strategic projects, market research, and M&A target evaluations. They will also assist in investor relations, board meeting preparation, and internal communications.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://matera.recruitee.com/o/stage-chief-of-staff",
+   "firstSeen": "2026-11-20T19:41:59+00:00",
+   "postedAt": "2026-09-25 14:57:29 UTC"
   },
   {
    "id": "ashby:enpal:cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e",
@@ -7056,36 +7077,6 @@
    "postedAt": "2026-08-07"
   },
   {
-   "id": "workable:withings:113C8A2B5F",
-   "company": "Withings",
-   "title": "Stage - Ingénieur Qualité Produit (H/F)",
-   "city": "Issy-les-Moulineaux",
-   "location": "Issy-les-Moulineaux, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "C",
-    "Arduino",
-    "CAD",
-    "Electronics"
-   ],
-   "summary": "The intern will investigate hardware and firmware product failures, analyze root causes, and deploy correction actions. They will also develop test benches (JIG), design calibration equipment, and participate in embedded software validation.",
-   "startDate": "Début janvier 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://apply.workable.com/j/113C8A2B5F",
-   "firstSeen": "2026-11-20T10:43:56+00:00",
-   "postedAt": "2026-07-24"
-  },
-  {
    "id": "workable:withings:A7F32BF119",
    "company": "Withings",
    "title": "Stage - Android Engineer (H/F)",
@@ -7528,12 +7519,42 @@
    "postedAt": "2025-03-14T11:02:31.432+00:00"
   },
   {
-   "id": "ashby:doctolib:4588a32b-f865-48ec-a2b3-2c89d735c7cb",
+   "id": "ashby:doctolib:170c2710-df1d-4630-8451-9433e959f4eb",
    "company": "Doctolib",
-   "title": "AI Engineer Intern (x/f/m) - Paris",
-   "city": "Paris",
-   "location": "Paris",
+   "title": "AI Engineer Intern (x/f/m) - Nantes",
+   "city": "Nantes",
+   "location": "Nantes",
    "country": "France",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Python",
+    "Machine learning",
+    "LLM",
+    "Git",
+    "APIs"
+   ],
+   "summary": "The intern will contribute to the development of AI-powered features by writing Python code, experimenting with large language models, and building prototypes. They will also participate in code reviews, automated testing, and technical discussions under the guidance of a mentor.",
+   "startDate": "March 2027",
+   "startFrom": "2027-03",
+   "startTo": "2027-03",
+   "durationMonths": 6,
+   "languages": [
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/doctolib/170c2710-df1d-4630-8451-9433e959f4eb",
+   "firstSeen": "2026-11-18T22:58:37+00:00",
+   "postedAt": "2026-11-18T09:16:36.030+00:00"
+  },
+  {
+   "id": "ashby:doctolib:2a909eff-070e-4c49-a305-5adf5aa5c5a2",
+   "company": "Doctolib",
+   "title": "AI Engineer intern (x/f/m) - Berlin",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
    "contract": "Stage",
    "family": "Engineering",
    "secondaryFamily": null,
@@ -7544,18 +7565,18 @@
     "Git",
     "APIs"
    ],
-   "summary": "The intern will contribute to the development of AI-powered features by writing Python code for prototypes, experiments, and backend components. They will also experiment with large language models, retrieval, and tool integration while participating in code reviews and automated testing.",
+   "summary": "The intern will contribute to the development of AI-powered features by writing Python code for prototypes, experiments, and backend components. They will also experiment with large language models, prompting techniques, and automated testing.",
    "startDate": "March 2027",
    "startFrom": "2027-03",
    "startTo": "2027-03",
    "durationMonths": 6,
    "languages": [
-    "English (professional)"
+    "English (fluent)"
    ],
    "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/4588a32b-f865-48ec-a2b3-2c89d735c7cb",
+   "url": "https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2",
    "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-11-18T09:14:20.236+00:00"
+   "postedAt": "2026-11-18T09:15:30.857+00:00"
   },
   {
    "id": "greenhouse:celonis:8156989003",
@@ -7731,34 +7752,6 @@
    "postedAt": "2026-11-13T07:31:42.908+00:00"
   },
   {
-   "id": "ashby:doctolib:450e24c0-03c4-4ab3-b0a7-030c0ced94d4",
-   "company": "Doctolib",
-   "title": "Stage - Développement Commercial et Performance Hospitalière (x/f/m) - janvier 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Google Sheets",
-    "Business development",
-    "Account management",
-    "Project management"
-   ],
-   "summary": "The intern will participate in the identification and prospecting of new hospital accounts and support key account managers in developing commercial opportunities. They will also analyze performance indicators and help optimize hospital usage of Doctolib solutions.",
-   "startDate": "janvier 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/450e24c0-03c4-4ab3-b0a7-030c0ced94d4",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-12T10:09:11.727+00:00"
-  },
-  {
    "id": "lever:vestiairecollective:ebbf1dbf-334b-4e2a-bc54-5f011dccc79c",
    "company": "Vestiaire Collective",
    "title": "Legal Intern IP/IT & Business Affairs - July 2027",
@@ -7784,37 +7777,6 @@
    "url": "https://jobs.lever.co/vestiairecollective/ebbf1dbf-334b-4e2a-bc54-5f011dccc79c",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-11-10T10:52:20.726000+00:00"
-  },
-  {
-   "id": "ashby:doctolib:0051914f-d7bf-4ceb-8c1f-d382560454b0",
-   "company": "Doctolib",
-   "title": "Stage - Chargé de Communication Globale (x/f/m) - janvier 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Corporate communication",
-    "Content creation",
-    "Social media monitoring",
-    "WordPress",
-    "Canva"
-   ],
-   "summary": "The intern will contribute to corporate communication campaigns, update assets, and monitor social media. They will also create corporate content and support key strategic projects such as website redesigns.",
-   "startDate": "Janvier 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French",
-    "English (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/0051914f-d7bf-4ceb-8c1f-d382560454b0",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-10T08:27:12.301+00:00"
   },
   {
    "id": "ashby:doctolib:87d4ab81-ce0f-412a-bacc-8869f4b4e647",
@@ -8209,36 +8171,6 @@
    "url": "https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-10-20T09:12:58-04:00"
-  },
-  {
-   "id": "ashby:doctolib:dda0530c-043e-4ee5-8e82-f1e98c944af4",
-   "company": "Doctolib",
-   "title": "Software Engineer Intern - Fullstack (x/f/m) - Berlin - March 2027",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Software development",
-    "Web development",
-    "TypeScript",
-    "Python",
-    "Java"
-   ],
-   "summary": "The intern will build and own features from design to deployment and collaborate with cross-functional teams to solve technical challenges. They will write clean and efficient code while exploring new technologies like AI and distributed systems.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/dda0530c-043e-4ee5-8e82-f1e98c944af4",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-12T11:21:38.765+00:00"
   },
   {
    "id": "ashby:doctolib:f3605428-4d4f-414c-88d1-787b55518e1c",
