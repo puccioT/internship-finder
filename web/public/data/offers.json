@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:56:04+00:00",
+ "generatedAt": "2026-12-09T18:22:48+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,217 @@
   ]
  },
  "offers": [
+  {
+   "id": "smartrecruiters:jobteaser:744000166244299",
+   "company": "JobTeaser",
+   "title": "AI Growth Ops Intern - Stage janvier 2027 H/F/X",
+   "city": "Paris",
+   "location": "Paris, FR",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Sales & Business Dev",
+   "skills": [
+    "CRM",
+    "Salesforce",
+    "Web scraping",
+    "Excel",
+    "AI agents"
+   ],
+   "summary": "The intern will support the Revenue Operations team by ensuring CRM data quality, enriching lead details, and building AI agents to automate business signal capture. They will also help sales teams prioritize target accounts and analyze prospection cadence performance to optimize operations.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.smartrecruiters.com/jobteaser/744000166244299",
+   "firstSeen": "2026-12-09T17:54:30+00:00",
+   "postedAt": "2026-12-09T14:43:45.916Z"
+  },
+  {
+   "id": "ashby:alan:7a2ae8a0-484e-4b74-9b74-09c294ba3e16",
+   "company": "Alan",
+   "title": "CTO Founder Associate - internship",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": "Product",
+   "skills": [
+    "Software engineering",
+    "Git",
+    "APIs",
+    "Databases",
+    "Cloud infrastructure"
+   ],
+   "summary": "The intern will build internal tools, AI agents, and ship features directly into production while working closely with engineering crews and the CTO. They will also run cross-team technical projects and explore new technologies to support company-wide priorities.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16",
+   "firstSeen": "2026-12-09T17:54:30+00:00",
+   "postedAt": "2026-12-09T13:12:19.022+00:00"
+  },
+  {
+   "id": "smartrecruiters:nexthink:744000166222695",
+   "company": "Nexthink",
+   "title": "Reception & Workplace Experience Intern (Current students or FreshGrads only)",
+   "city": "Lausanne",
+   "location": "Lausanne, CH",
+   "country": "Switzerland",
+   "contract": "Stage",
+   "family": "People & HR",
+   "secondaryFamily": null,
+   "skills": [
+    "Microsoft Office",
+    "Workplace management",
+    "Office administration",
+    "Event management",
+    "Process improvement"
+   ],
+   "summary": "The intern will manage reception duties, visitor registration, access procedures, and daily office administrative operations. They will also assist with employee lifecycle processes, internal events, and workplace process improvement projects.",
+   "startDate": "1st of March 2027",
+   "startFrom": "2027-03",
+   "startTo": "2027-03",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "On-site",
+   "url": "https://jobs.smartrecruiters.com/nexthink/744000166222695",
+   "firstSeen": "2026-12-09T17:54:30+00:00",
+   "postedAt": "2026-12-09T13:11:11.783Z"
+  },
+  {
+   "id": "lever:pigment:87e766dc-d567-4a2c-836d-c03cc084043b",
+   "company": "Pigment",
+   "title": "Social Media Intern",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Social media management",
+    "Content creation",
+    "Video editing",
+    "Graphic design",
+    "Data analysis"
+   ],
+   "summary": "The intern will support the day-to-day management of organic social channels such as LinkedIn and YouTube by scheduling content, monitoring engagement, and coordinating with external agencies. Additionally, they will create visual assets, manage the employee advocacy program, and generate performance reports to track content effectiveness.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.lever.co/pigment/87e766dc-d567-4a2c-836d-c03cc084043b",
+   "firstSeen": "2026-12-09T17:54:30+00:00",
+   "postedAt": "2026-12-09T10:03:38.962000+00:00"
+  },
+  {
+   "id": "greenhouse:deliveroo:8382795",
+   "company": "Deliveroo",
+   "title": "Account Manager - stage",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [
+    "Account management",
+    "Sales",
+    "Data analysis",
+    "Marketing campaign management"
+   ],
+   "summary": "The intern will support Account Managers in overseeing and animating a portfolio of supermarket and food merchant partners. Key tasks include analyzing store performance daily, contacting underperforming partners for operational support, ensuring Deliveroo tool adoption, and setting up marketing campaigns.",
+   "startDate": "Janvier 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [
+    "French (fluent)",
+    "English (professional)"
+   ],
+   "remote": "Unknown",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8382795",
+   "firstSeen": "2026-12-09T17:54:30+00:00",
+   "postedAt": "2026-12-09T04:26:53-05:00"
+  },
+  {
+   "id": "smartrecruiters:deliveryhero:744000166046809",
+   "company": "Delivery Hero",
+   "title": "Intern, Data Labeler (Arabic Speaker) - (Global Discovery, Consumer)",
+   "city": "Berlin",
+   "location": "Berlin, DE",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Data",
+   "secondaryFamily": null,
+   "skills": [
+    "Data labeling",
+    "Data analysis",
+    "Machine learning"
+   ],
+   "summary": "The intern will label and annotate images, text, audio, and video to support search and recommendation systems. They will also maintain data quality, resolve labeling discrepancies, and suggest improvements to guidelines.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "Arabic (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.smartrecruiters.com/deliveryhero/744000166046809",
+   "firstSeen": "2026-12-09T17:54:30+00:00",
+   "postedAt": "2026-12-08T18:47:20.671Z"
+  },
+  {
+   "id": "greenhouse:hellofresh:8230615",
+   "company": "HelloFresh",
+   "title": "Legal & Compliance Intern (f/m/x)",
+   "city": "Amsterdam",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "country": "Netherlands",
+   "contract": "Stage",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Contract law",
+    "Corporate compliance",
+    "Legal research",
+    "Contract review"
+   ],
+   "summary": "The intern will draft, review, and process standard commercial agreements and support the team with compliance tasks and regulatory obligations. Additionally, they will answer day-to-day legal questions from internal teams and conduct legal research.",
+   "startDate": "as soon as possible",
+   "startFrom": "2026-12",
+   "startTo": "2026-12",
+   "durationMonths": 5,
+   "languages": [
+    "English (fluent)",
+    "Dutch (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://careers.hellofresh.com/global/en/job/8230615?gh_jid=8230615",
+   "firstSeen": "2026-12-09T17:54:30+00:00",
+   "postedAt": "2026-09-24T11:26:12-04:00"
+  },
   {
    "id": "lever:scaleway:dbbc5b7c-edd7-44e0-bf1c-0c774a6926c0",
    "company": "Scaleway",
@@ -643,37 +854,6 @@
    "postedAt": "2026-12-02T16:23:01.488+00:00"
   },
   {
-   "id": "lever:malt:a59030a3-22de-483e-814a-084bdb1e8496",
-   "company": "Malt",
-   "title": "Revenue Operations - Intern (January 2027)",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Salesforce",
-    "Data analysis",
-    "SQL",
-    "CRM management",
-    "Data modeling"
-   ],
-   "summary": "The intern will lead a Salesforce integration project, optimize the CRM data model, and revamp sales dashboards to ensure data accuracy. They will also handle daily CRM support, investigate data inconsistencies, and empower commercial teams through documentation and workshops.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/malt/a59030a3-22de-483e-814a-084bdb1e8496",
-   "firstSeen": "2026-12-03T03:47:34+00:00",
-   "postedAt": "2026-12-02T09:23:48.090000+00:00"
-  },
-  {
    "id": "greenhouse:traderepublicbank:8041296003",
    "company": "Trade Republic",
    "title": "Intern- Executive Office (Strategy & Ops) Q4/26 & Q1/27",
@@ -703,36 +883,6 @@
    "url": "https://traderepublic.com/en-de/about?jobId=8041296003&gh_jid=8041296003",
    "firstSeen": "2026-12-03T03:47:34+00:00",
    "postedAt": "2026-10-22T08:43:51-04:00"
-  },
-  {
-   "id": "smartrecruiters:nexthink:744000164547754",
-   "company": "Nexthink",
-   "title": "Reception & Workplace Experience Intern (Current students or FreshGrads only)",
-   "city": "Lausanne",
-   "location": "Lausanne, CH",
-   "country": "Switzerland",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Microsoft Office",
-    "Customer service",
-    "Office administration",
-    "Event coordination"
-   ],
-   "summary": "The intern will manage reception duties, visitor access, and daily office operations while supporting employee lifecycle administration and internal events. They will also contribute to workplace projects and process improvements in collaboration with HR and IT teams.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.smartrecruiters.com/nexthink/744000164547754",
-   "firstSeen": "2026-12-01T22:36:39+00:00",
-   "postedAt": "2026-12-01T12:55:20.624Z"
   },
   {
    "id": "recruitee:matera:2305178",
@@ -5933,37 +6083,6 @@
    "postedAt": "2026-11-18T10:05:11-05:00"
   },
   {
-   "id": "ashby:proxima-fusion:e64e8fb6-8c4a-462c-ac0d-c3423df6549a",
-   "company": "Proxima Fusion",
-   "title": "Strategic Finance Intern",
-   "city": "Munich",
-   "location": "Munich",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Financial modeling",
-    "Excel",
-    "Financial reconciliation",
-    "Budgeting",
-    "Data analysis"
-   ],
-   "summary": "The intern will review, reconcile, and document long-term financial models and multi-year business plans. Additionally, they will build dashboards and automations to help teams answer financial questions.",
-   "startDate": "Immediately",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 3,
-   "languages": [
-    "English (fluent)",
-    "German (plus)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.ashbyhq.com/proxima-fusion/e64e8fb6-8c4a-462c-ac0d-c3423df6549a",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-17T08:48:04.391+00:00"
-  },
-  {
    "id": "greenhouse:catawiki:8395157",
    "company": "Catawiki",
    "title": "Accounting & Reporting Intern",
@@ -7227,37 +7346,6 @@
    "postedAt": "2025-10-13"
   },
   {
-   "id": "lever:brevo:cf2edccc-5591-4a09-aa9a-61d61e58b594",
-   "company": "Brevo",
-   "title": "Inbound SDR Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Lead generation",
-    "Sales prospecting",
-    "CRM",
-    "AI tools",
-    "SaaS sales"
-   ],
-   "summary": "The intern will contact inbound prospects using AI-powered lead generation tools and book qualified meetings for the Account Executives. They will also search for new leads and participate in discovery calls.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/brevo/cf2edccc-5591-4a09-aa9a-61d61e58b594",
-   "firstSeen": "2026-11-20T10:34:32+00:00",
-   "postedAt": "2026-11-19T14:07:57.454000+00:00"
-  },
-  {
    "id": "lever:scaleway:c35a0a61-e30d-406f-955d-3455eb203a24",
    "company": "Scaleway",
    "title": "Administrative Customer Care Officer - Internship",
@@ -7519,66 +7607,6 @@
    "postedAt": "2025-03-14T11:02:31.432+00:00"
   },
   {
-   "id": "ashby:doctolib:170c2710-df1d-4630-8451-9433e959f4eb",
-   "company": "Doctolib",
-   "title": "AI Engineer Intern (x/f/m) - Nantes",
-   "city": "Nantes",
-   "location": "Nantes",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "Machine learning",
-    "LLM",
-    "Git",
-    "APIs"
-   ],
-   "summary": "The intern will contribute to the development of AI-powered features by writing Python code, experimenting with large language models, and building prototypes. They will also participate in code reviews, automated testing, and technical discussions under the guidance of a mentor.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/170c2710-df1d-4630-8451-9433e959f4eb",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-11-18T09:16:36.030+00:00"
-  },
-  {
-   "id": "ashby:doctolib:2a909eff-070e-4c49-a305-5adf5aa5c5a2",
-   "company": "Doctolib",
-   "title": "AI Engineer intern (x/f/m) - Berlin",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "Machine learning",
-    "Natural language processing",
-    "Git",
-    "APIs"
-   ],
-   "summary": "The intern will contribute to the development of AI-powered features by writing Python code for prototypes, experiments, and backend components. They will also experiment with large language models, prompting techniques, and automated testing.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-11-18T09:15:30.857+00:00"
-  },
-  {
    "id": "greenhouse:celonis:8156989003",
    "company": "Celonis",
    "title": "Intern Strategic Program Management",
@@ -7837,37 +7865,6 @@
    "postedAt": "2026-11-06T18:20:33.265+00:00"
   },
   {
-   "id": "ashby:backmarket:154e6aa0-dbeb-4521-8135-3304118c822b",
-   "company": "Back Market",
-   "title": "Software Engineer Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "Databases",
-    "Software development",
-    "Git",
-    "Testing"
-   ],
-   "summary": "The intern will assist in developing and improving features while writing clean, well-tested code within agile engineering teams. They will also participate in code reviews, bug investigations, testing, and deployment activities.",
-   "startDate": "March/April 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-04",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/backmarket/154e6aa0-dbeb-4521-8135-3304118c822b",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-06T16:57:40.273+00:00"
-  },
-  {
    "id": "ashby:hcompany:ad445b6c-9054-4d59-a9dd-a9bdde9333f3",
    "company": "H Company",
    "title": "Legal Operations Intern",
@@ -8052,36 +8049,6 @@
    "postedAt": "2026-11-03T10:42:04.608+00:00"
   },
   {
-   "id": "lever:contentsquare:107a663c-ab04-4033-900c-2ed10090d645",
-   "company": "Contentsquare",
-   "title": "Apprentice – Procurement mainly SaaS",
-   "city": "Paris Area",
-   "location": "Paris Area, France",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Procurement",
-    "Contract negotiation",
-    "SaaS licensing",
-    "Vendor management"
-   ],
-   "summary": "The intern will support software application mapping, renewal planning, and vendor negotiations. They will also track cost optimization metrics and prepare dashboards and reports for key stakeholders.",
-   "startDate": "Beginning of 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-12",
-   "durationMonths": null,
-   "languages": [
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/contentsquare/107a663c-ab04-4033-900c-2ed10090d645",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-03T10:00:09.128000+00:00"
-  },
-  {
    "id": "ashby:alan:22f1cd8e-0cff-4a31-8bf6-547c0dba45a7",
    "company": "Alan",
    "title": "Summer Intern 2027 - Alan Summer Internship Program",
@@ -8201,36 +8168,6 @@
    "url": "https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-10-12T09:11:57.696+00:00"
-  },
-  {
-   "id": "ashby:doctolib:0ec84e52-5047-440c-9a67-e0d0898c9783",
-   "company": "Doctolib",
-   "title": "Software Engineering Intern - Fullstack (x/f/m) - Niort",
-   "city": "Niort",
-   "location": "Niort",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Software engineering",
-    "Web development",
-    "TypeScript",
-    "Python",
-    "Java"
-   ],
-   "summary": "The intern will build and own fullstack features alongside experienced engineers from design and development to testing and shipping. They will collaborate with cross-functional teams to solve complex technical challenges and create user-friendly healthcare tools.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/0ec84e52-5047-440c-9a67-e0d0898c9783",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-12T08:40:25.152+00:00"
   },
   {
    "id": "ashby:doctolib:b651081d-d5eb-4ffb-93e0-643b81bcfa1f",
@@ -8509,6 +8446,35 @@
    "postedAt": "2026-09-16T10:08:26.983+00:00"
   },
   {
+   "id": "ashby:doctolib:7bc6da35-bae8-40a2-b45e-65d43c61dd73",
+   "company": "Doctolib",
+   "title": "Stage - Salesforce Support Associate (x/f/m)",
+   "city": "Nantes",
+   "location": "Nantes",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Salesforce",
+    "CRM administration",
+    "Data analysis",
+    "Dashboards"
+   ],
+   "summary": "The intern will provide daily support for the Salesforce CRM by handling user tickets, managing data quality, and creating dashboards. They will also participate in improvement projects by gathering feedback and collaborating with internal teams.",
+   "startDate": "janvier 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/doctolib/7bc6da35-bae8-40a2-b45e-65d43c61dd73",
+   "firstSeen": "2026-11-15T13:14:08+00:00",
+   "postedAt": "2026-09-15T14:04:44.121+00:00"
+  },
+  {
    "id": "greenhouse:datadog:8181440",
    "company": "Datadog",
    "title": "Applied Science Intern",
@@ -8596,36 +8562,6 @@
    "url": "https://jobs.ashbyhq.com/backmarket/2551ba06-5d98-4441-8919-e20e844cc15a",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-09-07T14:05:06.511+00:00"
-  },
-  {
-   "id": "ashby:alan:d457e0f1-2418-4759-b4ed-e41fdff50bf0",
-   "company": "Alan",
-   "title": "CTO Founder Associate - internship",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Market analysis",
-    "Growth modeling",
-    "AI tools",
-    "Project management",
-    "Data analysis"
-   ],
-   "summary": "The intern will support the CTO and senior leaders on strategic priorities, including market analysis, AI implementation, and cross-functional projects. They will also coordinate internal communications, organize company events, and build new internal processes.",
-   "startDate": "Immediate",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/alan/d457e0f1-2418-4759-b4ed-e41fdff50bf0",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-08-03T08:33:52.099+00:00"
   },
   {
    "id": "lever:pigment:d025a757-a3df-4ef7-8344-bcd0de83933f",
