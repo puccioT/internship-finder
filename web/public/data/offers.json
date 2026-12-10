@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:22:48+00:00",
+ "generatedAt": "2026-12-10T20:06:44+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,67 @@
  },
  "offers": [
   {
+   "id": "ashby:mollie:222e098a-60a3-4af8-85b7-a992a65212dc",
+   "company": "Mollie",
+   "title": "Regional Marketing Intern - Benelux",
+   "city": "Amsterdam",
+   "location": "Amsterdam",
+   "country": "Netherlands",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Event management",
+    "Content creation",
+    "Email marketing",
+    "Project management"
+   ],
+   "summary": "The intern will independently manage and execute regional marketing projects and event logistics from conception to analysis. They will also coordinate content localization, own the merchant newsletter execution, and handle campaign administration.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "Dutch (fluent)",
+    "English (professional)",
+    "French (plus)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.ashbyhq.com/mollie/222e098a-60a3-4af8-85b7-a992a65212dc",
+   "firstSeen": "2026-12-10T19:39:56+00:00",
+   "postedAt": "2026-12-10T12:19:31.824+00:00"
+  },
+  {
+   "id": "workable:withings:831D2D2404",
+   "company": "Withings",
+   "title": "Stage Applied Science - Traitement du signal & acoustique (H/F)",
+   "city": "Issy-les-Moulineaux",
+   "location": "Issy-les-Moulineaux, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": "Data",
+   "skills": [
+    "Signal processing",
+    "Python",
+    "Acoustics",
+    "Data analysis",
+    "Embedded systems"
+   ],
+   "summary": "The intern will work on acoustic optimization and hardware prototyping for a connected stethoscope, developing signal processing algorithms to reduce noise and isolate heart and lung sounds. They will also analyze performance indicators and investigate field recordings to improve algorithm reliability.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (professional)"
+   ],
+   "remote": "Unknown",
+   "url": "https://apply.workable.com/j/831D2D2404",
+   "firstSeen": "2026-12-10T19:39:56+00:00",
+   "postedAt": "2026-12-10"
+  },
+  {
    "id": "smartrecruiters:jobteaser:744000166244299",
    "company": "JobTeaser",
    "title": "AI Growth Ops Intern - Stage janvier 2027 H/F/X",
@@ -322,7 +383,7 @@
   {
    "id": "greenhouse:deliveroo:8382795",
    "company": "Deliveroo",
-   "title": "Account Manager - stage",
+   "title": "Account Manager - Stage (6 mois)",
    "city": "Paris",
    "location": "Paris, France",
    "country": "France",
@@ -735,37 +796,6 @@
    "postedAt": "2026-12-04T09:53:05-05:00"
   },
   {
-   "id": "ashby:doctolib:53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
-   "company": "Doctolib",
-   "title": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Go-to-market strategy",
-    "Market analysis",
-    "Product marketing",
-    "Competitive analysis",
-    "Customer journey mapping"
-   ],
-   "summary": "The intern will support the execution of go-to-market strategies and product launches for new software features and practice management solutions. They will analyze user needs along the customer journey and conduct market and competitor research to derive strategic recommendations.",
-   "startDate": "ASAP",
-   "startFrom": "2026-12",
-   "startTo": "2026-12",
-   "durationMonths": 6,
-   "languages": [
-    "German (C1)",
-    "English (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
-   "firstSeen": "2026-12-05T13:18:30+00:00",
-   "postedAt": "2026-12-04T09:10:17.757+00:00"
-  },
-  {
    "id": "greenhouse:catawiki:7942207",
    "company": "Catawiki",
    "title": "Talent Management Intern",
@@ -852,37 +882,6 @@
    "url": "https://jobs.ashbyhq.com/alma/8c30f1ed-3c1b-4080-852e-2643441ecd55",
    "firstSeen": "2026-12-03T03:47:34+00:00",
    "postedAt": "2026-12-02T16:23:01.488+00:00"
-  },
-  {
-   "id": "greenhouse:traderepublicbank:8041296003",
-   "company": "Trade Republic",
-   "title": "Intern- Executive Office (Strategy & Ops) Q4/26 & Q1/27",
-   "city": "Headquarter",
-   "location": "Headquarter",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "SQL",
-    "Data analysis",
-    "Project management",
-    "Market research"
-   ],
-   "summary": "The intern will own high-impact strategic projects from hypothesis to execution, including market initiatives, process redesigns, and operational launches. They will also build data-driven analyses, conduct market research, and collaborate with cross-functional teams to support leadership decision-making.",
-   "startDate": "Q4/2026 or Q1/2027",
-   "startFrom": "2026-12",
-   "startTo": "2027-01",
-   "durationMonths": 3,
-   "languages": [
-    "German (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "On-site",
-   "url": "https://traderepublic.com/en-de/about?jobId=8041296003&gh_jid=8041296003",
-   "firstSeen": "2026-12-03T03:47:34+00:00",
-   "postedAt": "2026-10-22T08:43:51-04:00"
   },
   {
    "id": "recruitee:matera:2305178",
@@ -1005,36 +1004,6 @@
    "url": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Utrecht/Internship-Sales_R44602",
    "firstSeen": "2026-12-01T22:36:39+00:00",
    "postedAt": "2026-11-24"
-  },
-  {
-   "id": "lever:Pretto:f2bbff95-b4e1-4a8d-97ce-50ff79ef1b1f",
-   "company": "Pretto",
-   "title": "Stage Business Developer / Prospection Commerciale - Nantes - H/F",
-   "city": "Nantes",
-   "location": "Nantes",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Sales prospecting",
-    "Customer qualification",
-    "CRM",
-    "Customer negotiation",
-    "Pipeline management"
-   ],
-   "summary": "The intern will generate qualified commercial opportunities by contacting and qualifying incoming leads through calls, SMS, and emails. They will work closely with mortgage experts to transform prospects into finalized financing projects.",
-   "startDate": "November",
-   "startFrom": "2027-11",
-   "startTo": "2027-11",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/Pretto/f2bbff95-b4e1-4a8d-97ce-50ff79ef1b1f",
-   "firstSeen": "2026-12-01T22:36:39+00:00",
-   "postedAt": "2026-10-23T09:03:13.993000+00:00"
   },
   {
    "id": "greenhouse:raisin:5054820101",
@@ -5338,34 +5307,6 @@
    "postedAt": "2026-11-16T13:57:15.245+00:00"
   },
   {
-   "id": "ashby:upvest:d93327d3-6dfe-423a-9cff-eeb487e0020c",
-   "company": "Upvest",
-   "title": "Strategy Intern (f/m/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Market research",
-    "Data analysis",
-    "Project management",
-    "Financial analysis",
-    "Strategic planning"
-   ],
-   "summary": "The intern will support high-stakes strategic projects, board meetings, and leadership offsites while helping to run company OKRs and market expansion initiatives. They will also own independent work packages and collaborate cross-functionally with senior leadership.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 4,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/upvest/d93327d3-6dfe-423a-9cff-eeb487e0020c",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-13T14:17:26.196+00:00"
-  },
-  {
    "id": "ashby:enpal:fdb35915-85a7-4616-bc78-c7db06e2411f",
    "company": "Enpal",
    "title": "Praktikum KI-Lösungen & Automatisierung im Energiemarkt (m/w/d)",
@@ -5489,37 +5430,6 @@
    "postedAt": "2026-11-09T17:14:05.350+00:00"
   },
   {
-   "id": "ashby:parloa:6ed1789d-be4b-4337-9c0e-d8b9d49a40c1",
-   "company": "Parloa",
-   "title": "Finance Systems Intern",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "ERP systems",
-    "NetSuite",
-    "Salesforce",
-    "SAP",
-    "Spreadsheets",
-    "SQL"
-   ],
-   "summary": "The intern will help run and improve quote-to-cash systems by managing billing operations, configuring financial systems, and ensuring cross-system data integrity. Additionally, they will triage issues, support month-end close processes, and lead a process automation project.",
-   "startDate": "ASAP",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/parloa/6ed1789d-be4b-4337-9c0e-d8b9d49a40c1",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-06T15:34:08.758+00:00"
-  },
-  {
    "id": "recruitee:matera:429725",
    "company": "Matera",
    "title": "Stage - Commercial·e / Sales / Business Developer",
@@ -5579,9 +5489,9 @@
    "postedAt": "2026-10-28T19:25:23.942+00:00"
   },
   {
-   "id": "ashby:doctolib:fa2db303-a58f-42b6-885f-b36ba6773683",
+   "id": "ashby:doctolib:11e1a6db-f039-481f-98f2-6eb98698dfec",
    "company": "Doctolib",
-   "title": "Praktikum Product Marketing (x/f/m)",
+   "title": "Praktikum Campaign Management (x/f/m)",
    "city": "Berlin",
    "location": "Berlin",
    "country": "Germany",
@@ -5589,25 +5499,25 @@
    "family": "Marketing & Growth",
    "secondaryFamily": null,
    "skills": [
-    "Product marketing",
-    "Go-to-market strategy",
-    "Customer journey analysis",
-    "Market research",
-    "Competitive analysis"
+    "Campaign management",
+    "Tableau",
+    "Canva",
+    "WordPress",
+    "Data analysis"
    ],
-   "summary": "The intern will support the launch of new practice management software and features by contributing to go-to-market strategies and analyzing user needs. They will also conduct market and competitor research and collaborate cross-functionally with product and sales teams.",
-   "startDate": "ASAP",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
+   "summary": "The intern will support the campaign management team by tracking campaign performance, preparing reports for clients, and managing campaigns from preparation to launch and evaluation. They will also analyze customer satisfaction, help develop dashboards, and work with tools like Tableau, Canva, and WordPress.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
    "durationMonths": 6,
    "languages": [
-    "German (fluent)",
-    "English (fluent)"
+    "German (C1)",
+    "English (very good)"
    ],
    "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/fa2db303-a58f-42b6-885f-b36ba6773683",
+   "url": "https://jobs.ashbyhq.com/doctolib/11e1a6db-f039-481f-98f2-6eb98698dfec",
    "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-10-20T07:24:23.722+00:00"
+   "postedAt": "2026-10-23T13:26:07.387+00:00"
   },
   {
    "id": "ashby:enpal:ff122601-f78f-4d4f-a66e-a2a5e9b9cd91",
@@ -5637,37 +5547,6 @@
    "url": "https://jobs.ashbyhq.com/enpal/ff122601-f78f-4d4f-a66e-a2a5e9b9cd91",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-10-08T11:51:50.750+00:00"
-  },
-  {
-   "id": "greenhouse:tide:8006663003",
-   "company": "Tide",
-   "title": "Werkstudent:in (m/w/d) – UX Copywriting",
-   "city": "Berlin",
-   "location": "Berlin, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Design",
-   "secondaryFamily": "Marketing & Growth",
-   "skills": [
-    "UX Copywriting",
-    "Content Design",
-    "UX/UI design",
-    "Localization",
-    "Copywriting"
-   ],
-   "summary": "The intern will write microcopy for app screens and product experiences, collaborating with designers and product teams to localize the product for the German market. Additionally, they will test and optimize texts to ensure users understand on-screen instructions quickly and effortlessly.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "German (native)",
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8006663003",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-09-29T05:36:59-04:00"
   },
   {
    "id": "ashby:enpal:b8f180ba-4429-49e6-866d-59e4379dfda4",
@@ -6201,36 +6080,6 @@
    "postedAt": "2026-11-02T09:11:53-05:00"
   },
   {
-   "id": "greenhouse:isaraerospace:5013229101",
-   "company": "Isar Aerospace",
-   "title": "Intern Learning and Development (m/f/d)",
-   "city": "Parsdorf",
-   "location": "Parsdorf, Bavaria, Germany",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": null,
-   "skills": [
-    "Learning Management System",
-    "Microsoft Office",
-    "Data analysis",
-    "Project management"
-   ],
-   "summary": "The intern will support the Learning and Development team by coordinating training sessions, managing the Learning Management System, and contributing to employee development projects. They will also analyze learning feedback, research L&D trends, and provide administrative support for learning activities.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "German (fluent)"
-   ],
-   "remote": "On-site",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5013229101",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-10-27T08:07:08-04:00"
-  },
-  {
    "id": "greenhouse:catawiki:8264441",
    "company": "Catawiki",
    "title": "IT Systems & Services Intern",
@@ -6349,37 +6198,6 @@
    "url": "https://jobs.ashbyhq.com/enpal/b75bf6b5-f1af-4a3c-9ead-33e9ab819b85",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-09-30T12:07:43.906+00:00"
-  },
-  {
-   "id": "greenhouse:raisin:4987560101",
-   "company": "Raisin",
-   "title": "Working Student Deposit Operations (m/f/d)",
-   "city": "Berlin",
-   "location": "Berlin, Berlin, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Data analysis",
-    "Reconciliation",
-    "Operations support",
-    "Process optimization"
-   ],
-   "summary": "The intern will execute and supervise real-time automated payment flows while conducting daily reconciliations between internal ledgers and partner bank data. They will also manage operational liaison for partner banks, coordinate tech enhancements, and help optimize deposit processes.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (C1)",
-    "German (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/4987560101",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-09-29T11:23:47-04:00"
   },
   {
    "id": "greenhouse:raisin:4953669101",
@@ -7607,33 +7425,6 @@
    "postedAt": "2025-03-14T11:02:31.432+00:00"
   },
   {
-   "id": "greenhouse:celonis:8156989003",
-   "company": "Celonis",
-   "title": "Intern Strategic Program Management",
-   "city": "Munich",
-   "location": "Munich, Germany",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Data analysis",
-    "Project management",
-    "Financial modeling",
-    "Stakeholder management"
-   ],
-   "summary": "The intern will support the steering and execution of strategic programs by designing conceptual frameworks, conducting data analysis, and coordinating multiple streams. They will also track progress, identify risks, and report outcomes directly to executive management.",
-   "startDate": "December/January 2026/2027",
-   "startFrom": "2026-12",
-   "startTo": "2027-01",
-   "durationMonths": 5,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-11-03T07:53:36-05:00"
-  },
-  {
    "id": "greenhouse:mirakl:6219180004",
    "company": "Mirakl",
    "title": "Solution Consultant Intern",
@@ -7751,6 +7542,37 @@
    "postedAt": "2026-08-17T09:46:14-04:00"
   },
   {
+   "id": "greenhouse:celonis:7767090003",
+   "company": "Celonis",
+   "title": "Intern AI & Management Consulting (Value Engineering)",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Data analysis",
+    "SQL",
+    "Financial modeling",
+    "Consulting",
+    "Process mining"
+   ],
+   "summary": "The intern will analyze customer data to identify business process inefficiencies and translate them into actionable use cases on the Celonis platform. They will also quantify the financial impact, build business cases, and present findings and AI value propositions to C-level stakeholders.",
+   "startDate": "October 2024",
+   "startFrom": "2024-10",
+   "startTo": "2024-10",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "French (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003",
+   "firstSeen": "2026-11-18T22:58:37+00:00",
+   "postedAt": "2026-07-01T11:04:27-04:00"
+  },
+  {
    "id": "ashby:lemlist:20e017c5-d063-43f3-9495-284085e6ca06",
    "company": "Lemlist",
    "title": "BDR intern",
@@ -7778,33 +7600,6 @@
    "url": "https://jobs.ashbyhq.com/lemlist/20e017c5-d063-43f3-9495-284085e6ca06",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-11-13T07:31:42.908+00:00"
-  },
-  {
-   "id": "lever:vestiairecollective:ebbf1dbf-334b-4e2a-bc54-5f011dccc79c",
-   "company": "Vestiaire Collective",
-   "title": "Legal Intern IP/IT & Business Affairs - July 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Legal research",
-    "Contract drafting",
-    "IP law",
-    "IT law"
-   ],
-   "summary": "The intern will assist the legal team with intellectual property, information technology, and business affairs matters. They will participate in drafting contracts, conducting legal research, and supporting operational legal needs.",
-   "startDate": "July 2027",
-   "startFrom": "2027-07",
-   "startTo": "2027-07",
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.lever.co/vestiairecollective/ebbf1dbf-334b-4e2a-bc54-5f011dccc79c",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-10T10:52:20.726000+00:00"
   },
   {
    "id": "ashby:doctolib:87d4ab81-ce0f-412a-bacc-8869f4b4e647",
