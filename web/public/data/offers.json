@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:06:44+00:00",
+ "generatedAt": "2026-12-11T21:17:28+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,186 @@
  },
  "offers": [
   {
+   "id": "ashby:qonto:9c2adc53-3573-4ada-86b5-65fe542fe151",
+   "company": "Qonto",
+   "title": "Partner Success Intern",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [
+    "Customer success",
+    "Account management",
+    "CRM",
+    "Administrative support"
+   ],
+   "summary": "The intern will follow up with accounting firms and their referred clients to help move account openings forward and collect necessary documents. Additionally, they will manage weekly routines, use internal databases and Claude-based tools, and assist with booking meetings and calling dormant partner firms.",
+   "startDate": "ASAP",
+   "startFrom": "2026-12",
+   "startTo": "2026-12",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/qonto/9c2adc53-3573-4ada-86b5-65fe542fe151",
+   "firstSeen": "2026-12-11T20:49:56+00:00",
+   "postedAt": "2026-12-11T12:54:57.756+00:00"
+  },
+  {
+   "id": "greenhouse:isaraerospace:5075372101",
+   "company": "Isar Aerospace",
+   "title": "Working Student, Propulsion (f/m/d)",
+   "city": "Parsdorf",
+   "location": "Parsdorf, Bavaria, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Python",
+    "Data analysis",
+    "Programming",
+    "Test evaluation"
+   ],
+   "summary": "The intern will develop and implement automated propulsion test evaluation workflows using in-house software and collaborate with engineers to migrate test evaluations. They will also contribute to standardized test data analysis, reporting, and documentation.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5075372101",
+   "firstSeen": "2026-12-11T20:49:56+00:00",
+   "postedAt": "2026-12-11T09:21:06-05:00"
+  },
+  {
+   "id": "greenhouse:helsing:5076170101",
+   "company": "Helsing",
+   "title": "Finance Working Student",
+   "city": "Munich",
+   "location": "Munich",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "Data entry",
+    "Accounts payable",
+    "Financial reporting"
+   ],
+   "summary": "The working student will support the finance team with accounts payable tasks, including checking supplier invoices, entering data, and matching documents to orders. They will also handle supplier queries, keep records organised, and assist in preparing financial reports.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "English",
+    "German"
+   ],
+   "remote": "Hybrid",
+   "url": "https://helsing.ai/jobs/5076170101?gh_jid=5076170101",
+   "firstSeen": "2026-12-11T20:49:56+00:00",
+   "postedAt": "2026-12-11T08:55:21-05:00"
+  },
+  {
+   "id": "greenhouse:celonis:8068519003",
+   "company": "Celonis",
+   "title": "Working Student - Master's Thesis in Process Intelligence",
+   "city": "Aachen",
+   "location": "Aachen, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Engineering",
+   "secondaryFamily": "Data",
+   "skills": [
+    "Process mining",
+    "Python",
+    "Java",
+    "Data analysis",
+    "Algorithms"
+   ],
+   "summary": "The student will define and execute an innovative Master's thesis project focused on process intelligence research and algorithmic development. They will use the Celonis platform to prototype, implement, and evaluate experimental solutions and benchmark performance.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "German"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8068519003?gh_jid=8068519003",
+   "firstSeen": "2026-12-11T20:49:56+00:00",
+   "postedAt": "2026-12-11T07:46:53-05:00"
+  },
+  {
+   "id": "greenhouse:navvis:5058255101",
+   "company": "NavVis",
+   "title": "Working Student Sales Enablement",
+   "city": "Munich Hybrid (NavVis GmbH)",
+   "location": "Munich Hybrid (NavVis GmbH)",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Sales enablement",
+    "Sales operations",
+    "Video creation",
+    "E-learning",
+    "CRM"
+   ],
+   "summary": "The student will build and improve sales enablement resources, such as Seismic pages and digital sales room templates. They will also create training videos using Synthesia and coordinate training sessions and onboarding materials.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.eu.greenhouse.io/navvis/jobs/5058255101",
+   "firstSeen": "2026-12-11T20:49:56+00:00",
+   "postedAt": "2026-12-11T03:10:25-05:00"
+  },
+  {
+   "id": "greenhouse:raisin:5075013101",
+   "company": "Raisin",
+   "title": "Working Student KYC Operations (f/m/d)",
+   "city": "Berlin",
+   "location": "Berlin, Berlin, Germany; Hamburg",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "KYC",
+    "Compliance",
+    "AML",
+    "Data analysis",
+    "Risk assessment"
+   ],
+   "summary": "The working student will conduct customer onboarding and verification, performing KYC checks, sanctions screening, and periodic account reviews. They will also ensure regulatory compliance and contribute to process improvements for the financial platform.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5075013101",
+   "firstSeen": "2026-12-11T20:49:56+00:00",
+   "postedAt": "2026-12-11T02:16:53-05:00"
+  },
+  {
    "id": "ashby:mollie:222e098a-60a3-4af8-85b7-a992a65212dc",
    "company": "Mollie",
    "title": "Regional Marketing Intern - Benelux",
@@ -257,37 +437,6 @@
    "url": "https://apply.workable.com/j/831D2D2404",
    "firstSeen": "2026-12-10T19:39:56+00:00",
    "postedAt": "2026-12-10"
-  },
-  {
-   "id": "smartrecruiters:jobteaser:744000166244299",
-   "company": "JobTeaser",
-   "title": "AI Growth Ops Intern - Stage janvier 2027 H/F/X",
-   "city": "Paris",
-   "location": "Paris, FR",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Sales & Business Dev",
-   "skills": [
-    "CRM",
-    "Salesforce",
-    "Web scraping",
-    "Excel",
-    "AI agents"
-   ],
-   "summary": "The intern will support the Revenue Operations team by ensuring CRM data quality, enriching lead details, and building AI agents to automate business signal capture. They will also help sales teams prioritize target accounts and analyze prospection cadence performance to optimize operations.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.smartrecruiters.com/jobteaser/744000166244299",
-   "firstSeen": "2026-12-09T17:54:30+00:00",
-   "postedAt": "2026-12-09T14:43:45.916Z"
   },
   {
    "id": "ashby:alan:7a2ae8a0-484e-4b74-9b74-09c294ba3e16",
@@ -704,38 +853,6 @@
    "url": "https://jobs.ashbyhq.com/voodoo/09bf5635-28f3-4644-a942-93f23e1019ab",
    "firstSeen": "2026-12-05T13:18:30+00:00",
    "postedAt": "2026-12-04T12:13:50.163+00:00"
-  },
-  {
-   "id": "smartrecruiters:jobteaser:744000165214785",
-   "company": "JobTeaser",
-   "title": "AI Growth Ops - Alternance - Janvier 2027 H/F/X",
-   "city": "Paris",
-   "location": "Paris, FR",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Marketing & Growth",
-   "skills": [
-    "CRM management",
-    "Data analysis",
-    "Excel",
-    "Google Sheets",
-    "Web scraping",
-    "AI agents"
-   ],
-   "summary": "The intern will support the Revenue Operations team by managing CRM data quality, qualifying prospects, and developing scalable AI agents for lead generation. They will also analyze prospecting performance and help sales teams prioritize target accounts.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 12,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.smartrecruiters.com/jobteaser/744000165214785",
-   "firstSeen": "2026-12-05T13:18:30+00:00",
-   "postedAt": "2026-12-04T11:13:11.496Z"
   },
   {
    "id": "smartrecruiters:deliveryhero:744000165210494",
@@ -4016,7 +4133,7 @@
    "family": "Marketing & Growth",
    "secondaryFamily": null,
    "skills": [
-    "Digital marketing",
+    "Digital Marketing",
     "Market research",
     "Content management",
     "Data analysis",
@@ -4476,7 +4593,7 @@
    "family": "Marketing & Growth",
    "secondaryFamily": null,
    "skills": [
-    "Digital marketing",
+    "Digital Marketing",
     "Social media management",
     "WordPress",
     "SEO",
@@ -5931,37 +6048,6 @@
    "postedAt": "2026-11-18T12:13:40.138+00:00"
   },
   {
-   "id": "greenhouse:traderepublicbank:8208091003",
-   "company": "Trade Republic",
-   "title": "Financial Accounting Intern",
-   "city": "Headquarter",
-   "location": "Headquarter",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "HGB accounting",
-    "IFRS",
-    "Financial statements",
-    "Accounting",
-    "Financial analysis"
-   ],
-   "summary": "The intern will collaborate on strategic projects including the financial assessment of new product launches and help define HGB and IFRS accounting requirements. Additionally, they will support the preparation of annual financial statements and handle audit-related inquiries.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "German (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://traderepublic.com/en-de/about?jobId=8208091003&gh_jid=8208091003",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-18T10:05:11-05:00"
-  },
-  {
    "id": "greenhouse:catawiki:8395157",
    "company": "Catawiki",
    "title": "Accounting & Reporting Intern",
@@ -6353,37 +6439,6 @@
    "postedAt": "2026-08-26T08:37:56-04:00"
   },
   {
-   "id": "greenhouse:traderepublicbank:7900870003",
-   "company": "Trade Republic",
-   "title": "Accounting Intern",
-   "city": "Headquarter",
-   "location": "Headquarter",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Accounting",
-    "Financial assessment",
-    "Financial statements",
-    "IFRS",
-    "HGB"
-   ],
-   "summary": "The intern will collaborate on strategic projects involving financial assessments and help define accounting requirements for new business models. Additionally, they will support the preparation of annual financial statements and handle audit-related inquiries.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "German (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://traderepublic.com/en-de/about?jobId=7900870003&gh_jid=7900870003",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-08-19T05:28:47-04:00"
-  },
-  {
    "id": "greenhouse:catawiki:8041201",
    "company": "Catawiki",
    "title": "Paralegal Intern",
@@ -6746,34 +6801,6 @@
    "url": "https://apply.workable.com/j/1AC44A84E1",
    "firstSeen": "2026-11-20T10:43:56+00:00",
    "postedAt": "2026-11-13"
-  },
-  {
-   "id": "workable:withings:98B082B561",
-   "company": "Withings",
-   "title": "Stage - Ingénieur Développement Mécanique (H/F)",
-   "city": "Issy-les-Moulineaux",
-   "location": "Issy-les-Moulineaux, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "CAD",
-    "SolidWorks",
-    "Prototyping",
-    "Materials science",
-    "Manufacturing processes"
-   ],
-   "summary": "The intern will conduct technological watch on materials and manufacturing processes, and design, prototype, and validate technical solutions for connected health devices. They will also collaborate with applied sciences and electronics teams to integrate these solutions into future products and participate in industrialization.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Unknown",
-   "url": "https://apply.workable.com/j/98B082B561",
-   "firstSeen": "2026-11-20T10:43:56+00:00",
-   "postedAt": "2026-11-10"
   },
   {
    "id": "workable:withings:CD9C1E1B0B",
@@ -7842,36 +7869,6 @@
    "url": "https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-11-03T10:42:04.608+00:00"
-  },
-  {
-   "id": "ashby:alan:22f1cd8e-0cff-4a31-8bf6-547c0dba45a7",
-   "company": "Alan",
-   "title": "Summer Intern 2027 - Alan Summer Internship Program",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Programming",
-    "AI tools",
-    "Prototyping",
-    "Data analysis",
-    "Problem solving"
-   ],
-   "summary": "The intern will take full ownership of a concrete project within a host team, building solutions with AI, data, and code to be shipped into production. Additionally, they will participate in a team sprint during the first two weeks and demo their final project to the company.",
-   "startDate": "Early June 2027",
-   "startFrom": "2027-06",
-   "startTo": "2027-06",
-   "durationMonths": 3,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.ashbyhq.com/alan/22f1cd8e-0cff-4a31-8bf6-547c0dba45a7",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-29T16:54:14.530+00:00"
   },
   {
    "id": "ashby:doctolib:1a05fc07-99a5-4148-8b34-2b644d9ed030",
