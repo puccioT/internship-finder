@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:17:28+00:00",
+ "generatedAt": "2026-12-12T20:03:36+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -5574,36 +5574,6 @@
    "url": "https://matera.recruitee.com/o/stage-business-developersdr",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-11-02 15:45:18 UTC"
-  },
-  {
-   "id": "ashby:upvest:17a72c33-8c12-4e1f-a1b8-2385e4af43d3",
-   "company": "Upvest",
-   "title": "Working Student Client Experience (f/m/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Spreadsheets",
-    "AI tools",
-    "Operations",
-    "Process documentation"
-   ],
-   "summary": "The intern will support day-to-day operations for a new state-subsidised pension product by handling client queries, managing ZfA processes, and payment reconciliation. Additionally, they will help build internal playbooks, document workflows, and identify opportunities for process improvements.",
-   "startDate": "ASAP",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 6,
-   "languages": [
-    "German (fluent)",
-    "English (professional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/upvest/17a72c33-8c12-4e1f-a1b8-2385e4af43d3",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-10-28T19:25:23.942+00:00"
   },
   {
    "id": "ashby:doctolib:11e1a6db-f039-481f-98f2-6eb98698dfec",
