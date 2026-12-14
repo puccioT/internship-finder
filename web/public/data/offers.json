@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T19:30:01+00:00",
+ "generatedAt": "2026-12-14T21:16:28+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,307 @@
  },
  "offers": [
   {
+   "id": "ashby:alan:c0425dd6-8f13-4c86-9814-61d75eb32ca0",
+   "company": "Alan",
+   "title": "Head of Sales Associate (Internship)",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Sales & Business Dev",
+   "skills": [
+    "Excel",
+    "Data analysis",
+    "Go-To-Market strategy",
+    "Project management",
+    "Dashboards"
+   ],
+   "summary": "The intern will support Sales leadership by monitoring sales performance, building dashboards, and tracking KPIs. They will also lead strategic sales initiatives, prepare team presentations, and handle operational reporting.",
+   "startDate": "ASAP",
+   "startFrom": "2026-12",
+   "startTo": "2026-12",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (advanced)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/alan/c0425dd6-8f13-4c86-9814-61d75eb32ca0",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-14T15:08:33.067+00:00"
+  },
+  {
+   "id": "lever:brevo:4eae3061-4509-4af2-9cfd-9247aefb6180",
+   "company": "Brevo",
+   "title": "CSR & Philanthropy Apprentice",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Alternance",
+   "family": "People & HR",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Project management",
+    "CSR reporting",
+    "Event management",
+    "AI tools",
+    "Communications"
+   ],
+   "summary": "The apprentice will coordinate the day-to-day volunteering program and engage colleagues in impact initiatives, while tracking sustainability goals and assisting with CSR reporting and communications. They will also support nonprofit customer journeys, represent the company at events, and contribute to tenders and questionnaires.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.lever.co/brevo/4eae3061-4509-4af2-9cfd-9247aefb6180",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-14T11:45:54.250000+00:00"
+  },
+  {
+   "id": "greenhouse:isaraerospace:5077856101",
+   "company": "Isar Aerospace",
+   "title": "Working Student Internal Communications (m/f/d)",
+   "city": "Parsdorf",
+   "location": "Parsdorf, Bavaria, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Copywriting",
+    "Content creation",
+    "Internal communications",
+    "Microsoft Office",
+    "Event management"
+   ],
+   "summary": "The intern will write and edit internal content for newsletters, the intranet, and townhalls while collaborating with various departments to share information. They will also support internal events end-to-end and manage communication channels day to day.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "German (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077856101",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-14T04:07:13-05:00"
+  },
+  {
+   "id": "recruitee:climeworks:2869243",
+   "company": "Climeworks",
+   "title": "Intern in Carbon dioxide removals (CDR) verification (80-100%)",
+   "city": "Zurich",
+   "location": "Zurich, Switzerland",
+   "country": "Switzerland",
+   "contract": "Stage",
+   "family": "Other",
+   "secondaryFamily": null,
+   "skills": [
+    "Life cycle analysis",
+    "Carbon accounting",
+    "Data analysis",
+    "Environmental reporting"
+   ],
+   "summary": "The intern will monitor, report, and verify carbon dioxide removal data and conduct life-cycle analyses for environmental impact. They will also support process improvements for MRV and help measure corporate emissions for sustainability reports.",
+   "startDate": "February 2027",
+   "startFrom": "2027-02",
+   "startTo": "2027-02",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://climeworks.recruitee.com/o/intern-in-carbon-dioxide-removals-cdr-verification-80-100",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-14 09:32:00 UTC"
+  },
+  {
+   "id": "workable:withings:B5821B4FA2",
+   "company": "Withings",
+   "title": "Internship Procurement - Supply Continuity & Cost Control",
+   "city": "Issy-les-Moulineaux",
+   "location": "Issy-les-Moulineaux, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Finance & Legal",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Excel",
+    "SAP",
+    "Data analysis",
+    "Supply chain",
+    "Python"
+   ],
+   "summary": "The intern will manage purchase orders, track ERP data, and handle cost control while analyzing supplier quotations. Additionally, they will participate in supplier negotiations and settlements, and contribute to continuous improvement projects for tools and reporting.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "French (fluent)",
+    "Mandarin (strong plus)"
+   ],
+   "remote": "Unknown",
+   "url": "https://apply.workable.com/j/B5821B4FA2",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-14"
+  },
+  {
+   "id": "workday:motorolasolutions:R71595",
+   "company": "Motorola Solutions",
+   "title": "Software Delivery & Test Engineer  Intern   - Intern Placement 12 Months - Summer 27",
+   "city": "Glasgow",
+   "location": "Glasgow, UK (ZUK118)",
+   "country": "United Kingdom",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Software testing",
+    "Version control",
+    "Jira",
+    "Azure DevOps",
+    "Automated testing"
+   ],
+   "summary": "The intern will restructure core product repositories and establish version control workflows while assisting with software deployments and technical support. They will also verify software solutions within testing environments, and write, maintain, and execute manual and automated test cases.",
+   "startDate": "Summer 2027",
+   "startFrom": "2027-06",
+   "startTo": "2027-08",
+   "durationMonths": 12,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Delivery---Test-Engineer--Intern-----Intern-Placement-12-Months---Summer-27_R71595",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-14"
+  },
+  {
+   "id": "workday:salesforce:JR369472",
+   "company": "Salesforce",
+   "title": "Software Engineering Apprentice",
+   "city": "Dublin",
+   "location": "Dublin, Ireland",
+   "country": "Ireland",
+   "contract": "Alternance",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Software development",
+    "Cloud computing",
+    "AWS",
+    "GCP",
+    "Azure"
+   ],
+   "summary": "The apprentice will work with software developers to code, design, and debug complex solutions for infrastructure. They will also contribute to automating operational tasks and delivering reliable software solutions.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 24,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Software-Engineering-Apprentice_JR369472",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-14"
+  },
+  {
+   "id": "workday:motorolasolutions:R69908",
+   "company": "Motorola Solutions",
+   "title": "Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27",
+   "city": "London",
+   "location": "London, UK",
+   "country": "United Kingdom",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "IP networking",
+    "Server administration",
+    "Virtual machines",
+    "Linux",
+    "Windows"
+   ],
+   "summary": "The intern will configure, maintain, and troubleshoot IP networking environments, virtual machines, and server infrastructure for live technical demonstrations. They will also partner with specialists to deliver product presentations and support hardware, network, and software systems.",
+   "startDate": "Summer 2027",
+   "startFrom": "2027-06",
+   "startTo": "2027-08",
+   "durationMonths": 12,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Solutions---Infrastructure-Architect-Intern-----Intern-Placement-12-Months---Summer-27_R69908-1",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-11"
+  },
+  {
+   "id": "workday:motorolasolutions:R70593",
+   "company": "Motorola Solutions",
+   "title": "Cybersecurity & AI Analyst Intern   - Intern Placement 12 Months - Summer 27",
+   "city": "London",
+   "location": "London, UK",
+   "country": "United Kingdom",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": "Data",
+   "skills": [
+    "Threat analysis",
+    "Data analysis",
+    "AI",
+    "Dashboard creation",
+    "Risk assessment"
+   ],
+   "summary": "The intern will research emerging cyber threats, build artificial intelligence proofs of concept, and analyze operational security data to create management reports. They will also conduct market and regulatory research to contribute to international cybersecurity strategy and business briefings.",
+   "startDate": "Summer 2027",
+   "startFrom": "2027-06",
+   "startTo": "2027-08",
+   "durationMonths": 12,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Cybersecurity---AI-Analyst-Intern-----Intern-Placement-12-Months---Summer-27_R70593",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-12-11"
+  },
+  {
+   "id": "lever:blablacar:517fe4e3-2611-4fed-933c-ef0455b46aad",
+   "company": "BlaBlaCar",
+   "title": "Stagiaire Communication & Marketing (6 mois) - Paris, France",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Public relations",
+    "Media monitoring",
+    "Copywriting",
+    "SEO",
+    "Content creation"
+   ],
+   "summary": "The intern will assist the PR and Communications managers by handling media requests, coordinating data collection, and managing press relations. They will also monitor daily media coverage, create engaging content for LinkedIn, and manage the newsroom to optimize SEO and GEO visibility.",
+   "startDate": "November or January 2026",
+   "startFrom": "2026-01",
+   "startTo": "2026-11",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/blablacar/517fe4e3-2611-4fed-933c-ef0455b46aad",
+   "firstSeen": "2026-12-14T20:49:41+00:00",
+   "postedAt": "2026-09-01T12:25:00.871000+00:00"
+  },
+  {
    "id": "ashby:qonto:9c2adc53-3573-4ada-86b5-65fe542fe151",
    "company": "Qonto",
    "title": "Partner Success Intern",
@@ -255,36 +556,6 @@
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5075372101",
    "firstSeen": "2026-12-11T20:49:56+00:00",
    "postedAt": "2026-12-11T09:21:06-05:00"
-  },
-  {
-   "id": "greenhouse:helsing:5076170101",
-   "company": "Helsing",
-   "title": "Finance Working Student",
-   "city": "Munich",
-   "location": "Munich",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Data entry",
-    "Accounts payable",
-    "Financial reporting"
-   ],
-   "summary": "The working student will support the finance team with accounts payable tasks, including checking supplier invoices, entering data, and matching documents to orders. They will also handle supplier queries, keep records organised, and assist in preparing financial reports.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English",
-    "German"
-   ],
-   "remote": "Hybrid",
-   "url": "https://helsing.ai/jobs/5076170101?gh_jid=5076170101",
-   "firstSeen": "2026-12-11T20:49:56+00:00",
-   "postedAt": "2026-12-11T08:55:21-05:00"
   },
   {
    "id": "greenhouse:celonis:8068519003",
@@ -346,36 +617,6 @@
    "url": "https://job-boards.eu.greenhouse.io/navvis/jobs/5058255101",
    "firstSeen": "2026-12-11T20:49:56+00:00",
    "postedAt": "2026-12-11T03:10:25-05:00"
-  },
-  {
-   "id": "greenhouse:raisin:5075013101",
-   "company": "Raisin",
-   "title": "Working Student KYC Operations (f/m/d)",
-   "city": "Berlin",
-   "location": "Berlin, Berlin, Germany; Hamburg",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "KYC",
-    "Compliance",
-    "AML",
-    "Data analysis",
-    "Risk assessment"
-   ],
-   "summary": "The working student will conduct customer onboarding and verification, performing KYC checks, sanctions screening, and periodic account reviews. They will also ensure regulatory compliance and contribute to process improvements for the financial platform.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5075013101",
-   "firstSeen": "2026-12-11T20:49:56+00:00",
-   "postedAt": "2026-12-11T02:16:53-05:00"
   },
   {
    "id": "ashby:mollie:222e098a-60a3-4af8-85b7-a992a65212dc",
@@ -941,35 +1182,6 @@
    "postedAt": "2026-05-19T09:33:08-04:00"
   },
   {
-   "id": "ashby:pennylane:89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
-   "company": "Pennylane",
-   "title": "Software Engineering Internship (CI, AI Security & Engineering Factory)",
-   "city": "Paris offices",
-   "location": "Paris offices",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Ruby",
-    "Rust",
-    "AI tools",
-    "CI/CD",
-    "PostgreSQL",
-    "AWS"
-   ],
-   "summary": "The intern will work on a dedicated technical topic such as optimizing CI pipelines, investigating AI security logs, building internal engineering tools, or reimplementing performance hotspots in Rust. They will own the project end-to-end, measuring problems, shipping solutions, and presenting results.",
-   "startDate": "March or April 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-04",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c",
-   "firstSeen": "2026-12-03T03:47:34+00:00",
-   "postedAt": "2026-12-02T17:55:15.926+00:00"
-  },
-  {
    "id": "ashby:alma:8c30f1ed-3c1b-4080-852e-2643441ecd55",
    "company": "Alma",
    "title": "Product & AI Operations Intern",
@@ -1059,37 +1271,6 @@
    "url": "https://fastned.recruitee.com/o/praktikant-werkstudent-expansion-management-mwd-6-monate",
    "firstSeen": "2026-12-01T22:36:39+00:00",
    "postedAt": "2026-12-01 13:21:53 UTC"
-  },
-  {
-   "id": "recruitee:fastned:2844174",
-   "company": "Fastned",
-   "title": "Working Student - Marketing",
-   "city": "Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "country": "Netherlands",
-   "contract": "Working student",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Project management",
-    "Market research",
-    "Content creation",
-    "Branding",
-    "Supplier coordination"
-   ],
-   "summary": "The intern will coordinate the rollout of central toolkits and branding playbooks across different markets and lead the creation of assets for new commercial initiatives. Additionally, they will conduct market research, find suppliers and agencies, and create content for digital communications.",
-   "startDate": "Immediately",
-   "startFrom": "2026-12",
-   "startTo": "2026-12",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "Dutch (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://fastned.recruitee.com/o/working-student-marketing",
-   "firstSeen": "2026-12-01T22:36:39+00:00",
-   "postedAt": "2026-11-30 15:59:04 UTC"
   },
   {
    "id": "workday:puma:R44602",
@@ -1453,35 +1634,6 @@
    "url": "https://matera.recruitee.com/o/stage-renovation-energetique-travaux",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-27 17:10:21 UTC"
-  },
-  {
-   "id": "ashby:voodoo:637d0e52-5ee7-49ec-90e4-9675a1ab6dce",
-   "company": "Voodoo",
-   "title": "Game Developer - Midcore Games - Internship",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Unity",
-    "C#",
-    "Game development",
-    "Software architecture"
-   ],
-   "summary": "The intern will implement game logic and systems in C# using Unity while collaborating with developers and artists. They will also adapt and enhance existing code bases to improve functionality, stability, and performance.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/voodoo/637d0e52-5ee7-49ec-90e4-9675a1ab6dce",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-26T17:49:19.444+00:00"
   },
   {
    "id": "lever:scaleway:112d06fe-2f0a-4b8c-972d-c7414a0a6344",
@@ -5576,6 +5728,36 @@
    "postedAt": "2026-11-02 15:45:18 UTC"
   },
   {
+   "id": "recruitee:matera:2799602",
+   "company": "Matera",
+   "title": "Stage - Account Executive: Gestion locative",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [
+    "Sales",
+    "CRM",
+    "HubSpot",
+    "Negotiation",
+    "Business development"
+   ],
+   "summary": "The intern will participate in client meetings, identify prospect needs regarding property management solutions, and contribute to the sales follow-up and subscription process. They will also update the CRM and help improve sales processes and messaging alongside the sales team.",
+   "startDate": "janvier",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://matera.recruitee.com/o/stage-account-executive-gestion-locative",
+   "firstSeen": "2026-11-20T19:41:59+00:00",
+   "postedAt": "2026-10-27 16:31:45 UTC"
+  },
+  {
    "id": "ashby:doctolib:11e1a6db-f039-481f-98f2-6eb98698dfec",
    "company": "Doctolib",
    "title": "Praktikum Campaign Management (x/f/m)",
@@ -5634,34 +5816,6 @@
    "url": "https://jobs.ashbyhq.com/enpal/ff122601-f78f-4d4f-a66e-a2a5e9b9cd91",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-10-08T11:51:50.750+00:00"
-  },
-  {
-   "id": "ashby:enpal:b8f180ba-4429-49e6-866d-59e4379dfda4",
-   "company": "Enpal",
-   "title": "Werkstudent:in Customer Success Manager:in (w/m/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Customer support",
-    "Email management",
-    "CRM"
-   ],
-   "summary": "The intern will assist customers with their inquiries via phone and email while working closely with various operational teams. They will also process and forward customer requests as part of a dedicated support team.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "German (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/enpal/b8f180ba-4429-49e6-866d-59e4379dfda4",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-09-28T14:03:29.567+00:00"
   },
   {
    "id": "recruitee:matera:2510450",
@@ -5724,34 +5878,6 @@
    "url": "https://jobs.ashbyhq.com/enpal/cbcd1fa5-d2ea-4e84-bec1-e76f9eef7a2e",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-09-11T07:11:36.391+00:00"
-  },
-  {
-   "id": "ashby:enpal:4e7de8c5-5356-43f6-99ac-323b52efbc2b",
-   "company": "Enpal",
-   "title": "Werkstudent:in Kundenbetreuer:in (w/m/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Customer support",
-    "CRM",
-    "Communication"
-   ],
-   "summary": "The student will handle customer inquiries and requests as the primary contact point via telephone and email. They will also collaborate with various operational teams to structure and resolve customer issues.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "German (C1)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/enpal/4e7de8c5-5356-43f6-99ac-323b52efbc2b",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-09-07T12:13:01.304+00:00"
   },
   {
    "id": "recruitee:matera:2283791",
@@ -6136,36 +6262,6 @@
    "postedAt": "2026-11-02T09:11:53-05:00"
   },
   {
-   "id": "greenhouse:catawiki:8264441",
-   "company": "Catawiki",
-   "title": "IT Systems & Services Intern",
-   "city": "Netherlands",
-   "location": "Netherlands",
-   "country": "Netherlands",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "IT support",
-    "Device management",
-    "Hardware logistics",
-    "Troubleshooting",
-    "Apple laptops"
-   ],
-   "summary": "The intern will serve as the first point of contact for end-user technical support, resolving day-to-day IT issues and documenting solutions. Additionally, they will manage device lifecycles, including laptop provisioning, configuration, hardware logistics, and employee technology onboarding and offboarding.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/catawiki/jobs/8264441",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-10-08T10:38:25-04:00"
-  },
-  {
    "id": "ashby:enpal:957f224f-cef5-48cd-887c-0e2d2d822435",
    "company": "Enpal",
    "title": "Inhouse Consulting Internship (w/m/d)",
@@ -6207,7 +6303,7 @@
    "secondaryFamily": "Marketing & Growth",
    "skills": [
     "Market analysis",
-    "Go-to-market strategy",
+    "Go-To-Market strategy",
     "Excel",
     "Google Sheets",
     "Performance analysis"
@@ -7213,7 +7309,7 @@
   {
    "id": "ashby:voodoo:ec35f065-70a7-4205-83f7-98368adb9388",
    "company": "Voodoo",
-   "title": "Growth Associate - Performance Marketing (End-of-study internship)",
+   "title": "Growth Associate - User Acquisition Gaming/BeReal (End-of-study internship)",
    "city": "Paris",
    "location": "Paris",
    "country": "France",
@@ -7240,6 +7336,37 @@
    "url": "https://jobs.ashbyhq.com/voodoo/ec35f065-70a7-4205-83f7-98368adb9388",
    "firstSeen": "2026-11-20T10:34:32+00:00",
    "postedAt": "2026-11-04T15:41:35.583+00:00"
+  },
+  {
+   "id": "ashby:voodoo:d284a256-2429-4c44-ab5d-a50642f4bfc6",
+   "company": "Voodoo",
+   "title": "Growth Associate - Playable Ads strategy (End-of-study internship)",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Data analysis",
+    "Adobe Photoshop",
+    "A/B testing",
+    "Market research",
+    "Visual creation software"
+   ],
+   "summary": "The intern will analyze market and creative performance to benchmark competitor ads and review past campaigns. They will also develop creative concepts, run A/B tests, and contribute to the hands-on production of playable ad variations.",
+   "startDate": "January / February 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-02",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/voodoo/d284a256-2429-4c44-ab5d-a50642f4bfc6",
+   "firstSeen": "2026-11-20T10:34:32+00:00",
+   "postedAt": "2026-11-04T15:39:58.384+00:00"
   },
   {
    "id": "ashby:voodoo:5dcf5743-9f79-45c8-8081-501e89489a9d",
@@ -7422,37 +7549,6 @@
    "postedAt": "2025-03-14T11:02:31.432+00:00"
   },
   {
-   "id": "greenhouse:mirakl:6219180004",
-   "company": "Mirakl",
-   "title": "Solution Consultant Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Salesforce",
-    "Project management",
-    "Google Workspace",
-    "Confluence",
-    "APIs"
-   ],
-   "summary": "The intern will support end-to-end seller onboarding on Mirakl Connect, guiding clients through setup and troubleshooting catalogs using AI-based tools. Additionally, they will contribute to scaling processes by creating documentation, automating reporting, and collaborating cross-functionally.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (professional)",
-    "French (professional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://job-boards.greenhouse.io/mirakl/jobs/6219180004",
-   "firstSeen": "2026-11-18T22:58:37+00:00",
-   "postedAt": "2026-10-07T12:54:24-04:00"
-  },
-  {
    "id": "greenhouse:figma:6152695004",
    "company": "Figma",
    "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
@@ -7597,64 +7693,6 @@
    "url": "https://jobs.ashbyhq.com/lemlist/20e017c5-d063-43f3-9495-284085e6ca06",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-11-13T07:31:42.908+00:00"
-  },
-  {
-   "id": "ashby:doctolib:87d4ab81-ce0f-412a-bacc-8869f4b4e647",
-   "company": "Doctolib",
-   "title": "Stage - Chef de projet évènementiel (x/f/m) - janvier 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Event management",
-    "Logistics",
-    "Communication",
-    "KPI analysis"
-   ],
-   "summary": "The intern will contribute to the events team by managing the logistics, administration, and execution of professional congresses and proprietary events. They will also assist with event promotion campaigns and analyze performance using precise KPIs.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/87d4ab81-ce0f-412a-bacc-8869f4b4e647",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-10T08:26:05.247+00:00"
-  },
-  {
-   "id": "ashby:ledger:a2e9f3c2-10c8-4e42-8849-c470d7d1c4e1",
-   "company": "Ledger",
-   "title": "Consolidation Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "IFRS",
-    "Excel",
-    "Financial consolidation",
-    "Accounting",
-    "Data analysis"
-   ],
-   "summary": "The intern will assist with the annual IFRS financial consolidation, including intercompany reconciliations, adjustments, and audit support. They will also contribute to the EPM tool migration project by helping with data migration, testing workshops, and documenting processes.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/ledger/a2e9f3c2-10c8-4e42-8849-c470d7d1c4e1",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-06T18:20:33.265+00:00"
   },
   {
    "id": "ashby:hcompany:ad445b6c-9054-4d59-a9dd-a9bdde9333f3",
@@ -7993,37 +8031,6 @@
    "postedAt": "2026-10-12T08:39:10.142+00:00"
   },
   {
-   "id": "ashby:doctolib:5ea0b36c-c76b-4f82-a81f-5da685910d8e",
-   "company": "Doctolib",
-   "title": "Stage - Product Content Manager Junior - Nantes (x/f/m)",
-   "city": "Nantes",
-   "location": "Nantes",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Content writing",
-    "FAQ management",
-    "Data analysis",
-    "Project management",
-    "AI tools"
-   ],
-   "summary": "The intern will write and manage FAQ content in French and English to feed the AI assistant and support new product launches. They will also analyze AI response performance and contribute to innovative AI content optimization projects.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/5ea0b36c-c76b-4f82-a81f-5da685910d8e",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-10-08T07:05:54.641+00:00"
-  },
-  {
    "id": "ashby:doctolib:6aa6840b-10ac-4bfa-8179-c9759eeae363",
    "company": "Doctolib",
    "title": "Intern Talent Acquisition Coordinator (x/f/m)",
@@ -8206,35 +8213,6 @@
    "url": "https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-09-16T10:08:26.983+00:00"
-  },
-  {
-   "id": "ashby:doctolib:7bc6da35-bae8-40a2-b45e-65d43c61dd73",
-   "company": "Doctolib",
-   "title": "Stage - Salesforce Support Associate (x/f/m)",
-   "city": "Nantes",
-   "location": "Nantes",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Salesforce",
-    "CRM administration",
-    "Data analysis",
-    "Dashboards"
-   ],
-   "summary": "The intern will provide daily support for the Salesforce CRM by handling user tickets, managing data quality, and creating dashboards. They will also participate in improvement projects by gathering feedback and collaborating with internal teams.",
-   "startDate": "janvier 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/7bc6da35-bae8-40a2-b45e-65d43c61dd73",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-15T14:04:44.121+00:00"
   },
   {
    "id": "greenhouse:datadog:8181440",
