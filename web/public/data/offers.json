@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:48:49+00:00",
+ "generatedAt": "2026-12-16T15:49:19+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,37 @@
   ]
  },
  "offers": [
+  {
+   "id": "ashby:qonto:7a6f2001-83cf-42b9-9e76-dd8f0cc6d17d",
+   "company": "Qonto",
+   "title": "Internal Control Intern",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Finance & Legal",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Internal control",
+    "Risk analysis",
+    "Compliance",
+    "Auditing",
+    "Process analysis"
+   ],
+   "summary": "The intern will support the Ops Internal Control team by helping with daily recurring tasks, learning how Qonto operates, and preparing, performing, and debriefing controls. They will work with operational teams to gather information and eventually run a control end to end independently.",
+   "startDate": "End of January",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "English (required)",
+    "French (plus)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/qonto/7a6f2001-83cf-42b9-9e76-dd8f0cc6d17d",
+   "firstSeen": "2026-12-16T15:22:31+00:00",
+   "postedAt": "2026-12-15T16:32:54.307+00:00"
+  },
   {
    "id": "ashby:enpal:3e2ed6f0-067b-441a-91ba-9305de91b506",
    "company": "Enpal",
@@ -857,36 +888,6 @@
    "url": "https://jobs.smartrecruiters.com/nexthink/744000166222695",
    "firstSeen": "2026-12-09T17:54:30+00:00",
    "postedAt": "2026-12-09T13:11:11.783Z"
-  },
-  {
-   "id": "lever:pigment:87e766dc-d567-4a2c-836d-c03cc084043b",
-   "company": "Pigment",
-   "title": "Social Media Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Social media management",
-    "Content creation",
-    "Video editing",
-    "Graphic design",
-    "Data analysis"
-   ],
-   "summary": "The intern will support the day-to-day management of organic social channels such as LinkedIn and YouTube by scheduling content, monitoring engagement, and coordinating with external agencies. Additionally, they will create visual assets, manage the employee advocacy program, and generate performance reports to track content effectiveness.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.lever.co/pigment/87e766dc-d567-4a2c-836d-c03cc084043b",
-   "firstSeen": "2026-12-09T17:54:30+00:00",
-   "postedAt": "2026-12-09T10:03:38.962000+00:00"
   },
   {
    "id": "greenhouse:deliveroo:8382795",
@@ -1635,36 +1636,6 @@
    "url": "https://careers.hellofresh.com/global/en/job/8420636?gh_jid=8420636",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-27T09:02:01-05:00"
-  },
-  {
-   "id": "ashby:moss:3b7889f0-3dba-4abd-a339-c4b8496da899",
-   "company": "Moss",
-   "title": "Working Student Finance (f/m/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Product",
-   "skills": [
-    "Accounting",
-    "Financial reconciliation",
-    "Tax reporting",
-    "Financial analysis"
-   ],
-   "summary": "The student will support the finance team with month-end closings, financial reconciliations, and tax report preparation. They will also collaborate with the tech department to contribute to product development and refinement.",
-   "startDate": "October 2025",
-   "startFrom": "2025-10",
-   "startTo": "2025-10",
-   "durationMonths": 12,
-   "languages": [
-    "German (fluent)",
-    "English (professional)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.ashbyhq.com/moss/3b7889f0-3dba-4abd-a339-c4b8496da899",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-27T08:27:33.879+00:00"
   },
   {
    "id": "greenhouse:isaraerospace:5045068101",
@@ -5458,35 +5429,6 @@
    "postedAt": "2026-11-20T16:04:27.220+00:00"
   },
   {
-   "id": "ashby:upvest:5b81800f-c504-4fd7-ba16-c6a3fa42b4f5",
-   "company": "Upvest",
-   "title": "UK Strategy Intern (f/m/d)",
-   "city": "London",
-   "location": "London",
-   "country": "United Kingdom",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Project management",
-    "Data analysis",
-    "Stakeholder management"
-   ],
-   "summary": "The intern will support UK expansion planning, product launches, and partner onboarding by coordinating stakeholders and tracking milestones. They will also gather reporting requirements, design reporting tools, and prepare documentation for senior leadership.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/upvest/5b81800f-c504-4fd7-ba16-c6a3fa42b4f5",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-20T12:40:48.962+00:00"
-  },
-  {
    "id": "recruitee:matera:2184071",
    "company": "Matera",
    "title": "Alternance - Assistant(e) de copropriété",
@@ -5570,37 +5512,6 @@
    "url": "https://careers.hiflow.com/o/stagiaire-finance",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-11-17 15:16:17 UTC"
-  },
-  {
-   "id": "ashby:upvest:9bc0554e-72c5-4746-9c43-454fb8fd3ace",
-   "company": "Upvest",
-   "title": "Brokerage Operations Intern (f/m/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Data analysis",
-    "Financial markets",
-    "Risk management",
-    "Compliance",
-    "Excel"
-   ],
-   "summary": "The intern will support brokerage managers in daily trading activities, risk management, order monitoring, and trade execution. They will also assist with market abuse monitoring, regulatory compliance reporting, and the operational rollout of new investment products.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "German (strong plus)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/upvest/9bc0554e-72c5-4746-9c43-454fb8fd3ace",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-16T13:57:15.245+00:00"
   },
   {
    "id": "ashby:enpal:fdb35915-85a7-4616-bc78-c7db06e2411f",
@@ -5693,37 +5604,6 @@
    "url": "https://jobs.ashbyhq.com/enpal/9a7314e8-4669-4491-b401-a66ed2854d0b",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-11-11T15:39:01.072+00:00"
-  },
-  {
-   "id": "ashby:upvest:936058cd-9ffe-4286-9c68-7d024111b2f7",
-   "company": "Upvest",
-   "title": "Growth Strategy Intern (f/m/d)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Data analysis",
-    "Market research",
-    "Sales enablement",
-    "Process automation",
-    "CRM"
-   ],
-   "summary": "The intern will support outbound sales motions, assist with strategic deals, and contribute to sales enablement materials. They will also conduct market research, drive data-driven insights on sales performance, and lead AI and process automation initiatives.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "German (strong plus)"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.ashbyhq.com/upvest/936058cd-9ffe-4286-9c68-7d024111b2f7",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-09T17:14:05.350+00:00"
   },
   {
    "id": "recruitee:matera:2799602",
@@ -6112,34 +5992,6 @@
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5041630101",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-11-19T12:31:42-05:00"
-  },
-  {
-   "id": "ashby:enpal:f0cdd84d-bbd8-4841-8e4a-2755181a1bf1",
-   "company": "Enpal",
-   "title": "Venture Development | AI Engineering - Internship",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": "Product",
-   "skills": [
-    "Machine learning",
-    "APIs",
-    "Databases",
-    "Agentic tools",
-    "Statistical modeling"
-   ],
-   "summary": "The intern will build AI solutions to streamline customer ticket workflows from automated resolution to smart routing and agent assistance. They will take ownership end-to-end, scoping business cases, collaborating with stakeholders, and deploying prototypes using a modern agentic stack.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/enpal/f0cdd84d-bbd8-4841-8e4a-2755181a1bf1",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-18T12:13:40.138+00:00"
   },
   {
    "id": "greenhouse:catawiki:8395157",
@@ -7307,7 +7159,7 @@
   {
    "id": "ashby:voodoo:ec35f065-70a7-4205-83f7-98368adb9388",
    "company": "Voodoo",
-   "title": "Growth Associate - User Acquisition Gaming/BeReal (End-of-study internship)",
+   "title": "Growth Associate - User Acquisition Gaming (End-of-study internship)",
    "city": "Paris",
    "location": "Paris",
    "country": "France",
@@ -8180,37 +8032,6 @@
    "url": "https://jobs.ashbyhq.com/doctolib/4d728688-f3ce-446a-9164-d3d9f008abe8",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-09-17T11:51:39.657+00:00"
-  },
-  {
-   "id": "ashby:backmarket:a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
-   "company": "Back Market",
-   "title": "Seller Onboarding and Support Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Salesforce",
-    "Excel",
-    "Data analysis",
-    "Business development",
-    "CRM"
-   ],
-   "summary": "The intern will qualify and prioritize potential sellers while providing onboarding support and consultation through Salesforce. They will also analyze seller data and lead end-to-end process improvement projects to optimize the marketplace activation workflow.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-16T10:08:26.983+00:00"
   },
   {
    "id": "greenhouse:datadog:8181440",
