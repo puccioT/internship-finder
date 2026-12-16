@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:16:28+00:00",
+ "generatedAt": "2026-12-16T00:48:49+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,154 @@
  },
  "offers": [
   {
+   "id": "ashby:enpal:3e2ed6f0-067b-441a-91ba-9305de91b506",
+   "company": "Enpal",
+   "title": "Venture Engineering Intern (f/m/x)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "React",
+    "TypeScript",
+    "PostgreSQL",
+    "Supabase",
+    "Git",
+    "Tailwind CSS"
+   ],
+   "summary": "The intern will take full responsibility for the end-to-end development of new features, handling both frontend UI components in React and backend data models in PostgreSQL. They will integrate third-party APIs, optimize system performance, and participate in code reviews within an agile environment.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/enpal/3e2ed6f0-067b-441a-91ba-9305de91b506",
+   "firstSeen": "2026-12-16T00:20:53+00:00",
+   "postedAt": "2026-12-15T11:06:36.425+00:00"
+  },
+  {
+   "id": "ashby:enpal:0c1a8c7d-77a8-46e4-9a31-b8f041145beb",
+   "company": "Enpal",
+   "title": "Low Code Engineering Intern (f/m/x)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "JavaScript",
+    "React",
+    "SQL",
+    "Airtable",
+    "Make.com",
+    "Supabase"
+   ],
+   "summary": "The intern will build and ship front-end applications for the sales team using low-code tools and custom scripts. They will also architect automated workflows, manage database architecture, handle data pipelines, and ensure operational stability through QA and troubleshooting.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/enpal/0c1a8c7d-77a8-46e4-9a31-b8f041145beb",
+   "firstSeen": "2026-12-16T00:20:53+00:00",
+   "postedAt": "2026-12-15T10:59:01.007+00:00"
+  },
+  {
+   "id": "lever:scaleway:268b54c1-99c9-43f4-8493-6ff77fe41ad8",
+   "company": "Scaleway",
+   "title": "Start-Up Program - Internship",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Marketing & Growth",
+   "skills": [
+    "Salesforce",
+    "HubSpot",
+    "Community management",
+    "CRM",
+    "Event management"
+   ],
+   "summary": "The intern will manage startup program operations, qualify candidates, and coordinate support for participating companies. They will also animate the startup community by organizing events and webinars while tracking key performance metrics.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "French (professional)",
+    "English (professional)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.lever.co/scaleway/268b54c1-99c9-43f4-8493-6ff77fe41ad8",
+   "firstSeen": "2026-12-16T00:20:53+00:00",
+   "postedAt": "2026-12-15T09:18:29.654000+00:00"
+  },
+  {
+   "id": "workable:withings:12016B1D87",
+   "company": "Withings",
+   "title": "Stage - Business Development Nouvelles Géographies (WHS, 2027) (H/F)",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Sales & Business Dev",
+   "skills": [
+    "Market analysis",
+    "Excel",
+    "PowerPoint",
+    "Salesforce",
+    "Regulatory analysis"
+   ],
+   "summary": "The intern will conduct market screening and regulatory analyses to help launch Withings Health Solutions into new geographies. They will also map potential partners and build entry playbooks for new markets.",
+   "startDate": "2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-12",
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://apply.workable.com/j/12016B1D87",
+   "firstSeen": "2026-12-16T00:20:53+00:00",
+   "postedAt": "2026-12-15"
+  },
+  {
+   "id": "ashby:qonto:48eee3dc-7c22-4074-99bc-46ba4264cfd6",
+   "company": "Qonto",
+   "title": "Product Marketing Manager Intern",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "Go-to-market strategy",
+    "Customer insights",
+    "Data analysis"
+   ],
+   "summary": "The intern will support go-to-market strategies by consolidating customer insights and working with market PMMs to adapt plans country by country. They will also drive cross-team deliverables like sales enablement decks and help improve adoption or acquisition KPIs.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/qonto/48eee3dc-7c22-4074-99bc-46ba4264cfd6",
+   "firstSeen": "2026-12-16T00:20:53+00:00",
+   "postedAt": "2026-09-18T10:21:15.120+00:00"
+  },
+  {
    "id": "ashby:alan:c0425dd6-8f13-4c86-9814-61d75eb32ca0",
    "company": "Alan",
    "title": "Head of Sales Associate (Internship)",
@@ -210,7 +358,7 @@
    "skills": [
     "Excel",
     "Data analysis",
-    "Go-To-Market strategy",
+    "Go-to-market strategy",
     "Project management",
     "Dashboards"
    ],
@@ -378,36 +526,6 @@
    ],
    "remote": "Hybrid",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Delivery---Test-Engineer--Intern-----Intern-Placement-12-Months---Summer-27_R71595",
-   "firstSeen": "2026-12-14T20:49:41+00:00",
-   "postedAt": "2026-12-14"
-  },
-  {
-   "id": "workday:salesforce:JR369472",
-   "company": "Salesforce",
-   "title": "Software Engineering Apprentice",
-   "city": "Dublin",
-   "location": "Dublin, Ireland",
-   "country": "Ireland",
-   "contract": "Alternance",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Software development",
-    "Cloud computing",
-    "AWS",
-    "GCP",
-    "Azure"
-   ],
-   "summary": "The apprentice will work with software developers to code, design, and debug complex solutions for infrastructure. They will also contribute to automating operational tasks and delivering reliable software solutions.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 24,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Software-Engineering-Apprentice_JR369472",
    "firstSeen": "2026-12-14T20:49:41+00:00",
    "postedAt": "2026-12-14"
   },
@@ -799,35 +917,6 @@
    "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8382795",
    "firstSeen": "2026-12-09T17:54:30+00:00",
    "postedAt": "2026-12-09T04:26:53-05:00"
-  },
-  {
-   "id": "smartrecruiters:deliveryhero:744000166046809",
-   "company": "Delivery Hero",
-   "title": "Intern, Data Labeler (Arabic Speaker) - (Global Discovery, Consumer)",
-   "city": "Berlin",
-   "location": "Berlin, DE",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": null,
-   "skills": [
-    "Data labeling",
-    "Data analysis",
-    "Machine learning"
-   ],
-   "summary": "The intern will label and annotate images, text, audio, and video to support search and recommendation systems. They will also maintain data quality, resolve labeling discrepancies, and suggest improvements to guidelines.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "Arabic (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.smartrecruiters.com/deliveryhero/744000166046809",
-   "firstSeen": "2026-12-09T17:54:30+00:00",
-   "postedAt": "2026-12-08T18:47:20.671Z"
   },
   {
    "id": "greenhouse:hellofresh:8230615",
@@ -3682,37 +3771,6 @@
    "postedAt": "2026-11-18"
   },
   {
-   "id": "workday:salesforce:JR368628",
-   "company": "Salesforce",
-   "title": "Intern, Futureforce University Recruiting",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": null,
-   "skills": [
-    "Recruitment",
-    "Talent acquisition",
-    "HR administration",
-    "Project management",
-    "Event coordination"
-   ],
-   "summary": "The intern will support the end-to-end recruitment lifecycle for apprentice and graduate programs, including application screening, interviewing, and assessment coordination. Additionally, they will handle administrative compliance, manage onboarding paperwork, and coordinate campus engagement and employer branding events.",
-   "startDate": "February 2027",
-   "startFrom": "2027-02",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Intern--Futureforce-University-Recruiting_JR368628",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-11-17"
-  },
-  {
    "id": "workday:philips:591199",
    "company": "Philips",
    "title": "Werkstudent LEAN Management in der Produktion (all genders)",
@@ -5456,37 +5514,6 @@
    "postedAt": "2026-11-19 08:48:16 UTC"
   },
   {
-   "id": "recruitee:matera:1783520",
-   "company": "Matera",
-   "title": "Founders Associate/M&A - Praktikant/Werkstudent (m/w/d)",
-   "city": "Berlin",
-   "location": "Berlin, Allemagne",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Business strategy",
-    "Project management",
-    "AI tools",
-    "Automation",
-    "Operations"
-   ],
-   "summary": "The intern will work closely with the Country Manager to support daily business operations and drive strategic initiatives and projects. They will also coordinate cross-functional activities, internal communications, and event organization.",
-   "startDate": "Ab sofort",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 6,
-   "languages": [
-    "German (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://matera.recruitee.com/o/founders-associatema-praktikantwerkstudent-mwd",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-18 14:58:46 UTC"
-  },
-  {
    "id": "recruitee:matera:2587067",
    "company": "Matera",
    "title": "Stage - Service client : Onboarding",
@@ -5699,35 +5726,6 @@
    "postedAt": "2026-11-09T17:14:05.350+00:00"
   },
   {
-   "id": "recruitee:matera:429725",
-   "company": "Matera",
-   "title": "Stage - Commercial·e / Sales / Business Developer",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Sales prospecting",
-    "CRM",
-    "B2C sales",
-    "Lead qualification"
-   ],
-   "summary": "The intern will conduct initial phone calls to qualify incoming leads and analyze prospect needs for co-ownership solutions. They will also assist Account Executives by organizing demonstration meetings and updating the CRM system.",
-   "startDate": "janvier",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://matera.recruitee.com/o/stage-business-developersdr",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-02 15:45:18 UTC"
-  },
-  {
    "id": "recruitee:matera:2799602",
    "company": "Matera",
    "title": "Stage - Account Executive: Gestion locative",
@@ -5820,7 +5818,7 @@
   {
    "id": "recruitee:matera:2510450",
    "company": "Matera",
-   "title": "Stage - Chief of Staff",
+   "title": "Stage - Chief of Staff / Founders Associate",
    "city": "Paris",
    "location": "Paris, France",
    "country": "France",
@@ -5844,7 +5842,7 @@
     "English (fluent)"
    ],
    "remote": "Hybrid",
-   "url": "https://matera.recruitee.com/o/stage-chief-of-staff",
+   "url": "https://matera.recruitee.com/o/stage-chief-of-staff-founders-associate",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-09-25 14:57:29 UTC"
   },
@@ -6303,7 +6301,7 @@
    "secondaryFamily": "Marketing & Growth",
    "skills": [
     "Market analysis",
-    "Go-To-Market strategy",
+    "Go-to-market strategy",
     "Excel",
     "Google Sheets",
     "Performance analysis"
@@ -7401,7 +7399,7 @@
   {
    "id": "ashby:qonto:92f42c49-04ae-460b-8c35-1654c950285d",
    "company": "Qonto",
-   "title": "Growth Operations Apprentice",
+   "title": "Growth Operations Apprentice/Intern",
    "city": "Paris",
    "location": "Paris, France",
    "country": "France",
