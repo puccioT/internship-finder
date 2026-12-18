@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:24:06+00:00",
+ "generatedAt": "2026-12-18T11:04:53+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,301 @@
   ]
  },
  "offers": [
+  {
+   "id": "recruitee:matera:2879716",
+   "company": "Matera",
+   "title": "Stage - Journaliste / Chargé.e de contenus éditoriaux",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Copywriting",
+    "Video editing",
+    "Social media",
+    "Figma",
+    "Content creation"
+   ],
+   "summary": "The intern will participate in editorial watch, propose and write content scripts, and shoot and edit videos for social media platforms. They will also help manage and moderate social channels, create visuals, and track content performance.",
+   "startDate": "Janvier 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://matera.recruitee.com/o/stage-journaliste-chargee-de-contenus-editoriaux",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-18 08:50:53 UTC"
+  },
+  {
+   "id": "greenhouse:isaraerospace:5083119101",
+   "company": "Isar Aerospace",
+   "title": "Working Student - Quality Engineering (m/f/d)",
+   "city": "Parsdorf",
+   "location": "Parsdorf, Bavaria, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Engineering",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Quality management",
+    "Root cause analysis",
+    "Process improvement",
+    "Excel",
+    "PowerPoint"
+   ],
+   "summary": "The intern will support nonconformity management by tracking open actions, conducting root-cause analyses, and identifying quality improvement opportunities. They will also prepare weekly quality KPI overviews and present key findings to cross-functional teams including Quality, Engineering, and Production.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "German (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5083119101",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-17T09:58:37-05:00"
+  },
+  {
+   "id": "greenhouse:isaraerospace:5083018101",
+   "company": "Isar Aerospace",
+   "title": "Working Student - Quality Management (m/f/d)",
+   "city": "Parsdorf",
+   "location": "Parsdorf, Bavaria, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Strategy & Ops",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Data analysis",
+    "Quality management"
+   ],
+   "summary": "The intern will support the development and operation of quality processes by organizing quality reviews, maintaining documentation, and analyzing performance data. They will also assist with continuous improvement activities, root-cause analysis, and the preparation of reports and presentations.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "German (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5083018101",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-17T09:47:40-05:00"
+  },
+  {
+   "id": "recruitee:matera:2526575",
+   "company": "Matera",
+   "title": "Alternance - Journaliste / Chargé.e de contenus éditoriaux",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Alternance",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Content creation",
+    "Scriptwriting",
+    "Video editing",
+    "CapCut",
+    "Figma",
+    "Social media management"
+   ],
+   "summary": "The apprentice will research editorial topics, write scripts, and propose new formats for Matera's brand media across social platforms. They will also shoot, edit, and present video content, create visual assets in Figma, and monitor performance.",
+   "startDate": "Janvier 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://matera.recruitee.com/o/alternance-journaliste-chargee-de-contenus-editoriaux",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-17 16:37:21 UTC"
+  },
+  {
+   "id": "personio:personio:2938426",
+   "company": "Personio",
+   "title": "Working Student Finance & Accounting (f/d/m)",
+   "city": "Munich",
+   "location": "Munich",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Accounting",
+    "Finance",
+    "Excel"
+   ],
+   "summary": "The working student will assist the finance and accounting team with daily financial operations and general accounting tasks. They will also contribute to financial reporting and internal process improvements.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Unknown",
+   "url": "https://personio.jobs.personio.de/job/2938426",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-16T11:24:17+00:00"
+  },
+  {
+   "id": "workday:pernodricard:JR-055933",
+   "company": "Pernod Ricard",
+   "title": "Global Procurement Intern - CAPEX & Logistics - Pernod Ricard - Paris - 6 months (march to august 2027)",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Finance & Legal",
+   "secondaryFamily": "Data",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Data analysis",
+    "Procurement"
+   ],
+   "summary": "The intern will support the execution of logistics and capex procurement strategies by preparing tenders and assisting with supplier negotiations. They will also prepare data-driven reports and analytics to optimize procurement processes and sustainability initiatives.",
+   "startDate": "March 2027",
+   "startFrom": "2027-03",
+   "startTo": "2027-03",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "French (plus)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Global-Procurement-Intern---CAPEX---Logistics---Pernod-Ricard---Paris---6-months--march-to-august-2027-_JR-055933-1",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-16"
+  },
+  {
+   "id": "workday:pernodricard:JR-055855",
+   "company": "Pernod Ricard",
+   "title": "Praktikant:in (m/w/d) Trade Marketing Handel Havana Club, Absolut, Lillet",
+   "city": "Germany",
+   "location": "Germany",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Trade marketing",
+    "Sales promotions",
+    "Point of sale",
+    "PowerPoint",
+    "FMCG"
+   ],
+   "summary": "The intern will support the trade marketing team by planning and executing sales promotions and point-of-sale displays. Additionally, they will analyze campaign results and create marketing collateral in collaboration with external agencies.",
+   "startDate": "15.03.2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-12",
+   "durationMonths": 7,
+   "languages": [
+    "German (good)",
+    "English (good)"
+   ],
+   "remote": "Unknown",
+   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Germany/Praktikant-in--m-w-d--Trade-Marketing-Handel-Havana-Club--Absolut--Lillet_JR-055855",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-08"
+  },
+  {
+   "id": "workday:pernodricard:JR-055831",
+   "company": "Pernod Ricard",
+   "title": "Business Analyst - HQ FP&A - Internship - March 2027",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Excel",
+    "Financial analysis",
+    "Accounting principles",
+    "ERP"
+   ],
+   "summary": "The intern will support Pernod Ricard HQ's performance management cycle and assist in acting as a financial business partner to an HQ department. They will also contribute to master data quality and support the accounting team on the PR La Voisine P&L through monthly closings and rolling forecasts.",
+   "startDate": "March 2027",
+   "startFrom": "2027-03",
+   "startTo": "2027-03",
+   "durationMonths": 6,
+   "languages": [
+    "French",
+    "English"
+   ],
+   "remote": "Unknown",
+   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Business-Analyst---HQ-FP-A---Internship---March-2027_JR-055831",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-07"
+  },
+  {
+   "id": "workday:pernodricard:JR-055774",
+   "company": "Pernod Ricard",
+   "title": "Social Listening & Search Intelligence Intern February/March 2027",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": "Data",
+   "skills": [
+    "Social listening",
+    "Data analysis",
+    "Excel",
+    "PowerPoint",
+    "Consumer insights"
+   ],
+   "summary": "The intern will analyse social listening and online search data to uncover consumer trends and brand perceptions for global markets. They will also support global social intelligence reporting, adoption monitoring, and data governance.",
+   "startDate": "February/March 2027",
+   "startFrom": "2027-02",
+   "startTo": "2027-03",
+   "durationMonths": 5,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Social-Listening---Search-Intelligence-Intern-February-March-2027_JR-055774-1",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2026-12-01"
+  },
+  {
+   "id": "ashby:qonto:1f49c74a-9a65-4614-9f05-002e21161a09",
+   "company": "Qonto",
+   "title": "Partnerships Intern",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [
+    "CRM",
+    "Sales prospecting",
+    "Lead qualification",
+    "Business development"
+   ],
+   "summary": "The intern will prospect franchisees and convert inbound partner leads by phone, email, and LinkedIn to book meetings and sign customers. Additionally, they will profile leads for insights and help prepare, staff, and follow up on trade shows and events.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "French (fluent)",
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/qonto/1f49c74a-9a65-4614-9f05-002e21161a09",
+   "firstSeen": "2026-12-18T10:31:59+00:00",
+   "postedAt": "2024-05-28T12:22:08.596+00:00"
+  },
   {
    "id": "lever:vestiairecollective:cdd8e2ec-5539-45e0-9a84-91d87443ecbf",
    "company": "Vestiaire Collective",
@@ -1216,36 +1511,6 @@
    "postedAt": "2026-12-04T12:13:50.163+00:00"
   },
   {
-   "id": "smartrecruiters:deliveryhero:744000165210494",
-   "company": "Delivery Hero",
-   "title": "Working Student, Product Operations (Vendor)",
-   "city": "Berlin",
-   "location": "Berlin, DE",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Data",
-   "skills": [
-    "SQL",
-    "Excel",
-    "Tableau",
-    "Data analysis",
-    "Project management"
-   ],
-   "summary": "The intern will support global projects to improve vendor onboarding and early performance by analyzing data to uncover insights. They will also prepare presentations, dashboards, and playbooks while coordinating with product and regional teams.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 12,
-   "languages": [
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.smartrecruiters.com/deliveryhero/744000165210494",
-   "firstSeen": "2026-12-05T13:18:30+00:00",
-   "postedAt": "2026-12-04T10:40:59.152Z"
-  },
-  {
    "id": "greenhouse:traderepublicbank:8225376003",
    "company": "Trade Republic",
    "title": "Talent Retention Intern",
@@ -1728,36 +1993,6 @@
    "postedAt": "2026-11-26T10:27:35-05:00"
   },
   {
-   "id": "ashby:voodoo:4ddbc278-8946-41f3-bf4e-da7b160e40d9",
-   "company": "Voodoo",
-   "title": "Social & Creative Intern - Paper.io 2",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Capcut",
-    "TikTok content creation",
-    "Social listening",
-    "Data analysis",
-    "Social media strategy"
-   ],
-   "summary": "The intern will drive user and engagement growth across social channels, with a strong focus on TikTok and creating native content for Gen Z. They will also monitor trends, analyze player feedback and performance data, and collaborate with game teams to execute social-first events.",
-   "startDate": "January to March 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (native)"
-   ],
-   "remote": "On-site",
-   "url": "https://jobs.ashbyhq.com/voodoo/4ddbc278-8946-41f3-bf4e-da7b160e40d9",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-25T16:25:56.794+00:00"
-  },
-  {
    "id": "ashby:upvest:ea8c4081-1913-482f-88fc-4a8cdbee6c89",
    "company": "Upvest",
    "title": "Launch Intern (f/m/d)",
@@ -1904,34 +2139,6 @@
    "url": "https://jobs.lever.co/scaleway/de5e8b4c-0d13-4bea-8d51-2d3636d67ad8",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-23T13:52:54.859000+00:00"
-  },
-  {
-   "id": "ashby:proxima-fusion:d3baea8a-fcf2-4df7-8fbd-c70d293ac76c",
-   "company": "Proxima Fusion",
-   "title": "Working Student/Intern, Heating System",
-   "city": "Munich",
-   "location": "Munich",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "COMSOL",
-    "RF system measurement",
-    "Microwave engineering",
-    "CST"
-   ],
-   "summary": "The intern will carry out testing and modeling of microwave components by building validation software and assembling hardware. They will also contribute to innovative designs for the heating system of the Alpha stellarator.",
-   "startDate": "January - March 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-03",
-   "durationMonths": 12,
-   "languages": [],
-   "remote": "On-site",
-   "url": "https://jobs.ashbyhq.com/proxima-fusion/d3baea8a-fcf2-4df7-8fbd-c70d293ac76c",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-23T11:02:46.354+00:00"
   },
   {
    "id": "lever:heetch:c4544b07-2104-465d-a792-d791fdf1d6a2",
@@ -3438,37 +3645,6 @@
    "postedAt": "2026-08-27"
   },
   {
-   "id": "workday:pernodricard:JR-054682",
-   "company": "Pernod Ricard",
-   "title": "Commercial Development & Execution Excellence Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Product",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Data analysis",
-    "Agile methodologies",
-    "Project management"
-   ],
-   "summary": "The intern will support commercial excellence initiatives by conducting maturity assessments, analyzing performance data, and updating strategic frameworks. They will also contribute to the deployment of machine learning-based commercial tools and coordinate between business and tech teams.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Commercial-Development---Execution-Excellence-Intern---January-2027_JR-054682-1",
-   "firstSeen": "2026-11-21T18:57:44+00:00",
-   "postedAt": "2026-08-26"
-  },
-  {
    "id": "workday:philips:595303",
    "company": "Philips",
    "title": "Portfolio Excellence Intern – Hair Care (Global Consumer Marketing)",
@@ -3857,36 +4033,6 @@
    "postedAt": "2026-11-12"
   },
   {
-   "id": "workday:pernodricard:JR-054879",
-   "company": "Pernod Ricard",
-   "title": "Stage Prestige Project Coordination Intern - Mars 2027 - Paris",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": "Sales & Business Dev",
-   "skills": [
-    "Event management",
-    "CRM",
-    "Budgeting",
-    "Content creation",
-    "Merchandising"
-   ],
-   "summary": "The intern will coordinate VIP events for a private club, handle private client relations and orders, and assist with website optimization and operational projects. They will also manage event budgeting, billing, and operational improvements related to packaging and logistics.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (good command)"
-   ],
-   "remote": "On-site",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Stage-Prestige-Project-Coordination-Intern_JR-054879-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-11-12"
-  },
-  {
    "id": "workday:philips:593151",
    "company": "Philips",
    "title": "Internship: Enterprise Strategy",
@@ -4061,38 +4207,6 @@
    "postedAt": "2026-11-06"
   },
   {
-   "id": "workday:pernodricard:JR-055386",
-   "company": "Pernod Ricard",
-   "title": "Change Management & PMO Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Marketing & Growth",
-   "skills": [
-    "Project management",
-    "Change management",
-    "Content creation",
-    "Event organization",
-    "SharePoint",
-    "Process automation"
-   ],
-   "summary": "The intern will support the Change Management team in deploying communication and event activities, engaging the Core Team, and assisting with pilot deployments and ERP transformation. Additionally, they will contribute to PMO activities including program planning, dashboard updates, and knowledge management.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Change-Management---PMO-Intern---January-2027_JR-055386",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-11-05"
-  },
-  {
    "id": "workday:puma:R44286",
    "company": "Puma",
    "title": "Intern Trade Marketing & Marketing Activation",
@@ -4124,40 +4238,9 @@
    "postedAt": "2026-11-05"
   },
   {
-   "id": "workday:pernodricard:JR-054977",
-   "company": "Pernod Ricard",
-   "title": "Global Prestige Brand Strategy & Luxury Partnerships Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Market research",
-    "Media Strategy",
-    "Go-to-Market Strategies",
-    "Brand Strategy",
-    "Event management"
-   ],
-   "summary": "The intern will support global prestige brand activations, media planning, and luxury partnerships to accelerate growth in key markets. They will also help coordinate internal communication plans and organize committees with luxury experts.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 5,
-   "languages": [
-    "English (fluent)",
-    "French (plus)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Global-Prestige-Activation-Intern---January-2027_JR-054977",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-11-04"
-  },
-  {
    "id": "workday:pernodricard:JR-054828",
    "company": "Pernod Ricard",
-   "title": "Supplier Carbon Analyst Intern - March 2027",
+   "title": "Climate & Nature analyst intern - March 2027",
    "city": "Paris",
    "location": "Paris",
    "country": "France",
@@ -4181,34 +4264,6 @@
    ],
    "remote": "Unknown",
    "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Supplier-Carbon-Analyst-Intern---March-2027_JR-054828",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-11-03"
-  },
-  {
-   "id": "workday:pernodricard:JR-054745",
-   "company": "Pernod Ricard",
-   "title": "Sustainability & Responsibility (S&R) Integration Intern - Mars 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "CSRD",
-    "ESG",
-    "Sustainability reporting",
-    "Data analysis",
-    "Benchmarking"
-   ],
-   "summary": "The intern will support the preparation of the CSRD report and assess the impact of new ESRS requirements while benchmarking sustainability disclosures. Additionally, they will assist the Social Sustainability team with human rights topics and help drive engagement initiatives with the internal S&R network.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Sustainability---Responsibility--S-R--Reporting-Intern---January-2027_JR-054745-1",
    "firstSeen": "2026-11-20T20:31:38+00:00",
    "postedAt": "2026-11-03"
   },
@@ -4241,37 +4296,6 @@
    "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Sustainability---Responsibility--S-R--Reporting-Intern---March-2027_JR-054624-1",
    "firstSeen": "2026-11-20T20:31:38+00:00",
    "postedAt": "2026-11-03"
-  },
-  {
-   "id": "workday:pernodricard:JR-054911",
-   "company": "Pernod Ricard",
-   "title": "Business analyst intern - RTD - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Financial analysis",
-    "P&L management",
-    "Excel",
-    "Power BI",
-    "Business analysis",
-    "Financial modeling"
-   ],
-   "summary": "The intern will support business performance reporting and financial analysis by monitoring P&L elements and tracking global performance KPIs. They will also contribute to market analysis, business cases, and financial scenario modeling for key initiatives.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Business-analyst-intern---RTD---January-2027_JR-054911-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-10-30"
   },
   {
    "id": "workday:philips:570478",
@@ -4332,37 +4356,6 @@
    ],
    "remote": "Hybrid",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Internship--Philips-Communications---Brand_594772",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-10-29"
-  },
-  {
-   "id": "workday:pernodricard:JR-054993",
-   "company": "Pernod Ricard",
-   "title": "Creative strategy & brand positioning Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Strategic planning",
-    "Project management",
-    "Competitive analysis",
-    "Adobe Suite",
-    "Microsoft Office"
-   ],
-   "summary": "The intern will support the creation of brand universes and strategic guidelines in collaboration with creative and marketing teams. Additionally, they will assist in project management and planning for design projects such as packaging revamp and retail.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Creative-strategy---brand-positioning-Intern---January-2027_JR-054993",
    "firstSeen": "2026-11-20T20:31:38+00:00",
    "postedAt": "2026-10-29"
   },
@@ -4641,37 +4634,6 @@
    "postedAt": "2026-10-14"
   },
   {
-   "id": "workday:pernodricard:JR-055305",
-   "company": "Pernod Ricard",
-   "title": "Application Portfolio Management Intern - January 2027 - Paris",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Finance & Legal",
-   "skills": [
-    "Microsoft Office",
-    "Data analysis",
-    "Portfolio management",
-    "Budgeting",
-    "Reporting"
-   ],
-   "summary": "The intern will contribute to the assessment, classification, and optimization of the organization's application portfolio by working closely with application owners and financial analysts. They will also prepare regular reports and dashboards to provide insights into the health and effectiveness of the IT portfolio.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Application-Portfolio-Management-Intern---January-2027---Paris_JR-055305-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-10-13"
-  },
-  {
    "id": "workday:pernodricard:JR-054831",
    "company": "Pernod Ricard",
    "title": "Global Sustainable Manufacturing Intern - february 2027",
@@ -4734,66 +4696,6 @@
    "postedAt": "2026-10-06"
   },
   {
-   "id": "workday:pernodricard:JR-055016",
-   "company": "Pernod Ricard",
-   "title": "Digital Marketing Intern – Havana Club - March 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Digital Marketing",
-    "Social media management",
-    "WordPress",
-    "SEO",
-    "CRM"
-   ],
-   "summary": "The intern will manage and monitor international social media accounts and influencer projects while supporting the digital ecosystem team with website management, SEO, and CRM. They will also conduct competitor benchmarking, create editorial calendars, and coordinate content production with various markets and partners.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (advantage)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Digital-Marketing-Intern---Havana-Club---March-2027_JR-055016",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-10-05"
-  },
-  {
-   "id": "workday:pernodricard:JR-055180",
-   "company": "Pernod Ricard",
-   "title": "Stage Brand Protection – Lutte Anti-Contrefaçon H/F",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Data analysis",
-    "Project management"
-   ],
-   "summary": "The intern will assist in implementing the anti-counterfeit strategy and managing brand security programmes by coordinating investigations, authentication processes, and online monitoring. They will also contribute to reporting, draft management documents, and facilitate communication between different company entities.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Stage-Brand-Protection---Lutte-Anti-Contrefaon-H-F_JR-055180",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-10-05"
-  },
-  {
    "id": "workday:philips:591722",
    "company": "Philips",
    "title": "Werkstudent/ Praktikum Qualifizierungsdokumentation Tool Design (all genders)",
@@ -4853,34 +4755,6 @@
    "postedAt": "2026-10-02"
   },
   {
-   "id": "workday:pernodricard:JR-055011",
-   "company": "Pernod Ricard",
-   "title": "Stage Graphic Designer - Mars 2027- 6 mois",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Design",
-   "secondaryFamily": null,
-   "skills": [
-    "Graphic design",
-    "Adobe Creative Suite",
-    "InDesign",
-    "2D rendering",
-    "Packaging design"
-   ],
-   "summary": "The intern will create visual identities for brands including logos, packaging, labels, and marketing materials while collaborating with marketing and development teams. They will also produce technical files, 2D renderings, and models for production.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Stage-Graphic-Designer---Mars-2027--6-mois_JR-055011",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-10-02"
-  },
-  {
    "id": "workday:philips:591579",
    "company": "Philips",
    "title": "Werkstudent / Praktikum (all genders) Project Management Ultrasound",
@@ -4907,98 +4781,6 @@
    ],
    "remote": "Hybrid",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Hamburg/Werkstudent---Praktikum--all-genders--Project-Management-Ultrasound_591579-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-30"
-  },
-  {
-   "id": "workday:pernodricard:JR-055150",
-   "company": "Pernod Ricard",
-   "title": "Internal Control and Internal Audit Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Internal audit",
-    "Internal control",
-    "Data analysis",
-    "Excel",
-    "PowerPoint",
-    "PowerBI"
-   ],
-   "summary": "The intern will participate in global internal control topics, including presentations, GRC tool support, and process training. They will also assist with group-wide internal audit missions, risk identification, and data analytics dashboards.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (strong plus)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Internal-Control-and-Internal-Audit-Intern_JR-055150-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-30"
-  },
-  {
-   "id": "workday:pernodricard:JR-055151",
-   "company": "Pernod Ricard",
-   "title": "Cash Performance Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Financial analysis",
-    "Financial forecasting"
-   ],
-   "summary": "The intern will conduct financial analyses to support quarterly and monthly closings while tracking cash performance indicators such as working capital and free cash flow. They will also participate in financial forecasting and help prepare presentation materials for top management.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Cash-Performance-Intern_JR-055151-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-30"
-  },
-  {
-   "id": "workday:pernodricard:JR-055017",
-   "company": "Pernod Ricard",
-   "title": "Experience Design Intern - March 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Design",
-   "secondaryFamily": null,
-   "skills": [
-    "3D rendering",
-    "Sketching",
-    "Mood boards",
-    "Retail design",
-    "Space design"
-   ],
-   "summary": "The intern will assist the Experience Design manager by conducting upstream research, creating mood boards, and developing concepts. They will also collaborate on designing projects through sketches, plans, and 3D images while preparing presentation materials.",
-   "startDate": "March 2027",
-   "startFrom": "2027-03",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Experience-Design-Intern---March-2027_JR-055017",
    "firstSeen": "2026-11-20T20:31:38+00:00",
    "postedAt": "2026-09-30"
   },
@@ -5034,37 +4816,6 @@
    "postedAt": "2026-09-29"
   },
   {
-   "id": "workday:pernodricard:JR-055141",
-   "company": "Pernod Ricard",
-   "title": "Data Sciences Intern - January 2027 - Paris",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Python",
-    "Machine learning",
-    "SQL",
-    "Deep learning",
-    "LLM"
-   ],
-   "summary": "The intern will contribute to the development of algorithmic building blocks, including classical Machine Learning and Generative AI components. They will also be responsible for maintaining existing models, monitoring performance in production, and evaluating AI systems.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (plus)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Data-Sciences-Intern---January-2027---Paris_JR-055141-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-29"
-  },
-  {
    "id": "workday:philips:587828",
    "company": "Philips",
    "title": "Werkstudent / Praktikum (all genders) – SAP Plant Maintenance / Ersatzteilmanagement",
@@ -5093,101 +4844,6 @@
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Hamburg/Werkstudent---Praktikum--all-genders----SAP-Plant-Maintenance---Ersatzteilmanagement_587828-1",
    "firstSeen": "2026-11-20T20:31:38+00:00",
    "postedAt": "2026-09-24"
-  },
-  {
-   "id": "workday:pernodricard:JR-055086",
-   "company": "Pernod Ricard",
-   "title": "Program Management Intern",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Project management",
-    "Excel",
-    "PowerPoint",
-    "Process improvement",
-    "Jira"
-   ],
-   "summary": "The intern will support the Program Management Office by preparing governance activities, maintaining project assets, dashboards, and documentation. They will also contribute to continuous improvement, team enablement, and the exploration of AI automation tools for the digital transformation program.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (optional)",
-    "Spanish (optional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Program-Management-Intern_JR-055086-2",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-23"
-  },
-  {
-   "id": "workday:pernodricard:JR-055047",
-   "company": "Pernod Ricard",
-   "title": "Machine Learning Engineer Intern - Paris - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Python",
-    "MLOps",
-    "CI/CD",
-    "Docker",
-    "Machine learning"
-   ],
-   "summary": "The intern will contribute to implementing MLOps processes to maintain and deploy machine learning models in production. They will also develop scalable pipelines, maintain APIs, and apply software development practices to enhance application code quality.",
-   "startDate": "July 2026",
-   "startFrom": "2026-07",
-   "startTo": "2026-07",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French"
-   ],
-   "remote": "Hybrid",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Machine-Learning-Engineer-Intern---Paris---January-2027_JR-055047-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-23"
-  },
-  {
-   "id": "workday:pernodricard:JR-054963",
-   "company": "Pernod Ricard",
-   "title": "Global Innovation & Business Analyst Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Marketing & Growth",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Data analysis",
-    "Market research",
-    "Project management",
-    "Business analysis"
-   ],
-   "summary": "The intern will support category and business analysis by tracking market trends and analyzing data from sources like Nielsen and IWSR. They will also contribute to innovation project delivery and knowledge building for the non-alcoholic spirits portfolio.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "French (plus)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Global-Innovation---Business-Analyst-Intern---January-2027_JR-054963",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-17"
   },
   {
    "id": "workday:philips:586188",
@@ -5245,64 +4901,6 @@
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/Product-Innovation---AI-Powered-Video-Creation-Internship---Philips-Avent-Experience-Innovation_586187",
    "firstSeen": "2026-11-20T20:31:38+00:00",
    "postedAt": "2026-09-14"
-  },
-  {
-   "id": "workday:pernodricard:JR-054821",
-   "company": "Pernod Ricard",
-   "title": "Stage Chef de Projet Brand Experience - Janvier 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Event management",
-    "Strategic planning",
-    "Project management",
-    "Benchmarking",
-    "Budget management"
-   ],
-   "summary": "The intern will assist the Brand Experience Project Manager in coordinating brand activation programs, events, and media partnerships from strategy to execution. They will also contribute to agency briefings, market trends monitoring, and operational follow-ups.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Stage-Chef-de-Projet-Brand-Experience---Janvier-2027_JR-054821-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-07"
-  },
-  {
-   "id": "workday:pernodricard:JR-054868",
-   "company": "Pernod Ricard",
-   "title": "Tech Finance Analyst Intern - January 2027",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Financial reporting",
-    "Budgeting",
-    "Variance analysis"
-   ],
-   "summary": "The intern will prepare budgets and forecasts for IT and Tech department costs, and produce monthly financial reports and variance analyses. They will also manage tax requirements through the annual charging process and collaborate with global Tech and Finance teams.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Tech-Finance-Analyst-Intern---January-2027_JR-054868-1",
-   "firstSeen": "2026-11-20T20:31:38+00:00",
-   "postedAt": "2026-09-03"
   },
   {
    "id": "workday:pernodricard:JR-054753",
@@ -5964,34 +5562,6 @@
    "postedAt": "2026-11-19T12:31:42-05:00"
   },
   {
-   "id": "greenhouse:catawiki:8395157",
-   "company": "Catawiki",
-   "title": "Accounting & Reporting Intern",
-   "city": "Netherlands",
-   "location": "Netherlands",
-   "country": "Netherlands",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Accounting",
-    "Financial reporting",
-    "Invoice processing",
-    "Process improvement",
-    "Excel"
-   ],
-   "summary": "The intern will support the accounting team with day-to-day activities such as invoice processing and expense claims, while assisting with monthly reporting and tax invoices. Additionally, they will explore process automation opportunities and contribute to various cross-functional finance projects.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/catawiki/jobs/8395157",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-11-17T04:55:42-05:00"
-  },
-  {
    "id": "greenhouse:hellofresh:8383114",
    "company": "HelloFresh",
    "title": "Product Monetization Operations intern (M/F/X)",
@@ -6515,7 +6085,7 @@
    "family": "Marketing & Growth",
    "secondaryFamily": null,
    "skills": [
-    "Brand Strategy",
+    "Brand strategy",
     "Project management",
     "Market research",
     "Creative briefs",
