@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:04:53+00:00",
+ "generatedAt": "2026-12-19T10:29:12+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,69 @@
   ]
  },
  "offers": [
+  {
+   "id": "greenhouse:raisin:5084763101",
+   "company": "Raisin",
+   "title": "Intern Relationship Management and Bank Intelligence (m/f/d)",
+   "city": "Berlin",
+   "location": "Berlin, Berlin, Germany",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Sales & Business Dev",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Data analysis",
+    "Financial analysis",
+    "Python",
+    "SQL"
+   ],
+   "summary": "The intern will support business development and relationship management by preparing funding strategies, forecasts, and market insights for partner banks. Additionally, they will analyze and visualize customer behavior data and assess the financial health of partner banks.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "German (nice to have)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5084763101",
+   "firstSeen": "2026-12-19T10:00:47+00:00",
+   "postedAt": "2026-12-18T11:16:21-05:00"
+  },
+  {
+   "id": "workable:withings:6FF96DF03A",
+   "company": "Withings",
+   "title": "Trade Marketing & Data Intern (F/H)",
+   "city": "Issy-les-Moulineaux",
+   "location": "Issy-les-Moulineaux, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": "Data",
+   "skills": [
+    "Python",
+    "SQL",
+    "Power BI",
+    "Excel",
+    "Figma"
+   ],
+   "summary": "The intern will create, implement, and measure trade marketing campaigns with global retail partners both online and in-store. They will also build unified data models, sell-in and sell-out dashboards, and prototype AI use cases for performance tracking.",
+   "startDate": "Spring 2027",
+   "startFrom": "2027-03",
+   "startTo": "2027-05",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "French (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://apply.workable.com/j/6FF96DF03A",
+   "firstSeen": "2026-12-19T10:00:47+00:00",
+   "postedAt": "2026-12-17"
+  },
   {
    "id": "recruitee:matera:2879716",
    "company": "Matera",
@@ -1723,7 +1786,7 @@
   {
    "id": "ashby:doctolib:14331380-6a82-44cd-aae5-0dad0ce5b71e",
    "company": "Doctolib",
-   "title": "Stage - Chargé de SEO/GEO (x/f/m) - janvier 2027",
+   "title": "Stage - Chargé de SEO/GEO (x/f/m) - mars 2027",
    "city": "Paris",
    "location": "Paris",
    "country": "France",
@@ -1929,37 +1992,6 @@
    "url": "https://matera.recruitee.com/o/stage-renovation-energetique-travaux",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-27 17:10:21 UTC"
-  },
-  {
-   "id": "lever:scaleway:112d06fe-2f0a-4b8c-972d-c7414a0a6344",
-   "company": "Scaleway",
-   "title": "PMO - Internship",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Strategy & Ops",
-   "secondaryFamily": null,
-   "skills": [
-    "Project management",
-    "Jira",
-    "Confluence",
-    "Google Workspace",
-    "Data analysis"
-   ],
-   "summary": "The intern will act as the PMO's right hand to coordinate project execution, track deliverables across five work groups, and support program governance. They will also consolidate performance data and help prepare monthly and quarterly executive reporting.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "French",
-    "English"
-   ],
-   "remote": "Unknown",
-   "url": "https://jobs.lever.co/scaleway/112d06fe-2f0a-4b8c-972d-c7414a0a6344",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-26T15:27:43.459000+00:00"
   },
   {
    "id": "greenhouse:mirakl:6271872004",
@@ -6727,38 +6759,6 @@
    "postedAt": "2026-11-02T14:50:55.956+00:00"
   },
   {
-   "id": "ashby:qonto:92f42c49-04ae-460b-8c35-1654c950285d",
-   "company": "Qonto",
-   "title": "Growth Operations Apprentice/Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Data",
-   "secondaryFamily": "Marketing & Growth",
-   "skills": [
-    "SQL",
-    "Python",
-    "JavaScript",
-    "API integration",
-    "Data enrichment",
-    "Web analytics"
-   ],
-   "summary": "The intern will configure API integrations, build data enrichment flows, and own website tracking to support growth and sales teams. They will also use SQL, Python, or JavaScript to turn data into insights and investigate infrastructure issues.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 24,
-   "languages": [
-    "English (fluent)",
-    "French (plus)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/qonto/92f42c49-04ae-460b-8c35-1654c950285d",
-   "firstSeen": "2026-11-20T10:34:32+00:00",
-   "postedAt": "2026-10-15T15:06:34.261+00:00"
-  },
-  {
    "id": "lever:heetch:0496cb72-e0a2-4a74-b146-502d1c11a192",
    "company": "Heetch",
    "title": "Stage Chief of Staff – Sweetch",
@@ -7145,37 +7145,6 @@
    "postedAt": "2026-11-04T09:08:41.970+00:00"
   },
   {
-   "id": "ashby:ledger:8147f1f8-bbe5-4c63-b1b6-115eaf6efad2",
-   "company": "Ledger",
-   "title": "Products Analytics Engineer - Internship",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": "Engineering",
-   "skills": [
-    "SQL",
-    "Python",
-    "Data modeling",
-    "dbt",
-    "A/B testing",
-    "Product analytics"
-   ],
-   "summary": "The intern will maintain tracking data quality, build data models, and support A/B testing and AI-assisted analytics workflows. They will also collaborate cross-functionally to deliver insights and document analytics infrastructure.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-11-03T10:42:04.608+00:00"
-  },
-  {
    "id": "ashby:doctolib:1a05fc07-99a5-4148-8b34-2b644d9ed030",
    "company": "Doctolib",
    "title": "Machine Learning Engineer Intern (x/f/m)",
@@ -7418,34 +7387,6 @@
    "url": "https://jobs.ashbyhq.com/doctolib/4d728688-f3ce-446a-9164-d3d9f008abe8",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-09-17T11:51:39.657+00:00"
-  },
-  {
-   "id": "greenhouse:datadog:8181440",
-   "company": "Datadog",
-   "title": "Applied Science Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Machine learning",
-    "Python",
-    "AI",
-    "Statistical modeling",
-    "Software development"
-   ],
-   "summary": "The intern will design and build scalable AI-powered features and machine learning models in collaboration with engineering and product teams. They will also research, benchmark, and deploy production-ready AI solutions using large-scale observability data.",
-   "startDate": "February, March, April, May, or June 2027",
-   "startFrom": "2027-02",
-   "startTo": "2027-06",
-   "durationMonths": 6,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-08T10:09:29-04:00"
   },
   {
    "id": "greenhouse:datadog:8114186",
