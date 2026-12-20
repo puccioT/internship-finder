@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:29:12+00:00",
+ "generatedAt": "2026-12-20T10:32:58+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,36 @@
   ]
  },
  "offers": [
+  {
+   "id": "workday:motorolasolutions:R70541",
+   "company": "Motorola Solutions",
+   "title": "Intern C# Developer",
+   "city": "Glasgow",
+   "location": "Glasgow, UK (ZUK118)",
+   "country": "United Kingdom",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "C#",
+    "Object-oriented programming",
+    "Software testing",
+    "Version control",
+    "Agile"
+   ],
+   "summary": "The intern will support the engineering team in building, testing, and refining backend features for a next-generation dispatching solution within an Agile environment. They will also utilize AI-assisted engineering tools and collaborate with experienced engineers across the full software development lifecycle.",
+   "startDate": "Summer 2027",
+   "startFrom": "2027-06",
+   "startTo": "2027-08",
+   "durationMonths": 12,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541",
+   "firstSeen": "2026-12-20T10:07:16+00:00",
+   "postedAt": "2026-12-18"
+  },
   {
    "id": "greenhouse:raisin:5084763101",
    "company": "Raisin",
