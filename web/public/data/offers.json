@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:32:58+00:00",
+ "generatedAt": "2026-12-21T12:12:52+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,36 @@
   ]
  },
  "offers": [
+  {
+   "id": "workday:motorolasolutions:R70544",
+   "company": "Motorola Solutions",
+   "title": "Intern Front End Software Engineer",
+   "city": "Glasgow",
+   "location": "Glasgow, UK (ZUK118)",
+   "country": "United Kingdom",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Agile",
+    "Git"
+   ],
+   "summary": "The intern will build, test, and refine responsive user-facing features for a next-generation dispatching solution using JavaScript, React, and TypeScript. They will also participate in Agile ceremonies, collaborate with experienced engineers, and utilize AI-assisted development tools to support the full software project lifecycle.",
+   "startDate": "Summer 2027",
+   "startFrom": "2027-06",
+   "startTo": "2027-08",
+   "durationMonths": 12,
+   "languages": [
+    "English (professional)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
+   "firstSeen": "2026-12-21T11:46:32+00:00",
+   "postedAt": "2026-12-21"
+  },
   {
    "id": "workday:motorolasolutions:R70541",
    "company": "Motorola Solutions",
@@ -1096,35 +1126,6 @@
    "postedAt": "2026-12-11T12:54:57.756+00:00"
   },
   {
-   "id": "greenhouse:isaraerospace:5075372101",
-   "company": "Isar Aerospace",
-   "title": "Working Student, Propulsion (f/m/d)",
-   "city": "Parsdorf",
-   "location": "Parsdorf, Bavaria, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "Data analysis",
-    "Programming",
-    "Test evaluation"
-   ],
-   "summary": "The intern will develop and implement automated propulsion test evaluation workflows using in-house software and collaborate with engineers to migrate test evaluations. They will also contribute to standardized test data analysis, reporting, and documentation.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5075372101",
-   "firstSeen": "2026-12-11T20:49:56+00:00",
-   "postedAt": "2026-12-11T09:21:06-05:00"
-  },
-  {
    "id": "greenhouse:celonis:8068519003",
    "company": "Celonis",
    "title": "Working Student - Master's Thesis in Process Intelligence",
@@ -1306,36 +1307,6 @@
    "url": "https://jobs.smartrecruiters.com/nexthink/744000166222695",
    "firstSeen": "2026-12-09T17:54:30+00:00",
    "postedAt": "2026-12-09T13:11:11.783Z"
-  },
-  {
-   "id": "greenhouse:deliveroo:8382795",
-   "company": "Deliveroo",
-   "title": "Account Manager - Stage (6 mois)",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Account management",
-    "Sales",
-    "Data analysis",
-    "Marketing campaign management"
-   ],
-   "summary": "The intern will support Account Managers in overseeing and animating a portfolio of supermarket and food merchant partners. Key tasks include analyzing store performance daily, contacting underperforming partners for operational support, ensuring Deliveroo tool adoption, and setting up marketing campaigns.",
-   "startDate": "Janvier 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": null,
-   "languages": [
-    "French (fluent)",
-    "English (professional)"
-   ],
-   "remote": "Unknown",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8382795",
-   "firstSeen": "2026-12-09T17:54:30+00:00",
-   "postedAt": "2026-12-09T04:26:53-05:00"
   },
   {
    "id": "greenhouse:hellofresh:8230615",
@@ -1905,36 +1876,6 @@
    "postedAt": "2026-11-27T13:42:28.998+00:00"
   },
   {
-   "id": "ashby:voodoo:517d9ff3-7632-4225-a31e-3f1da873d157",
-   "company": "Voodoo",
-   "title": "Product Data Analyst - Midcore & Puzzle Games - Internship",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": "Product",
-   "skills": [
-    "Data analysis",
-    "SQL",
-    "A/B testing",
-    "BI dashboards",
-    "Statistics"
-   ],
-   "summary": "The intern will analyze large datasets to understand player behavior and drive engagement, retention, and monetization for a mobile game. They will also build automated dashboards, conduct A/B testing, and translate data insights into actionable recommendations for game design and product development.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-27T13:37:03.234+00:00"
-  },
-  {
    "id": "ashby:nabla:6f2c45f3-b832-4adc-a8e2-384a9195e6d0",
    "company": "Nabla",
    "title": "Marketing GTM France - Internship",
@@ -2084,37 +2025,6 @@
    "url": "https://jobs.ashbyhq.com/upvest/ea8c4081-1913-482f-88fc-4a8cdbee6c89",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-25T12:26:03.014+00:00"
-  },
-  {
-   "id": "greenhouse:isaraerospace:5043842101",
-   "company": "Isar Aerospace",
-   "title": "Working Student Systems Engineering, (m/f/d)",
-   "city": "Parsdorf",
-   "location": "Parsdorf, Bavaria, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Python",
-    "Git",
-    "Systems engineering",
-    "APIs",
-    "Requirements management"
-   ],
-   "summary": "The intern will support the Chief Engineer Office in defining, implementing, and improving systems engineering processes and digital workflows. They will also develop Python automation scripts and tool integrations to enhance engineering productivity and traceability.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "German (plus)"
-   ],
-   "remote": "Unknown",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5043842101",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-24T08:51:16-05:00"
   },
   {
    "id": "greenhouse:traderepublicbank:8215182003",
@@ -7390,7 +7300,7 @@
   {
    "id": "ashby:doctolib:4d728688-f3ce-446a-9164-d3d9f008abe8",
    "company": "Doctolib",
-   "title": "Stage - Social Media Manager (x/f/m) - janvier 2027",
+   "title": "Stage - Social Media Manager (x/f/m) - mars 2027",
    "city": "Paris",
    "location": "Paris",
    "country": "France",
