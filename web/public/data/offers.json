@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:12:52+00:00",
+ "generatedAt": "2026-12-22T12:01:22+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,149 @@
   ]
  },
  "offers": [
+  {
+   "id": "lever:scaleway:23edd43d-b76c-43ea-b311-298f475b81e8",
+   "company": "Scaleway",
+   "title": "Communication & Social Media Internship",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Copywriting",
+    "Figma",
+    "Adobe Creative Suite",
+    "Video editing",
+    "Social media management",
+    "Content creation"
+   ],
+   "summary": "The intern will own content creation from concept to execution across written, visual, and audiovisual formats, managing social media channels like LinkedIn with a focus on creative engagement. Additionally, they will support corporate communications and press relations by helping amplify key announcements, cover major events, and coordinate PR initiatives.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.lever.co/scaleway/23edd43d-b76c-43ea-b311-298f475b81e8",
+   "firstSeen": "2026-12-22T11:33:41+00:00",
+   "postedAt": "2026-12-21T15:51:37.266000+00:00"
+  },
+  {
+   "id": "ashby:ledger:387e4c6d-1697-4073-a18d-929dee252505",
+   "company": "Ledger",
+   "title": "Commercial Legal Intern",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Commercial law",
+    "Contract drafting",
+    "Legal research",
+    "Contract management",
+    "Intellectual property"
+   ],
+   "summary": "The legal intern will assist the commercial legal team by drafting and negotiating various contracts, conducting legal research, and managing third-party onboarding. They will also contribute to optimizing legal operations and supporting key projects related to new products and services.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (professional)"
+   ],
+   "remote": "Unknown",
+   "url": "https://jobs.ashbyhq.com/ledger/387e4c6d-1697-4073-a18d-929dee252505",
+   "firstSeen": "2026-12-22T11:33:41+00:00",
+   "postedAt": "2026-12-21T13:49:22.272+00:00"
+  },
+  {
+   "id": "smartrecruiters:deliveryhero:744000168219159",
+   "company": "Delivery Hero",
+   "title": "Intern, Product Operations (Vendor)",
+   "city": "Berlin",
+   "location": "Berlin, DE",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "Product",
+   "skills": [
+    "Excel",
+    "Google Sheets",
+    "Project management",
+    "Data analysis",
+    "SQL"
+   ],
+   "summary": "The intern will assist in coordinating global product rollouts, tracking project timelines, and supporting product launches across cross-functional teams. They will also gather insights, track product adoption metrics, and collect post-launch feedback.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://jobs.smartrecruiters.com/deliveryhero/744000168219159",
+   "firstSeen": "2026-12-22T11:33:41+00:00",
+   "postedAt": "2026-12-21T12:18:02.917Z"
+  },
+  {
+   "id": "personio:personio:2919693",
+   "company": "Personio",
+   "title": "Intern Account Management (d/f/m)",
+   "city": "Munich",
+   "location": "Munich",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": null,
+   "skills": [],
+   "summary": "Unknown",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [],
+   "remote": "Unknown",
+   "url": "https://personio.jobs.personio.de/job/2919693",
+   "firstSeen": "2026-12-22T11:33:41+00:00",
+   "postedAt": "2026-12-03T10:48:35+00:00"
+  },
+  {
+   "id": "lever:malt:908ca123-bee3-436a-a25f-9322b9e1380f",
+   "company": "Malt",
+   "title": "Chief of Staff CHRO (Internship or Apprenticeship) - January 2027",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Alternance",
+   "family": "Strategy & Ops",
+   "secondaryFamily": "People & HR",
+   "skills": [
+    "Project management",
+    "Data analysis",
+    "Excel",
+    "Presentation design",
+    "Budget tracking"
+   ],
+   "summary": "The intern will support the CHRO by coordinating HR operations, projects, and department budgets. They will also analyze HR metrics, prepare executive presentations, and facilitate meetings across various human resources teams.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": null,
+   "languages": [
+    "French (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/malt/908ca123-bee3-436a-a25f-9322b9e1380f",
+   "firstSeen": "2026-12-22T11:33:41+00:00",
+   "postedAt": "2026-02-16T09:25:39.093000+00:00"
+  },
   {
    "id": "workday:motorolasolutions:R70544",
    "company": "Motorola Solutions",
@@ -646,37 +789,6 @@
    "postedAt": "2026-12-16T15:57:26.655000+00:00"
   },
   {
-   "id": "recruitee:climeworks:2874804",
-   "company": "Climeworks",
-   "title": "Intern in Data and AI Products (80-100%)",
-   "city": "Zurich",
-   "location": "Zurich, Switzerland",
-   "country": "Switzerland",
-   "contract": "Stage",
-   "family": "Data",
-   "secondaryFamily": "Engineering",
-   "skills": [
-    "Python",
-    "SQL",
-    "Data engineering",
-    "Data analysis",
-    "Dashboarding",
-    "AI agents"
-   ],
-   "summary": "The intern will develop Python scripts and SQL queries to analyze data and build data pipelines across plant and business systems. They will also create user-facing dashboards and contribute to AI agent development to automate routine work and deliver actionable insights.",
-   "startDate": "February 2027",
-   "startFrom": "2027-02",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://climeworks.recruitee.com/o/intern-in-data-and-ai-products-80-100",
-   "firstSeen": "2026-12-17T10:57:06+00:00",
-   "postedAt": "2026-12-16 16:08:50 UTC"
-  },
-  {
    "id": "recruitee:climeworks:2874692",
    "company": "Climeworks",
    "title": "Procurement Intern (80-100%)",
@@ -1094,97 +1206,6 @@
    "url": "https://jobs.lever.co/blablacar/517fe4e3-2611-4fed-933c-ef0455b46aad",
    "firstSeen": "2026-12-14T20:49:41+00:00",
    "postedAt": "2026-09-01T12:25:00.871000+00:00"
-  },
-  {
-   "id": "ashby:qonto:9c2adc53-3573-4ada-86b5-65fe542fe151",
-   "company": "Qonto",
-   "title": "Partner Success Intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": null,
-   "skills": [
-    "Customer success",
-    "Account management",
-    "CRM",
-    "Administrative support"
-   ],
-   "summary": "The intern will follow up with accounting firms and their referred clients to help move account openings forward and collect necessary documents. Additionally, they will manage weekly routines, use internal databases and Claude-based tools, and assist with booking meetings and calling dormant partner firms.",
-   "startDate": "ASAP",
-   "startFrom": "2026-12",
-   "startTo": "2026-12",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/qonto/9c2adc53-3573-4ada-86b5-65fe542fe151",
-   "firstSeen": "2026-12-11T20:49:56+00:00",
-   "postedAt": "2026-12-11T12:54:57.756+00:00"
-  },
-  {
-   "id": "greenhouse:celonis:8068519003",
-   "company": "Celonis",
-   "title": "Working Student - Master's Thesis in Process Intelligence",
-   "city": "Aachen",
-   "location": "Aachen, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Engineering",
-   "secondaryFamily": "Data",
-   "skills": [
-    "Process mining",
-    "Python",
-    "Java",
-    "Data analysis",
-    "Algorithms"
-   ],
-   "summary": "The student will define and execute an innovative Master's thesis project focused on process intelligence research and algorithmic development. They will use the Celonis platform to prototype, implement, and evaluate experimental solutions and benchmark performance.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "German"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8068519003?gh_jid=8068519003",
-   "firstSeen": "2026-12-11T20:49:56+00:00",
-   "postedAt": "2026-12-11T07:46:53-05:00"
-  },
-  {
-   "id": "greenhouse:navvis:5058255101",
-   "company": "NavVis",
-   "title": "Working Student Sales Enablement",
-   "city": "Munich Hybrid (NavVis GmbH)",
-   "location": "Munich Hybrid (NavVis GmbH)",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Sales & Business Dev",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Sales enablement",
-    "Sales operations",
-    "Video creation",
-    "E-learning",
-    "CRM"
-   ],
-   "summary": "The student will build and improve sales enablement resources, such as Seismic pages and digital sales room templates. They will also create training videos using Synthesia and coordinate training sessions and onboarding materials.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.eu.greenhouse.io/navvis/jobs/5058255101",
-   "firstSeen": "2026-12-11T20:49:56+00:00",
-   "postedAt": "2026-12-11T03:10:25-05:00"
   },
   {
    "id": "ashby:mollie:222e098a-60a3-4af8-85b7-a992a65212dc",
@@ -5745,37 +5766,6 @@
    "postedAt": "2026-09-21T03:54:48-04:00"
   },
   {
-   "id": "greenhouse:isaraerospace:4977045101",
-   "company": "Isar Aerospace",
-   "title": "Working Student IT Helpdesk (m/f/d)",
-   "city": "Parsdorf",
-   "location": "Parsdorf, Bavaria, Germany",
-   "country": "Germany",
-   "contract": "Working student",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "Windows",
-    "Microsoft Office",
-    "Hardware setup",
-    "Networks",
-    "IT support"
-   ],
-   "summary": "The working student will set up laptops, accounts, phones, and peripherals while providing hands-on IT support across the office and shop floor. They will troubleshoot common IT issues, maintain IT equipment inventory, and help improve basic IT processes.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": null,
-   "languages": [
-    "English (fluent)",
-    "German (plus)"
-   ],
-   "remote": "On-site",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4977045101",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-09-15T12:20:45-04:00"
-  },
-  {
    "id": "ashby:enpal:5e53a3ab-c784-41d2-92a1-a103b92147e7",
    "company": "Enpal",
    "title": "Venture Development Intern (w/m/d)",
@@ -7174,36 +7164,6 @@
    "url": "https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-10-12T08:39:10.142+00:00"
-  },
-  {
-   "id": "ashby:doctolib:6aa6840b-10ac-4bfa-8179-c9759eeae363",
-   "company": "Doctolib",
-   "title": "Intern Talent Acquisition Coordinator (x/f/m)",
-   "city": "Berlin",
-   "location": "Berlin",
-   "country": "Germany",
-   "contract": "Stage",
-   "family": "People & HR",
-   "secondaryFamily": null,
-   "skills": [
-    "HR administration",
-    "ATS",
-    "Process improvement",
-    "Project management"
-   ],
-   "summary": "The intern will coordinate interviews and candidate communications while maintaining candidate information in the Applicant Tracking System. Additionally, they will contribute to interview process design and track scheduling metrics to improve recruitment efficiency.",
-   "startDate": "As soon as possible",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "German (B2 level or above)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/doctolib/6aa6840b-10ac-4bfa-8179-c9759eeae363",
-   "firstSeen": "2026-11-15T13:14:08+00:00",
-   "postedAt": "2026-09-30T08:20:16.918+00:00"
   },
   {
    "id": "ashby:doctolib:850c7842-94d4-4033-9962-0e598f76d0b4",
