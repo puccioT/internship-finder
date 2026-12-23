@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:01:22+00:00",
+ "generatedAt": "2026-12-23T11:54:29+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -198,6 +198,99 @@
  },
  "offers": [
   {
+   "id": "greenhouse:isaraerospace:5085613101",
+   "company": "Isar Aerospace",
+   "title": "Working Student - Accounting (m/f/d)",
+   "city": "Parsdorf",
+   "location": "Parsdorf, Bavaria, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Finance & Legal",
+   "secondaryFamily": null,
+   "skills": [
+    "Accounting",
+    "Excel",
+    "PowerPoint",
+    "ERP",
+    "Financial reporting"
+   ],
+   "summary": "The intern will support monthly closing activities, audits, and daily financial operations within the accounting team. They will also assist with accounts payable, accounts receivable, and reconciliation tasks.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)",
+    "German (fluent)"
+   ],
+   "remote": "Unknown",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085613101",
+   "firstSeen": "2026-12-23T11:27:23+00:00",
+   "postedAt": "2026-12-23T04:40:26-05:00"
+  },
+  {
+   "id": "greenhouse:celonis:8068499003",
+   "company": "Celonis",
+   "title": "Working Student - Query Engine / Database Systems",
+   "city": "Munich",
+   "location": "Munich, Germany",
+   "country": "Germany",
+   "contract": "Working student",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "C++",
+    "Java",
+    "Python",
+    "Linux",
+    "Git",
+    "Database systems"
+   ],
+   "summary": "The intern will implement features and improvements in the query engine's execution and storage layers while analyzing and benchmarking query performance. They will also write tests, document code, and participate in code reviews and technical design discussions.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": null,
+   "languages": [
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8068499003?gh_jid=8068499003",
+   "firstSeen": "2026-12-23T11:27:23+00:00",
+   "postedAt": "2026-12-22T11:51:08-05:00"
+  },
+  {
+   "id": "lever:blablacar:9a538d4d-02d2-48a2-bd49-75e1f3078dd9",
+   "company": "BlaBlaCar",
+   "title": "Paid Acquisition Intern (Western Europe)",
+   "city": "Paris",
+   "location": "Paris, France",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Digital advertising",
+    "Performance marketing",
+    "Excel",
+    "Google Sheets",
+    "Data analysis"
+   ],
+   "summary": "The intern will help set up, monitor, and optimize paid acquisition campaigns across search, social, and display platforms for Western European markets. They will also track campaign performance, analyze key metrics, build weekly reports, and prepare A/B tests.",
+   "startDate": "Unknown",
+   "startFrom": null,
+   "startTo": null,
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "French (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.lever.co/blablacar/9a538d4d-02d2-48a2-bd49-75e1f3078dd9",
+   "firstSeen": "2026-12-22T11:33:41+00:00",
+   "postedAt": "2026-12-22T11:21:23.045000+00:00"
+  },
+  {
    "id": "lever:scaleway:23edd43d-b76c-43ea-b311-298f475b81e8",
    "company": "Scaleway",
    "title": "Communication & Social Media Internship",
@@ -339,66 +432,6 @@
    "url": "https://jobs.lever.co/malt/908ca123-bee3-436a-a25f-9322b9e1380f",
    "firstSeen": "2026-12-22T11:33:41+00:00",
    "postedAt": "2026-02-16T09:25:39.093000+00:00"
-  },
-  {
-   "id": "workday:motorolasolutions:R70544",
-   "company": "Motorola Solutions",
-   "title": "Intern Front End Software Engineer",
-   "city": "Glasgow",
-   "location": "Glasgow, UK (ZUK118)",
-   "country": "United Kingdom",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Agile",
-    "Git"
-   ],
-   "summary": "The intern will build, test, and refine responsive user-facing features for a next-generation dispatching solution using JavaScript, React, and TypeScript. They will also participate in Agile ceremonies, collaborate with experienced engineers, and utilize AI-assisted development tools to support the full software project lifecycle.",
-   "startDate": "Summer 2027",
-   "startFrom": "2027-06",
-   "startTo": "2027-08",
-   "durationMonths": 12,
-   "languages": [
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
-   "firstSeen": "2026-12-21T11:46:32+00:00",
-   "postedAt": "2026-12-21"
-  },
-  {
-   "id": "workday:motorolasolutions:R70541",
-   "company": "Motorola Solutions",
-   "title": "Intern C# Developer",
-   "city": "Glasgow",
-   "location": "Glasgow, UK (ZUK118)",
-   "country": "United Kingdom",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "C#",
-    "Object-oriented programming",
-    "Software testing",
-    "Version control",
-    "Agile"
-   ],
-   "summary": "The intern will support the engineering team in building, testing, and refining backend features for a next-generation dispatching solution within an Agile environment. They will also utilize AI-assisted engineering tools and collaborate with experienced engineers across the full software development lifecycle.",
-   "startDate": "Summer 2027",
-   "startFrom": "2027-06",
-   "startTo": "2027-08",
-   "durationMonths": 12,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541",
-   "firstSeen": "2026-12-20T10:07:16+00:00",
-   "postedAt": "2026-12-18"
   },
   {
    "id": "greenhouse:raisin:5084763101",
@@ -949,7 +982,7 @@
    "skills": [
     "Excel",
     "Data analysis",
-    "Go-To-Market strategy",
+    "Go-to-market strategy",
     "Project management",
     "Dashboards"
    ],
@@ -1119,34 +1152,6 @@
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Delivery---Test-Engineer--Intern-----Intern-Placement-12-Months---Summer-27_R71595",
    "firstSeen": "2026-12-14T20:49:41+00:00",
    "postedAt": "2026-12-14"
-  },
-  {
-   "id": "workday:motorolasolutions:R69908",
-   "company": "Motorola Solutions",
-   "title": "Solutions & Infrastructure Architect Intern   - Intern Placement 12 Months - Summer 27",
-   "city": "London",
-   "location": "London, UK",
-   "country": "United Kingdom",
-   "contract": "Stage",
-   "family": "Engineering",
-   "secondaryFamily": null,
-   "skills": [
-    "IP networking",
-    "Server administration",
-    "Virtual machines",
-    "Linux",
-    "Windows"
-   ],
-   "summary": "The intern will configure, maintain, and troubleshoot IP networking environments, virtual machines, and server infrastructure for live technical demonstrations. They will also partner with specialists to deliver product presentations and support hardware, network, and software systems.",
-   "startDate": "Summer 2027",
-   "startFrom": "2027-06",
-   "startTo": "2027-08",
-   "durationMonths": 12,
-   "languages": [],
-   "remote": "Hybrid",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/London-UK/Solutions---Infrastructure-Architect-Intern-----Intern-Placement-12-Months---Summer-27_R69908-1",
-   "firstSeen": "2026-12-14T20:49:41+00:00",
-   "postedAt": "2026-12-11"
   },
   {
    "id": "workday:motorolasolutions:R70593",
@@ -1622,6 +1627,37 @@
    "url": "https://traderepublic.com/en-de/about?jobId=8225376003&gh_jid=8225376003",
    "firstSeen": "2026-12-05T13:18:30+00:00",
    "postedAt": "2026-12-04T09:53:05-05:00"
+  },
+  {
+   "id": "ashby:doctolib:53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
+   "company": "Doctolib",
+   "title": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Go-to-market strategy",
+    "Market analysis",
+    "Product marketing",
+    "Competitive analysis",
+    "Customer journey mapping"
+   ],
+   "summary": "The intern will support the execution of go-to-market strategies and product launches for new software features and practice management solutions. They will analyze user needs along the customer journey and conduct market and competitor research to derive strategic recommendations.",
+   "startDate": "ASAP",
+   "startFrom": "2026-12",
+   "startTo": "2026-12",
+   "durationMonths": 6,
+   "languages": [
+    "German (C1)",
+    "English (C1)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/doctolib/53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
+   "firstSeen": "2026-12-05T13:18:30+00:00",
+   "postedAt": "2026-12-04T09:10:17.757+00:00"
   },
   {
    "id": "greenhouse:catawiki:7942207",
@@ -5228,6 +5264,37 @@
    "postedAt": "2026-10-23T13:26:07.387+00:00"
   },
   {
+   "id": "ashby:doctolib:fa2db303-a58f-42b6-885f-b36ba6773683",
+   "company": "Doctolib",
+   "title": "Praktikum Product Marketing (x/f/m)",
+   "city": "Berlin",
+   "location": "Berlin",
+   "country": "Germany",
+   "contract": "Stage",
+   "family": "Marketing & Growth",
+   "secondaryFamily": null,
+   "skills": [
+    "Product marketing",
+    "Go-to-market strategy",
+    "Customer journey analysis",
+    "Market research",
+    "Competitive analysis"
+   ],
+   "summary": "The intern will support the launch of new practice management software and features by contributing to go-to-market strategies and analyzing user needs. They will also conduct market and competitor research and collaborate cross-functionally with product and sales teams.",
+   "startDate": "ASAP",
+   "startFrom": "2026-11",
+   "startTo": "2026-11",
+   "durationMonths": 6,
+   "languages": [
+    "German (fluent)",
+    "English (fluent)"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/doctolib/fa2db303-a58f-42b6-885f-b36ba6773683",
+   "firstSeen": "2026-11-20T19:41:59+00:00",
+   "postedAt": "2026-10-20T07:24:23.722+00:00"
+  },
+  {
    "id": "ashby:enpal:ff122601-f78f-4d4f-a66e-a2a5e9b9cd91",
    "company": "Enpal",
    "title": "Werkstudent:in Booking Manager:in (w/m/d)",
@@ -5686,7 +5753,7 @@
    "secondaryFamily": "Marketing & Growth",
    "skills": [
     "Market analysis",
-    "Go-To-Market strategy",
+    "Go-to-market strategy",
     "Excel",
     "Google Sheets",
     "Performance analysis"
@@ -7287,6 +7354,37 @@
    "url": "https://jobs.ashbyhq.com/doctolib/4d728688-f3ce-446a-9164-d3d9f008abe8",
    "firstSeen": "2026-11-15T13:14:08+00:00",
    "postedAt": "2026-09-17T11:51:39.657+00:00"
+  },
+  {
+   "id": "ashby:backmarket:a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
+   "company": "Back Market",
+   "title": "Seller Onboarding and Support Intern",
+   "city": "Paris",
+   "location": "Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Sales & Business Dev",
+   "secondaryFamily": "Strategy & Ops",
+   "skills": [
+    "Salesforce",
+    "Excel",
+    "Data analysis",
+    "Business development",
+    "CRM"
+   ],
+   "summary": "The intern will qualify and prioritize potential sellers while providing onboarding support and consultation through Salesforce. They will also analyze seller data and lead end-to-end process improvement projects to optimize the marketplace activation workflow.",
+   "startDate": "January 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-01",
+   "durationMonths": 6,
+   "languages": [
+    "English (fluent)",
+    "French"
+   ],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
+   "firstSeen": "2026-11-15T13:14:08+00:00",
+   "postedAt": "2026-09-16T10:08:26.983+00:00"
   },
   {
    "id": "greenhouse:datadog:8114186",
