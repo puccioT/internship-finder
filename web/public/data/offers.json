@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:54:29+00:00",
+ "generatedAt": "2026-12-24T11:53:51+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -197,6 +197,88 @@
   ]
  },
  "offers": [
+  {
+   "id": "ashby:hcompany:68f79328-6531-4b87-aafa-bb0b860b344f",
+   "company": "H Company",
+   "title": "Research Intern (PhD), Reinforcement Learning Team",
+   "city": "Hybrid London",
+   "location": "Hybrid London",
+   "country": "United Kingdom",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Python",
+    "PyTorch",
+    "Machine learning",
+    "Reinforcement learning",
+    "Distributed training"
+   ],
+   "summary": "The intern will develop algorithms, design and run experiments for reinforcement learning models, and present their results. They will also conduct exploratory research with the opportunity to publish papers and blog posts.",
+   "startDate": "Early 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-12",
+   "durationMonths": 6,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f",
+   "firstSeen": "2026-12-24T11:27:24+00:00",
+   "postedAt": "2026-12-23T13:32:28.126+00:00"
+  },
+  {
+   "id": "ashby:hcompany:117be4d8-f8d9-4483-915d-55482f2280f1",
+   "company": "H Company",
+   "title": "Research Intern (PhD)",
+   "city": "Hybrid London",
+   "location": "Hybrid London",
+   "country": "United Kingdom",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Python",
+    "PyTorch",
+    "Machine learning",
+    "Algorithms"
+   ],
+   "summary": "The intern will develop algorithms, design and run experiments, and present results to contribute to computer-use models and AI agents. They will also have the opportunity to conduct exploratory research and publish papers or blog posts.",
+   "startDate": "early 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-12",
+   "durationMonths": 6,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1",
+   "firstSeen": "2026-12-24T11:27:24+00:00",
+   "postedAt": "2026-12-23T13:32:23.084+00:00"
+  },
+  {
+   "id": "ashby:hcompany:b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
+   "company": "H Company",
+   "title": "Graduation Internship, Research Team (MSc, PhD)",
+   "city": "Hybrid Paris",
+   "location": "Hybrid Paris",
+   "country": "France",
+   "contract": "Stage",
+   "family": "Engineering",
+   "secondaryFamily": null,
+   "skills": [
+    "Python",
+    "PyTorch",
+    "Machine learning",
+    "Algorithms"
+   ],
+   "summary": "The intern will develop algorithms, design and run experiments, and present results within the research team. They will also engage in exploratory research with the potential to publish papers and blog posts.",
+   "startDate": "early 2027",
+   "startFrom": "2027-01",
+   "startTo": "2027-12",
+   "durationMonths": 6,
+   "languages": [],
+   "remote": "Hybrid",
+   "url": "https://jobs.ashbyhq.com/hcompany/b9eedcf9-d5cd-4ded-8fb3-86234c78f0b1",
+   "firstSeen": "2026-12-24T11:27:24+00:00",
+   "postedAt": "2026-12-23T13:31:56.727+00:00"
+  },
   {
    "id": "greenhouse:isaraerospace:5085613101",
    "company": "Isar Aerospace",
@@ -1003,11 +1085,11 @@
   {
    "id": "lever:brevo:4eae3061-4509-4af2-9cfd-9247aefb6180",
    "company": "Brevo",
-   "title": "CSR & Philanthropy Apprentice",
+   "title": "CSR & Philanthropy Intern",
    "city": "Paris",
    "location": "Paris, France",
    "country": "France",
-   "contract": "Alternance",
+   "contract": "Stage",
    "family": "People & HR",
    "secondaryFamily": "Strategy & Ops",
    "skills": [
@@ -1540,37 +1622,6 @@
    "postedAt": "2026-12-07T04:21:17-05:00"
   },
   {
-   "id": "ashby:pennylane:eeb6c811-c162-4986-9260-67d93cc4c64a",
-   "company": "Pennylane",
-   "title": "Stage - Chef de projet événementiel",
-   "city": "Paris",
-   "location": "Paris",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Marketing & Growth",
-   "secondaryFamily": null,
-   "skills": [
-    "Event management",
-    "Project management",
-    "Budgeting",
-    "Logistics coordination",
-    "Vendor management"
-   ],
-   "summary": "The intern will participate in the design, organization, and logistical coordination of B2B events for accountants and companies, including managing schedules, budgets, and vendors. They will also prepare internal briefs, contribute to project execution like Comptatech, and handle post-event follow-ups.",
-   "startDate": "January or February 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "French (professional)",
-    "English (professional)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://jobs.ashbyhq.com/pennylane/eeb6c811-c162-4986-9260-67d93cc4c64a",
-   "firstSeen": "2026-12-05T13:18:30+00:00",
-   "postedAt": "2026-12-04T18:31:14.384+00:00"
-  },
-  {
    "id": "ashby:voodoo:09bf5635-28f3-4644-a942-93f23e1019ab",
    "company": "Voodoo",
    "title": "Business Development & Strategic Partnerships Intern",
@@ -2020,37 +2071,6 @@
    "url": "https://matera.recruitee.com/o/stage-renovation-energetique-travaux",
    "firstSeen": "2026-11-29T17:04:51+00:00",
    "postedAt": "2026-11-27 17:10:21 UTC"
-  },
-  {
-   "id": "greenhouse:mirakl:6271872004",
-   "company": "Mirakl",
-   "title": "Procurement intern",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": "Strategy & Ops",
-   "skills": [
-    "Procurement",
-    "Spend analysis",
-    "Market research",
-    "Excel",
-    "Contract management"
-   ],
-   "summary": "The intern will assist buyers with sourcing projects, spend analysis, market research, and business cases while helping to drive AI and process automation. They will also participate in managing supplier portfolios, handle RFI/RFP processes, and coordinate with finance, legal, and compliance teams.",
-   "startDate": "January to March 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-03",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (fluent)"
-   ],
-   "remote": "Unknown",
-   "url": "https://job-boards.greenhouse.io/mirakl/jobs/6271872004",
-   "firstSeen": "2026-11-29T17:04:51+00:00",
-   "postedAt": "2026-11-26T10:27:35-05:00"
   },
   {
    "id": "ashby:upvest:ea8c4081-1913-482f-88fc-4a8cdbee6c89",
@@ -5026,33 +5046,6 @@
    "postedAt": "2026-11-20T16:04:27.220+00:00"
   },
   {
-   "id": "recruitee:matera:2184071",
-   "company": "Matera",
-   "title": "Alternance - Assistant(e) de copropriété",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Alternance",
-   "family": "Strategy & Ops",
-   "secondaryFamily": "Sales & Business Dev",
-   "skills": [
-    "Property management",
-    "Customer support",
-    "Administrative management",
-    "Vendor management"
-   ],
-   "summary": "The apprentice will assist property managers with daily administrative, technical, and operational tasks such as managing quotes, supplier invoices, and insurance claims. They will also handle customer inquiries by email or phone and assist in preparing General Assemblies.",
-   "startDate": "ASAP",
-   "startFrom": "2026-11",
-   "startTo": "2026-11",
-   "durationMonths": null,
-   "languages": [],
-   "remote": "Unknown",
-   "url": "https://matera.recruitee.com/o/alternance-assistante-de-copropriete",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-19 08:48:16 UTC"
-  },
-  {
    "id": "recruitee:matera:2587067",
    "company": "Matera",
    "title": "Stage - Service client : Onboarding",
@@ -5078,37 +5071,6 @@
    "url": "https://matera.recruitee.com/o/stage-service-client-onboarding",
    "firstSeen": "2026-11-20T19:41:59+00:00",
    "postedAt": "2026-11-17 16:23:19 UTC"
-  },
-  {
-   "id": "recruitee:hiflow:2830258",
-   "company": "Hiflow",
-   "title": "Stagiaire Finance",
-   "city": "Paris",
-   "location": "Paris, France",
-   "country": "France",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Accounting",
-    "Invoicing",
-    "Excel",
-    "Financial recovery",
-    "Process optimization"
-   ],
-   "summary": "The intern will manage supplier and carrier payment cycles, handle monthly invoicing, cash flow tracking, and customer receivables. They will also assist with administrative tasks, process improvements, and international development projects.",
-   "startDate": "January 2027",
-   "startFrom": "2027-01",
-   "startTo": "2027-01",
-   "durationMonths": 6,
-   "languages": [
-    "French (fluent)",
-    "English (B2)"
-   ],
-   "remote": "Unknown",
-   "url": "https://careers.hiflow.com/o/stagiaire-finance",
-   "firstSeen": "2026-11-20T19:41:59+00:00",
-   "postedAt": "2026-11-17 15:16:17 UTC"
   },
   {
    "id": "ashby:enpal:fdb35915-85a7-4616-bc78-c7db06e2411f",
@@ -5860,37 +5822,6 @@
    "url": "https://jobs.ashbyhq.com/enpal/5e53a3ab-c784-41d2-92a1-a103b92147e7",
    "firstSeen": "2026-11-20T19:24:04+00:00",
    "postedAt": "2026-08-26T13:35:23.151+00:00"
-  },
-  {
-   "id": "greenhouse:catawiki:8041201",
-   "company": "Catawiki",
-   "title": "Paralegal Intern",
-   "city": "Netherlands",
-   "location": "Netherlands",
-   "country": "Netherlands",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Commercial law",
-    "Contract law",
-    "Compliance",
-    "Data protection",
-    "Legal documentation"
-   ],
-   "summary": "The intern will support the legal team by reviewing standard agreements, drafting internal memos, and managing contract and litigation administration. They will also help maintain legal operations systems and develop training materials and legal guidelines for business stakeholders.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)",
-    "Dutch (preferred)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://job-boards.greenhouse.io/catawiki/jobs/8041201",
-   "firstSeen": "2026-11-20T19:24:04+00:00",
-   "postedAt": "2026-07-02T03:09:28-04:00"
   },
   {
    "id": "ashby:enpal:01d697a0-6c0c-4e2e-8bd1-296c71e4494a",
@@ -7358,7 +7289,7 @@
   {
    "id": "ashby:backmarket:a2d647bf-ab8d-48c5-8fa5-25d11fe55f54",
    "company": "Back Market",
-   "title": "Seller Onboarding and Support Intern",
+   "title": "Seller Operations & Business Development Intern",
    "city": "Paris",
    "location": "Paris",
    "country": "France",
