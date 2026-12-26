@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:56:50+00:00",
+ "generatedAt": "2026-12-26T11:22:58+00:00",
  "roleFamilies": [
   "Product",
   "Data",
@@ -200,7 +200,7 @@
   {
    "id": "ashby:hcompany:68f79328-6531-4b87-aafa-bb0b860b344f",
    "company": "H Company",
-   "title": "Research Intern (PhD), Reinforcement Learning Team",
+   "title": "Research Intern (PhD), Reinforcement Learning",
    "city": "Hybrid London",
    "location": "Hybrid London",
    "country": "United Kingdom",
@@ -228,7 +228,7 @@
   {
    "id": "ashby:hcompany:117be4d8-f8d9-4483-915d-55482f2280f1",
    "company": "H Company",
-   "title": "Research Intern (PhD)",
+   "title": "Research Intern (PhD), Safety and Alignment",
    "city": "Hybrid London",
    "location": "Hybrid London",
    "country": "United Kingdom",
@@ -904,35 +904,6 @@
    "postedAt": "2026-12-16T15:57:26.655000+00:00"
   },
   {
-   "id": "recruitee:climeworks:2874692",
-   "company": "Climeworks",
-   "title": "Procurement Intern (80-100%)",
-   "city": "Zurich",
-   "location": "Zurich, Switzerland",
-   "country": "Switzerland",
-   "contract": "Stage",
-   "family": "Finance & Legal",
-   "secondaryFamily": null,
-   "skills": [
-    "Excel",
-    "Supply chain",
-    "Market analysis",
-    "Purchasing"
-   ],
-   "summary": "The intern will support day-to-day operational purchasing activities, including handling purchase orders, RFQs, and order follow-ups for technical components. Additionally, they will coordinate with suppliers, conduct market research, and collaborate with engineering and procurement teams to track purchasing activities.",
-   "startDate": "Unknown",
-   "startFrom": null,
-   "startTo": null,
-   "durationMonths": 6,
-   "languages": [
-    "English"
-   ],
-   "remote": "Hybrid",
-   "url": "https://climeworks.recruitee.com/o/procurement-intern-80-100",
-   "firstSeen": "2026-12-17T10:57:06+00:00",
-   "postedAt": "2026-12-16 15:51:19 UTC"
-  },
-  {
    "id": "ashby:enpal:3e2ed6f0-067b-441a-91ba-9305de91b506",
    "company": "Enpal",
    "title": "Venture Engineering Intern (f/m/x)",
@@ -1143,35 +1114,6 @@
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077856101",
    "firstSeen": "2026-12-14T20:49:41+00:00",
    "postedAt": "2026-12-14T04:07:13-05:00"
-  },
-  {
-   "id": "recruitee:climeworks:2869243",
-   "company": "Climeworks",
-   "title": "Intern in Carbon dioxide removals (CDR) verification (80-100%)",
-   "city": "Zurich",
-   "location": "Zurich, Switzerland",
-   "country": "Switzerland",
-   "contract": "Stage",
-   "family": "Other",
-   "secondaryFamily": null,
-   "skills": [
-    "Life cycle analysis",
-    "Carbon accounting",
-    "Data analysis",
-    "Environmental reporting"
-   ],
-   "summary": "The intern will monitor, report, and verify carbon dioxide removal data and conduct life-cycle analyses for environmental impact. They will also support process improvements for MRV and help measure corporate emissions for sustainability reports.",
-   "startDate": "February 2027",
-   "startFrom": "2027-02",
-   "startTo": "2027-02",
-   "durationMonths": 6,
-   "languages": [
-    "English (fluent)"
-   ],
-   "remote": "Hybrid",
-   "url": "https://climeworks.recruitee.com/o/intern-in-carbon-dioxide-removals-cdr-verification-80-100",
-   "firstSeen": "2026-12-14T20:49:41+00:00",
-   "postedAt": "2026-12-14 09:32:00 UTC"
   },
   {
    "id": "workable:withings:B5821B4FA2",
